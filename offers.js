@@ -1,0 +1,1 @@
+// Only add offers after the merchant/network has authorised the promotion and supplied its permitted tracking link.\nwindow.CICAN_OFFERS = [];\n// Entry fields: merchant, category, title, description, code (optional), expires, region, url, status: "verified".
