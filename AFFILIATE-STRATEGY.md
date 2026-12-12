@@ -5,18 +5,29 @@ Last reviewed: 2026-12-12
 ## Publisher positioning
 CICAN Discounts is a new, independent, international offer-discovery website. It intends to publish merchant-authorised voucher codes and affiliate links, with clear eligibility, region, expiry and material-connection disclosures. It does not claim to be an established high-traffic coupon publisher. Traffic figures must be stated truthfully.
 
+## Current account and identity model
+- Use **CICAN Discounts** as the publisher brand/account name for this project.
+- Use the operator's exact legal name and correct legal/tax/contact details wherever the network asks for them. A brand name does not replace legal identity.
+- Do not create a separate Awin publisher account for every CICAN website. Awin's publisher guidance says additional websites can be added as promotional spaces under the same publisher account. Add another site only if it will genuinely promote the advertisers and its content/channel fits the programme rules.
+- Keep unrelated projects out of CICAN Discounts' promotional-space description. If another CICAN website is later added, describe that site's actual content and audience accurately.
+
 ## Priority network shortlist
 
-### 1. Awin — first application target
+### 1. Awin — first application target (application submitted)
 - Publisher page: https://www.awin.com/ie/publishers
 - Ireland application and joining-fee information: https://www.awin.com/ie/compliance-and-regulations/application-process-and-joining-fee
 - Publisher terms: https://www.awin.com/ie/publisher-terms
+- Profile completion guide: https://www.awin.com/gb/news-and-events/publisher-training/completing-your-publisher-profile
+- Current action: finish the publisher profile, ensure the CICAN Discounts website URL is saved in Links and Promotional Spaces, add an accurate public-facing description, choose only applicable promotional types/sectors, and complete appropriate contact details. Awin says 100% complete profiles are visible in its Publisher Directory.
+- Important address check: the postal address country must match the actual Romanian postal address if that is the address being used. The Irish telephone number can remain an Irish number. Tax residence, postal address, primary promotional region and phone country are separate fields and must not be conflated. The primary region should describe where most audience/business activity is expected; CICAN Discounts currently targets Ireland first.
 - Rationale: Awin explicitly identifies voucher-code publishers among publisher types and operates internationally. Each advertiser can restrict promotional methods; obtain advertiser permission for voucher-code use and only promote codes explicitly issued to the publisher or affiliate channel.
 - Fee note: Awin's Irish pages contain differing statements about a refundable EUR 1 security deposit versus no publisher joining fee. Check the actual Irish application checkout before proceeding; do not assume a charge or enter payment details without confirming the amount and refund conditions.
 
 ### 2. CJ Affiliate — second application target
-- Publisher support: https://www.cj.com/support
-- Rationale: CJ says publisher accounts are free and requires an active, valid website URL. Its support page notes that a website/blog is required. Complete the website and contact/disclosure details first, then apply truthfully.
+- Official publisher support: https://www.cj.com/support
+- Official join page: https://www.cj.com/join
+- Rationale: CJ says publisher accounts are free and requires an active, valid website URL. Its support page notes that a website/blog is required. Apply for ordinary CJ publisher membership, not the separate Content Certification programme.
+- Important distinction: CJ's Content Certification programme excludes coupon/deal models. That does not mean the ordinary CJ publisher network is closed to a coupon/deal website. State the actual CICAN Discounts coupon/deal model honestly and check each advertiser's individual promotional rules.
 
 ### 3. Impact.com — third application target
 - Partner sign-up help: https://help.impact.com/partner/what-would-you-like-to-learn-about/getting-started/sign-up-as-a-partner-on-impactcom
@@ -38,13 +49,14 @@ CICAN Discounts is a new, independent, international offer-discovery website. It
 - Rationale: Supports publishers and creators with websites and buying-intent audiences. Review the current publisher agreement and any market-specific requirements before applying.
 
 ## Application readiness checklist
-- [ ] Public website loads successfully over HTTPS.
+- [ ] Public website loads successfully over HTTPS and has been visually checked on mobile.
 - [ ] Homepage explains the site's purpose and actual promotional method.
 - [ ] About page and founder/operator identity are accurate.
 - [ ] Affiliate disclosure is visible and clear.
 - [ ] Privacy notice reflects GitHub Pages hosting and all actual tracking tools.
 - [ ] Terms explain merchant-controlled offer availability and conditions.
 - [ ] A monitored contact email is published.
+- [ ] Awin profile is complete and address country matches the actual postal address.
 - [ ] No invented offers, fake traffic numbers or unapproved coupon codes.
 - [ ] Tax/payment details supplied only in the network's secure official onboarding flow.
 - [ ] Each advertiser's voucher, coupon, PPC, email and social rules reviewed before promotion.
