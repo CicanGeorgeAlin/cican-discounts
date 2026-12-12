@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cicangeorgealin.github.io/cican-discounts/sitemap.xml
