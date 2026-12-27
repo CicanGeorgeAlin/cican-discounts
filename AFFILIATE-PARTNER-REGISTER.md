@@ -1,0 +1,69 @@
+# CICAN Discounts — Awin partner register
+
+**Strategy:** International from launch. CICAN Discounts is not restricted to Ireland.
+**Owner:** CICAN GEORGE ALIN
+**Last updated:** 2026-12-27
+
+This is a public operational summary. It deliberately excludes publisher IDs, private account data, non-public tracking URLs and credentials. A programme being joined does not mean a specific promotion is approved or verified.
+
+## Joined programmes
+
+| Advertiser | Partnership status | Confirmed commission | Attribution / cookie | Confirmed market | Current action |
+|---|---|---:|---|---|---|
+| Elah Ring | Joined by publisher | 10% on confirmed sales | 30 days | United States only, according to the Awin programme page screenshot | Keep joined; do not list for other countries. Check approved assets and offer eligibility before publication. |
+| SlayGo Hair | Joined; Awin dashboard shows tracking-link panel and “Start promoting right away” | Not yet confirmed from supplied screenshots | Not yet confirmed | United States only, according to the Awin programme page screenshot | Keep joined; obtain commission group and cookie details. Do not publish until promotion and destination are checked. |
+| World Businesses for Sale | Joined by publisher | Invitation message advertises 20% base plus a possible 10% top-performer bonus; attached terms say rates up to 20% and bonuses may vary | 30 days standard / 60 days for creators, per supplied terms | Not yet confirmed | Obtain written clarification of commission basis, bonus thresholds, eligible countries, qualifying leads/conversions and approved use of AWN10. |
+
+## Programme-specific controls
+
+### Elah Ring
+- The supplied programme page advertises 10% commission on confirmed sales and a 30-day attribution window.
+- The Awin programme page screenshot lists the United States only.
+- Do not make medical, diagnostic, treatment or guaranteed health claims.
+- Do not present the product as a replacement for medical care, prayer, Scripture or church.
+- Do not use unauthorised discount codes, misleading claims, spam, false urgency, trademark bidding or altered brand assets that misrepresent the product.
+- Use only approved materials and accurate product descriptions.
+
+### SlayGo Hair
+- The supplied terms allow discount-code promotion, content creators, social traffic, newsletters and other listed partner types.
+- Paid search does not receive full commission. Brand-related terms listed in the supplied terms include “SlayGo”, “SlayGo Hair”, “SlayGoHair”, “slaygohair.com” and “SlayGo Hair Coupon”.
+- The supplied programme page screenshot lists the United States only.
+- Commission percentage and cookie duration remain unconfirmed in the material reviewed so far.
+- Use only authorised codes and assets. Check shipping, returns, final checkout currency and destination eligibility before describing availability.
+
+### World Businesses for Sale
+- The invitation message advertises 20% base commission plus a 10% bonus for top performers and an exclusive code AWN10.
+- The attached terms say commission rates (up to 20%) and bonuses are subject to performance and may vary. Clarify the difference before forecasting earnings.
+- Standard cookie duration: 30 days; creator duration: 60 days, according to the supplied terms.
+- Some listings may be excluded, including businesses for sale or external broker deals; consult full programme terms.
+- No bidding on branded keywords or domain misspellings. Brand-related paid search terms are restricted.
+- Only approved promotional materials and offers may be used. Do not publish AWN10 until its authorisation and eligibility are confirmed.
+- The terms refer to genuine leads and qualified conversions. Confirm exactly what earns commission and which countries qualify.
+
+## International offer publishing rules
+
+1. Treat each country or eligible market as a distinct offer record when terms, price, shipping, code validity or destination differ.
+2. Use clear market labels such as US, GB, IE, CA and AU only when supported by the advertiser's current terms or checkout evidence.
+3. Do not infer worldwide availability from a brand's general marketing copy or from an advertiser invitation.
+4. Check delivery destinations, shipping cost, taxes/import duties, currency, returns and customer eligibility where relevant.
+5. Never publish an Awin tracking link or discount code unless its use is authorised for CICAN Discounts and the specific placement.
+6. Keep commission claims out of customer-facing offer headlines unless there is a clear consumer benefit and it is accurate; disclose affiliate links.
+7. Record source URL, date checked, eligible region, material conditions, expiry (if stated), and a safe public destination. Keep private account identifiers and credentials out of the repository.
+8. Do not add a joined advertiser to the public offer catalogue until a specific live promotion passes the offer review checklist.
+
+## Evidence still required
+
+- SlayGo Hair: commission group/rate, cookie duration, and confirmation of eligible destinations beyond the US (if any).
+- World Businesses for Sale: commission calculation basis, bonus thresholds, approved code rules, eligible countries and qualifying conversion definition.
+- Elah Ring: approved promotional assets/code availability and confirmation of any market expansion beyond the US.
+
+## Next operating sequence
+
+1. Capture current programme overview and commission-group details from Awin.
+2. Save approved creative assets and public offer source links.
+3. Confirm market eligibility and shipping/checkout experience.
+4. Select one genuine offer per eligible market and complete the offer review checklist.
+5. Add only fully verified offers to `offers.js`.
+6. Run `node scripts/validate-site.mjs`, inspect the site and review the deployment.
+7. Track clicks and confirmed commissions using Awin reporting; do not invent conversion or revenue figures.
+
