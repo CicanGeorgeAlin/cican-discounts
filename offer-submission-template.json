@@ -4,13 +4,14 @@
   "category": "fashion | technology | home | travel | software | beauty | sports | pets | office",
   "title": "Exact promotion headline",
   "description": "Accurate short description of the offer",
-  "region": "IE",
+  "region": "United States",
+  "markets": ["US"],
   "url": "https://merchant.example/approved-destination",
   "sourceUrl": "https://merchant.example/official-offer-page",
   "status": "draft",
   "checkedAt": "YYYY-MM-DD",
   "expires": "YYYY-MM-DD",
   "code": "",
-  "conditions": "Minimum spend, exclusions, customer eligibility and other material terms",
+  "conditions": "Minimum spend, exclusions, customer eligibility, shipping and other material terms",
   "affiliate": false
 }
