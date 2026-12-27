@@ -5,7 +5,7 @@ const required = [
   'about.html','disclosure.html','privacy.html','terms.html','verification.html',
   'savings-guide.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html',
   'favicon.svg','sitemap.xml','robots.txt','404.html','MARKETING-PLAYBOOK.md',
-  'NEWSLETTER-INTEGRATION.md','OFFER-DATA-STANDARD.md','PARTNER-OUTREACH-PIPELINE.md','SOCIAL-CONTENT-KIT.md','OFFER-REVIEW-CHECKLIST.md','offer-submission-template.json'
+  'NEWSLETTER-INTEGRATION.md','OFFER-DATA-STANDARD.md','scripts/audit-expiry.mjs','PARTNER-OUTREACH-PIPELINE.md','SOCIAL-CONTENT-KIT.md','OFFER-REVIEW-CHECKLIST.md','offer-submission-template.json'
 ];
 const missing=required.filter(file=>!existsSync(file));
 if(missing.length){console.error('Missing required files:',missing.join(', '));process.exit(1);}
@@ -14,7 +14,7 @@ const html=read('index.html'), app=read('app.js'), source=read('offers.js');
 const requiredIds=['search-form','search-input','offer-grid','empty-note','offer-count','year'];
 const absent=requiredIds.filter(id=>!html.includes('id="'+id+'"'));
 if(absent.length){console.error('Homepage missing required elements:',absent.join(', '));process.exit(1);}
-if(!app.includes('data-offer-id')||!app.includes("o.status==='verified'")){console.error('Offer rendering or outbound attribution guard missing.');process.exit(1);}
+if(!app.includes('data-offer-id')||!app.includes("o.status==='verified'")||!app.includes('Promotion source')||!app.includes('Checked: ')){console.error('Offer rendering, provenance or outbound attribution guard missing.');process.exit(1);}
 const match=source.match(/window\.CICAN_OFFERS\s*=\s*(\[[\s\S]*?\]);/);
 if(!match){console.error('offers.js must assign a literal JSON-compatible array to window.CICAN_OFFERS.');process.exit(1);}
 let offers;try{offers=JSON.parse(match[1]);}catch(e){console.error('Offer catalogue is not valid JSON:',e.message);process.exit(1);}
@@ -39,6 +39,8 @@ for(const [i,o] of offers.entries()){
  if(o.checkedAt&&!isoDate(o.checkedAt))errors.push('Offer '+n+' checkedAt must use YYYY-MM-DD.');
  if(o.expires&&!isoDate(o.expires))errors.push('Offer '+n+' expiry must use YYYY-MM-DD.');
 }
+const expiryAudit=read('scripts/audit-expiry.mjs');
+if(!expiryAudit.includes('Expiring within 7 days')||!expiryAudit.includes('Not checked for over 14 days'))errors.push('Scheduled freshness audit must report expiry and stale checks.');
 const config=read('analytics-config.js');
 if(!config.includes('CICAN_ANALYTICS_CONFIG'))errors.push('Analytics configuration file is missing its public config object.');
 const privacy=read('privacy.html');
