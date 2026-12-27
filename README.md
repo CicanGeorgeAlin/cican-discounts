@@ -1,32 +1,34 @@
 # CICAN Discounts
 
-An independent offer-discovery and shopping-intelligence project, designed for free GitHub Pages hosting. Ireland is the initial market; any expansion must be supported by country-specific offer availability and eligibility.
+An independent international offer-discovery and shopping-intelligence project, designed for free GitHub Pages hosting. CICAN Discounts is international from launch: offers are organised by the countries and markets in which each advertiser authorises them. Ireland is one market, not the only market.
 
 ## Website
 https://cicangeorgealin.github.io/cican-discounts/
 
 ## Publish an offer
 1. Confirm the promotion comes from the merchant or an authorised affiliate source and that the promotional channel is permitted.
-2. Record the source URL, date checked, eligible region, material conditions and expiry when supplied.
+2. Record the source URL, date checked, eligible country/region, material conditions and expiry when supplied.
 3. Add a unique ID and the required fields documented in [OFFER-DATA-STANDARD.md](OFFER-DATA-STANDARD.md).
 4. Use `status: "verified"` only after all checks are complete. Expired, paused or draft offers are not displayed.
 5. Run `node scripts/validate-site.mjs` and review the GitHub Actions result.
 
-Never invent codes, prices, expiry dates, partnerships or savings claims.
+Never invent codes, prices, expiry dates, partnerships or savings claims. A joined affiliate programme is not itself a verified consumer offer.
+
+## Affiliate partnerships
+- [Awin partner register](AFFILIATE-PARTNER-REGISTER.md)
+- [Affiliate and merchant outreach pipeline](PARTNER-OUTREACH-PIPELINE.md)
+- [Offer review checklist](OFFER-REVIEW-CHECKLIST.md)
+- [Offer submission template](offer-submission-template.json)
+
+CICAN Discounts has joined Elah Ring, SlayGo Hair and World Businesses for Sale. Programme-specific market limits, commissions and promotional rules apply; see the partner register for confirmed details and outstanding checks. Do not put private publisher IDs, credentials or private tracking tokens in this public repository.
 
 ## Development and marketing
 - [Marketing and growth playbook](MARKETING-PLAYBOOK.md)
 - [Newsletter integration readiness](NEWSLETTER-INTEGRATION.md)
 - [Offer data standard](OFFER-DATA-STANDARD.md)
-- [Offer review checklist](OFFER-REVIEW-CHECKLIST.md)
-- [Offer submission template](offer-submission-template.json)
-- [Affiliate and merchant outreach pipeline](PARTNER-OUTREACH-PIPELINE.md)
 - [Social media content kit](SOCIAL-CONTENT-KIT.md)
 - [Savings calculator](savings-calculator.html)
 - [Ireland shopping guide](IRELAND-SHOPPING-GUIDE.html)
-
-## Commercial launch workflow
-The affiliate prospect list is research, not a record of acceptance. Apply directly and retain programme-specific rules privately. Do not publish an offer until it passes the review checklist and validation. Public offer cards show the check date and link to their source.
 
 ## Analytics and email
 The optional GA4 integration is inactive until a real measurement ID is configured and the privacy setup is reviewed. Newsletter collection is not enabled; do not add email addresses to the static repository. A provider with appropriate consent and unsubscribe handling is required.
