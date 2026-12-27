@@ -5,7 +5,7 @@ const required = [
   'about.html','disclosure.html','privacy.html','terms.html','verification.html',
   'savings-guide.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html',
   'favicon.svg','sitemap.xml','robots.txt','404.html','MARKETING-PLAYBOOK.md',
-  'NEWSLETTER-INTEGRATION.md','OFFER-DATA-STANDARD.md'
+  'NEWSLETTER-INTEGRATION.md','OFFER-DATA-STANDARD.md','PARTNER-OUTREACH-PIPELINE.md','SOCIAL-CONTENT-KIT.md','OFFER-REVIEW-CHECKLIST.md','offer-submission-template.json'
 ];
 const missing=required.filter(file=>!existsSync(file));
 if(missing.length){console.error('Missing required files:',missing.join(', '));process.exit(1);}
@@ -19,7 +19,7 @@ const match=source.match(/window\.CICAN_OFFERS\s*=\s*(\[[\s\S]*?\]);/);
 if(!match){console.error('offers.js must assign a literal JSON-compatible array to window.CICAN_OFFERS.');process.exit(1);}
 let offers;try{offers=JSON.parse(match[1]);}catch(e){console.error('Offer catalogue is not valid JSON:',e.message);process.exit(1);}
 if(!Array.isArray(offers)){console.error('Offer catalogue must be an array.');process.exit(1);}
-const categories=new Set(['fashion','technology','home','travel','software','beauty','sports']);
+const categories=new Set(['fashion','technology','home','travel','software','beauty','sports','pets','office']);
 const statuses=new Set(['verified','expired','paused','draft']);const ids=new Set();const errors=[];
 const isoDate=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&!Number.isNaN(Date.parse(s+'T00:00:00Z'))&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s;
 const https=s=>{try{return new URL(s).protocol==='https:';}catch{return false;}};
