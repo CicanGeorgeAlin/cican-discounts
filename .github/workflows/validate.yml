@@ -19,5 +19,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Check JavaScript syntax
+        run: node --check app.js && node --check analytics.js && node --check analytics-config.js && node --check scripts/validate-site.mjs
       - name: Validate website and offer data
         run: node scripts/validate-site.mjs
