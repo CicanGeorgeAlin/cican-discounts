@@ -18,8 +18,15 @@ Never invent codes, prices, expiry dates, partnerships or savings claims.
 - [Marketing and growth playbook](MARKETING-PLAYBOOK.md)
 - [Newsletter integration readiness](NEWSLETTER-INTEGRATION.md)
 - [Offer data standard](OFFER-DATA-STANDARD.md)
+- [Offer review checklist](OFFER-REVIEW-CHECKLIST.md)
+- [Offer submission template](offer-submission-template.json)
+- [Affiliate and merchant outreach pipeline](PARTNER-OUTREACH-PIPELINE.md)
+- [Social media content kit](SOCIAL-CONTENT-KIT.md)
 - [Savings calculator](savings-calculator.html)
 - [Ireland shopping guide](IRELAND-SHOPPING-GUIDE.html)
+
+## Commercial launch workflow
+The affiliate prospect list is research, not a record of acceptance. Apply directly and retain programme-specific rules privately. Do not publish an offer until it passes the review checklist and validation. Public offer cards show the check date and link to their source.
 
 ## Analytics and email
 The optional GA4 integration is inactive until a real measurement ID is configured and the privacy setup is reviewed. Newsletter collection is not enabled; do not add email addresses to the static repository. A provider with appropriate consent and unsubscribe handling is required.
