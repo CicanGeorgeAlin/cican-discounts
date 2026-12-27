@@ -5,7 +5,7 @@ const required = [
   'about.html','disclosure.html','privacy.html','terms.html','verification.html',
   'savings-guide.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html',
   'favicon.svg','sitemap.xml','robots.txt','404.html','MARKETING-PLAYBOOK.md',
-  'NEWSLETTER-INTEGRATION.md','OFFER-DATA-STANDARD.md','scripts/audit-expiry.mjs','PARTNER-OUTREACH-PIPELINE.md','AFFILIATE-PARTNER-REGISTER.md','SOCIAL-CONTENT-KIT.md','OFFER-REVIEW-CHECKLIST.md','offer-submission-template.json'
+  'NEWSLETTER-INTEGRATION.md','OFFER-DATA-STANDARD.md','scripts/audit-expiry.mjs','scripts/prepare-offer-import.mjs','PARTNER-OUTREACH-PIPELINE.md','AFFILIATE-PARTNER-REGISTER.md','SOCIAL-CONTENT-KIT.md','OFFER-REVIEW-CHECKLIST.md','offer-submission-template.json'
 ];
 const missing=required.filter(file=>!existsSync(file));
 if(missing.length){console.error('Missing required files:',missing.join(', '));process.exit(1);}
@@ -41,6 +41,8 @@ for(const [i,o] of offers.entries()){
  if(o.checkedAt&&!isoDate(o.checkedAt))errors.push('Offer '+n+' checkedAt must use YYYY-MM-DD.');
  if(o.expires&&!isoDate(o.expires))errors.push('Offer '+n+' expiry must use YYYY-MM-DD.');
 }
+const importer=read('scripts/prepare-offer-import.mjs');
+if(!importer.includes("status:'draft'")||!importer.includes('Nothing was added to offers.js or published.'))errors.push('Partner import tool must keep imported records in draft review and never publish automatically.');
 const expiryAudit=read('scripts/audit-expiry.mjs');
 if(!expiryAudit.includes('Expiring within 7 days')||!expiryAudit.includes('Not checked for over 14 days'))errors.push('Scheduled freshness audit must report expiry and stale checks.');
 const config=read('analytics-config.js');
