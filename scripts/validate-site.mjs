@@ -1,67 +1,50 @@
 import { readFileSync, existsSync } from 'node:fs';
 
 const required = [
-  'index.html', 'styles.css', 'app.js', 'offers.js', 'about.html',
-  'disclosure.html', 'privacy.html', 'terms.html', 'verification.html',
-  'savings-guide.html', 'favicon.svg', 'sitemap.xml', 'robots.txt', '404.html'
+  'index.html','styles.css','app.js','offers.js','analytics-config.js','analytics.js',
+  'about.html','disclosure.html','privacy.html','terms.html','verification.html',
+  'savings-guide.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html',
+  'favicon.svg','sitemap.xml','robots.txt','404.html','MARKETING-PLAYBOOK.md',
+  'NEWSLETTER-INTEGRATION.md','OFFER-DATA-STANDARD.md'
 ];
-
-const missing = required.filter(file => !existsSync(file));
-if (missing.length) {
-  console.error('Missing required site files:', missing.join(', '));
-  process.exit(1);
+const missing=required.filter(file=>!existsSync(file));
+if(missing.length){console.error('Missing required files:',missing.join(', '));process.exit(1);}
+const read=file=>readFileSync(file,'utf8');
+const html=read('index.html'), app=read('app.js'), source=read('offers.js');
+const requiredIds=['search-form','search-input','offer-grid','empty-note','offer-count','year'];
+const absent=requiredIds.filter(id=>!html.includes('id="'+id+'"'));
+if(absent.length){console.error('Homepage missing required elements:',absent.join(', '));process.exit(1);}
+if(!app.includes('data-offer-id')||!app.includes("o.status==='verified'")){console.error('Offer rendering or outbound attribution guard missing.');process.exit(1);}
+const match=source.match(/window\\.CICAN_OFFERS\\s*=\\s*(\\[[\\s\\S]*?\\]);/);
+if(!match){console.error('offers.js must assign a literal JSON-compatible array to window.CICAN_OFFERS.');process.exit(1);}
+let offers;try{offers=JSON.parse(match[1]);}catch(e){console.error('Offer catalogue is not valid JSON:',e.message);process.exit(1);}
+if(!Array.isArray(offers)){console.error('Offer catalogue must be an array.');process.exit(1);}
+const categories=new Set(['fashion','technology','home','travel','software','beauty','sports']);
+const statuses=new Set(['verified','expired','paused','draft']);const ids=new Set();const errors=[];
+const isoDate=s=>typeof s==='string'&&/^\\d{4}-\\d{2}-\\d{2}$/.test(s)&&!Number.isNaN(Date.parse(s+'T00:00:00Z'))&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s;
+const https=s=>{try{return new URL(s).protocol==='https:';}catch{return false;}};
+for(const [i,o] of offers.entries()){
+ const n=i+1;if(!o||typeof o!=='object'||Array.isArray(o)){errors.push('Offer '+n+' must be an object.');continue;}
+ for(const field of ['id','merchant','category','title','description','region','url','status'])if(!String(o[field]??'').trim())errors.push('Offer '+n+' missing '+field+'.');
+ if(o.id){if(ids.has(o.id))errors.push('Duplicate offer ID: '+o.id);ids.add(o.id);}
+ if(o.category&&!categories.has(o.category))errors.push('Offer '+n+' has unsupported category '+o.category+'.');
+ if(o.status&&!statuses.has(o.status))errors.push('Offer '+n+' has unsupported status '+o.status+'.');
+ if(o.url&&!https(o.url))errors.push('Offer '+n+' destination must use HTTPS.');
+ if(o.status==='verified'){
+  if(!https(o.sourceUrl))errors.push('Verified offer '+n+' needs an HTTPS sourceUrl.');
+  if(!isoDate(o.checkedAt))errors.push('Verified offer '+n+' needs checkedAt in YYYY-MM-DD format.');
+  if(o.expires&&!isoDate(o.expires))errors.push('Offer '+n+' expiry must use YYYY-MM-DD.');
+  if(o.expires&&isoDate(o.expires)&&o.expires<new Date().toISOString().slice(0,10))errors.push('Offer '+n+' is expired but still marked verified.');
+ }
+ if(o.checkedAt&&!isoDate(o.checkedAt))errors.push('Offer '+n+' checkedAt must use YYYY-MM-DD.');
+ if(o.expires&&!isoDate(o.expires))errors.push('Offer '+n+' expiry must use YYYY-MM-DD.');
 }
-
-const html = readFileSync('index.html', 'utf8');
-const app = readFileSync('app.js', 'utf8');
-const offersSource = readFileSync('offers.js', 'utf8');
-
-const requiredIds = ['search-form', 'search-input', 'offer-grid', 'empty-note', 'offer-count', 'year'];
-const absentIds = requiredIds.filter(id => !html.includes('id="' + id + '"'));
-if (absentIds.length) {
-  console.error('Homepage is missing required elements:', absentIds.join(', '));
-  process.exit(1);
-}
-
-if (!app.includes("window.CICAN_OFFERS") && !app.includes("CICAN_OFFERS")) {
-  console.error('App does not reference the offer data source.');
-  process.exit(1);
-}
-if (!offersSource.includes('window.CICAN_OFFERS')) {
-  console.error('offers.js does not define the CICAN offer data source.');
-  process.exit(1);
-}
-
-const offerMatch = offersSource.match(/window\.CICAN_OFFERS\s*=\s*(\[[\s\S]*?\]);/);
-if (!offerMatch) {
-  console.error('Could not read the offer array. Keep offers.js as a literal array assignment.');
-  process.exit(1);
-}
-const offers = JSON.parse(offerMatch[1]);
-if (!Array.isArray(offers)) {
-  console.error('Offer data must be an array.');
-  process.exit(1);
-}
-
-const errors = [];
-const ids = new Set();
-for (const [index, offer] of offers.entries()) {
-  if (!offer || typeof offer !== 'object' || Array.isArray(offer)) {
-    errors.push('Offer ' + (index + 1) + ' must be an object.');
-    continue;
-  }
-  for (const field of ['merchant', 'category', 'title', 'description', 'region', 'url', 'status']) {
-    if (!String(offer[field] ?? '').trim()) errors.push('Offer ' + (index + 1) + ' is missing ' + field + '.');
-  }
-  if (offer.status === 'verified' && !/^https:\/\//i.test(offer.url ?? '')) {
-    errors.push('Verified offer ' + (index + 1) + ' must have an HTTPS destination.');
-  }
-  if (offer.id && ids.has(offer.id)) errors.push('Duplicate offer ID: ' + offer.id);
-  if (offer.id) ids.add(offer.id);
-}
-if (errors.length) {
-  console.error(errors.join('\n'));
-  process.exit(1);
-}
-
-console.log('CICAN Discounts validation passed: ' + required.length + ' required files, homepage elements and ' + offers.length + ' offer records checked.');
+const config=read('analytics-config.js');
+if(!config.includes('CICAN_ANALYTICS_CONFIG'))errors.push('Analytics configuration file is missing its public config object.');
+const privacy=read('privacy.html');
+if(!privacy.toLowerCase().includes('analytics')||!privacy.toLowerCase().includes('newsletter'))errors.push('Privacy notice must describe analytics and newsletter status.');
+const sitemap=read('sitemap.xml');
+for(const page of ['savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!sitemap.includes(page))errors.push('Sitemap missing '+page+'.');
+for(const file of ['savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!read(file).includes('rel="canonical"'))errors.push(file+' is missing a canonical URL.');
+if(errors.length){console.error(errors.join('\\n'));process.exit(1);}
+console.log('CICAN Discounts validation passed: '+required.length+' required files, '+offers.length+' offer records, verification rules, analytics configuration, privacy notice and sitemap checked.');
