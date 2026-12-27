@@ -20,7 +20,7 @@ const categories=new Set(['fashion','technology','home','travel','software','bea
 const errors=[];
 const seen=new Set();
 const https=value=>{try{return new URL(value).protocol==='https:';}catch{return false;}};
-const isoDate=value=>typeof value==='string'&&/^\\d{4}-\\d{2}-\\d{2}$/.test(value)&&!Number.isNaN(Date.parse(value+'T00:00:00Z'))&&new Date(value+'T00:00:00Z').toISOString().slice(0,10)===value;
+const isoDate=value=>typeof value==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(value)&&!Number.isNaN(Date.parse(value+'T00:00:00Z'))&&new Date(value+'T00:00:00Z').toISOString().slice(0,10)===value;
 const prepared=rows.map((row,index)=>{
  const n=index+1;
  if(!row||typeof row!=='object'||Array.isArray(row)){errors.push('Record '+n+' must be an object.');return null;}
@@ -54,9 +54,9 @@ const prepared=rows.map((row,index)=>{
  return item;
 }).filter(Boolean);
 if(errors.length){
- console.error('Import review failed; no output file written.\\n'+errors.join('\\n'));
+ console.error('Import review failed; no output file written.\n'+errors.join('\n'));
  process.exit(1);
 }
 const output={generatedAt:new Date().toISOString(),notice:'Review only. Every record is draft and must be independently checked before any manual publication.',offers:prepared};
-writeFileSync(resolve('offers-import-review.json'),JSON.stringify(output,null,2)+'\\n',{flag:'w'});
+writeFileSync(resolve('offers-import-review.json'),JSON.stringify(output,null,2)+'\n',{flag:'w'});
 console.log('Prepared '+prepared.length+' draft offer record(s) in offers-import-review.json. Nothing was added to offers.js or published.');
