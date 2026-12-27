@@ -17,7 +17,7 @@
     const link=e.target.closest('a[data-offer-id]');if(!link)return;
     record('offer_outbound_click',{offer_id:link.dataset.offerId||'unknown',merchant:link.dataset.merchant||'unknown'});
   });
-  document.addEventListener('submit',e=>{if(e.target.matches('#search-form'))record('offer_search',{search_term:(document.querySelector('#search-input')?.value||'').trim().slice(0,100)});});
+  document.addEventListener('submit',e=>{if(e.target.matches('#search-form'))record('offer_search',{search_length:(document.querySelector('#search-input')?.value||'').trim().length});});
   if(validId(config.measurementId)){
     const choice=localStorage.getItem(key);
     if(choice==='accepted')loadAnalytics();
