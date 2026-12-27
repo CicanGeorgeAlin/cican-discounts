@@ -11,10 +11,10 @@ const missing=required.filter(file=>!existsSync(file));
 if(missing.length){console.error('Missing required files:',missing.join(', '));process.exit(1);}
 const read=file=>readFileSync(file,'utf8');
 const html=read('index.html'), app=read('app.js'), source=read('offers.js');
-const requiredIds=['search-form','search-input','offer-grid','empty-note','offer-count','year'];
+const requiredIds=['search-form','search-input','offer-grid','empty-note','offer-count','year','market-select','market-note'];
 const absent=requiredIds.filter(id=>!html.includes('id="'+id+'"'));
 if(absent.length){console.error('Homepage missing required elements:',absent.join(', '));process.exit(1);}
-if(!app.includes('data-offer-id')||!app.includes("o.status==='verified'")||!app.includes('Promotion source')||!app.includes('Checked: ')){console.error('Offer rendering, provenance or outbound attribution guard missing.');process.exit(1);}
+if(!app.includes('data-offer-id')||!app.includes("o.status==='verified'")||!app.includes('Promotion source')||!app.includes('Checked: ')||!app.includes('o.markets.includes(market)')){console.error('Offer rendering, provenance, outbound attribution or market filter guard missing.');process.exit(1);}
 const match=source.match(/window\.CICAN_OFFERS\s*=\s*(\[[\s\S]*?\]);/);
 if(!match){console.error('offers.js must assign a literal JSON-compatible array to window.CICAN_OFFERS.');process.exit(1);}
 let offers;try{offers=JSON.parse(match[1]);}catch(e){console.error('Offer catalogue is not valid JSON:',e.message);process.exit(1);}
