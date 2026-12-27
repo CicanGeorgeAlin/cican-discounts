@@ -15,13 +15,13 @@ const requiredIds=['search-form','search-input','offer-grid','empty-note','offer
 const absent=requiredIds.filter(id=>!html.includes('id="'+id+'"'));
 if(absent.length){console.error('Homepage missing required elements:',absent.join(', '));process.exit(1);}
 if(!app.includes('data-offer-id')||!app.includes("o.status==='verified'")){console.error('Offer rendering or outbound attribution guard missing.');process.exit(1);}
-const match=source.match(/window\\.CICAN_OFFERS\\s*=\\s*(\\[[\\s\\S]*?\\]);/);
+const match=source.match(/window\.CICAN_OFFERS\s*=\s*(\[[\s\S]*?\]);/);
 if(!match){console.error('offers.js must assign a literal JSON-compatible array to window.CICAN_OFFERS.');process.exit(1);}
 let offers;try{offers=JSON.parse(match[1]);}catch(e){console.error('Offer catalogue is not valid JSON:',e.message);process.exit(1);}
 if(!Array.isArray(offers)){console.error('Offer catalogue must be an array.');process.exit(1);}
 const categories=new Set(['fashion','technology','home','travel','software','beauty','sports']);
 const statuses=new Set(['verified','expired','paused','draft']);const ids=new Set();const errors=[];
-const isoDate=s=>typeof s==='string'&&/^\\d{4}-\\d{2}-\\d{2}$/.test(s)&&!Number.isNaN(Date.parse(s+'T00:00:00Z'))&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s;
+const isoDate=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&!Number.isNaN(Date.parse(s+'T00:00:00Z'))&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s;
 const https=s=>{try{return new URL(s).protocol==='https:';}catch{return false;}};
 for(const [i,o] of offers.entries()){
  const n=i+1;if(!o||typeof o!=='object'||Array.isArray(o)){errors.push('Offer '+n+' must be an object.');continue;}
@@ -46,5 +46,5 @@ if(!privacy.toLowerCase().includes('analytics')||!privacy.toLowerCase().includes
 const sitemap=read('sitemap.xml');
 for(const page of ['savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!sitemap.includes(page))errors.push('Sitemap missing '+page+'.');
 for(const file of ['savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!read(file).includes('rel="canonical"'))errors.push(file+' is missing a canonical URL.');
-if(errors.length){console.error(errors.join('\\n'));process.exit(1);}
+if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log('CICAN Discounts validation passed: '+required.length+' required files, '+offers.length+' offer records, verification rules, analytics configuration, privacy notice and sitemap checked.');
