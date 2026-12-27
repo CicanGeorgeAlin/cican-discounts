@@ -13,7 +13,7 @@
     const found=current.filter(o=>(category==='all'||o.category===category)&&[o.merchant,o.title,o.description,o.category,o.region,o.conditions].join(' ').toLowerCase().includes(q));
     grid.innerHTML=found.map(o=>{
       let u='#';try{const x=new URL(o.url);if(x.protocol==='https:')u=esc(x.href)}catch{}
-      return '<article class="offer"><span class="tag">'+esc(o.category)+' · '+esc(o.region)+'</span><h3>'+esc(o.merchant)+'</h3><p>'+esc(o.title)+' — '+esc(o.description)+'</p><div class="meta">'+(o.expires?'Expiry: '+esc(o.expires):'Check merchant terms')+(o.code?' · Code: '+esc(o.code):'')+(o.conditions?' · '+esc(o.conditions):'')+'</div><a data-offer-id="'+esc(o.id)+'" data-merchant="'+esc(o.merchant)+'" href="'+u+'" target="_blank" rel="sponsored nofollow noopener">View merchant offer ↗</a></article>';
+      return '<article class="offer"><span class="tag">'+esc(o.category)+' · '+esc(o.region)+'</span><h3>'+esc(o.merchant)+'</h3><p>'+esc(o.title)+' — '+esc(o.description)+'</p><div class="meta">'+(o.expires?'Expiry: '+esc(o.expires):'Check merchant terms')+(o.code?' · Code: '+esc(o.code):'')+(o.conditions?' · '+esc(o.conditions):'')+(o.checkedAt?' · Checked: '+esc(o.checkedAt):'')+'</div>'+(o.sourceUrl?'<p class="offer-source"><a href="'+esc(o.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Promotion source ↗</a></p>':'')+'<a data-offer-id="'+esc(o.id)+'" data-merchant="'+esc(o.merchant)+'" href="'+u+'" target="_blank" rel="sponsored nofollow noopener">View merchant offer ↗</a></article>';
     }).join('');
     count.textContent=current.length+' verified offers';
     empty.hidden=found.length>0;
