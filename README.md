@@ -18,7 +18,7 @@ Never invent codes, prices, expiry dates, partnerships or savings claims. A join
 - [Awin partner register](AFFILIATE-PARTNER-REGISTER.md)
 - [Affiliate and merchant outreach pipeline](PARTNER-OUTREACH-PIPELINE.md)
 - [Offer review checklist](OFFER-REVIEW-CHECKLIST.md)
-- [Offer submission template](offer-submission-template.json)
+- [Offer submission template](offer-submission-template.json)\n- [Partner offer import review](PARTNER-OFFER-IMPORT.md)\n- Run `node scripts/prepare-offer-import.mjs partner-export.json` to prepare a draft-only review file; nothing is published automatically.
 
 CICAN Discounts has joined Elah Ring, SlayGo Hair and World Businesses for Sale. Programme-specific market limits, commissions and promotional rules apply; see the partner register for confirmed details and outstanding checks. Do not put private publisher IDs, credentials or private tracking tokens in this public repository.
 
