@@ -5,7 +5,7 @@ const required = [
   'about.html','disclosure.html','privacy.html','terms.html','verification.html',
   'savings-guide.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html',
   'favicon.svg','sitemap.xml','robots.txt','404.html','MARKETING-PLAYBOOK.md',
-  'NEWSLETTER-INTEGRATION.md','OFFER-DATA-STANDARD.md','scripts/audit-expiry.mjs','PARTNER-OUTREACH-PIPELINE.md','SOCIAL-CONTENT-KIT.md','OFFER-REVIEW-CHECKLIST.md','offer-submission-template.json'
+  'NEWSLETTER-INTEGRATION.md','OFFER-DATA-STANDARD.md','scripts/audit-expiry.mjs','PARTNER-OUTREACH-PIPELINE.md','AFFILIATE-PARTNER-REGISTER.md','SOCIAL-CONTENT-KIT.md','OFFER-REVIEW-CHECKLIST.md','offer-submission-template.json'
 ];
 const missing=required.filter(file=>!existsSync(file));
 if(missing.length){console.error('Missing required files:',missing.join(', '));process.exit(1);}
