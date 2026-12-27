@@ -32,7 +32,7 @@
   });
   document.addEventListener('submit',e=>{if(e.target.matches('#search-form'))record('offer_search',{search_length:(document.querySelector('#search-input')?.value||'').trim().length});});
   const settings=document.querySelector('#privacy-settings');
-  if(settings)settings.addEventListener('click',showPreferences);
+  if(settings){if(validId(config.measurementId))settings.addEventListener('click',showPreferences);else settings.hidden=true;}
   if(validId(config.measurementId)){
     const choice=localStorage.getItem(key);
     if(choice==='accepted'){loadAnalytics();if(window.gtag){window.gtag('consent','update',{analytics_storage:'granted'});window.gtag('event','page_view');}}
