@@ -45,3 +45,15 @@ Track consented page views, searches, outbound offer clicks, offer IDs, merchant
 
 ## Growth gates
 Do not buy traffic until the catalogue contains enough current, authorised offers, outbound links are tested, analytics are correctly configured, privacy controls are reviewed and at least one affiliate programme has approved the publisher. Scale content based on measured useful engagement, not vanity views.
+
+
+## First merchant acquisition targets (research candidates only)
+Start with programmes that publicly identify support for voucher/deal publishers. Viking Direct Ireland explicitly lists discount-code and voucher websites as supported publisher channels. Bulk Ireland requires affiliates to use only affiliate-specific codes issued to the approved publisher. Meaghers Pharmacy has a direct affiliate programme with product exclusions; Zooplus Ireland has an Awin programme profile. Very Ireland, Brown Thomas, Arnotts and smartphoto also publish affiliate routes, but each must be checked for current country availability and coupon-site rules before applying.
+
+See PARTNER-OUTREACH-PIPELINE.md for the source links, caveats, status tracker and a direct merchant outreach email. These are prospects only: CICAN has no confirmed acceptance or merchant relationship until the relevant programme approves the application.
+
+## Offer publishing workflow
+Use OFFER-REVIEW-CHECKLIST.md for every item and offer-submission-template.json as the starting data shape. The public catalogue remains intentionally empty until a promotion has an authorised source and destination, permitted channel, region and conditions. Offer cards show the source and check date; expired offers are hidden by the website and caught by the build validator.
+
+## Social production
+Use SOCIAL-CONTENT-KIT.md for twelve ready-to-adapt posts and a four-week calendar. Posts that refer to live promotions must be edited with current evidence before publication. The build-in-public message is suitable while the catalogue is empty; never imply that the site already has active offers.
