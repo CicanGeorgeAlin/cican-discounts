@@ -20,6 +20,6 @@ jobs:
         with:
           node-version: 20
       - name: Check JavaScript syntax
-        run: node --check app.js && node --check analytics.js && node --check analytics-config.js && node --check scripts/validate-site.mjs
+        run: node --check app.js && node --check analytics.js && node --check analytics-config.js && node --check scripts/validate-site.mjs && node --check scripts/prepare-offer-import.mjs
       - name: Validate website and offer data
         run: node scripts/validate-site.mjs
