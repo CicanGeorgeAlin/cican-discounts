@@ -15,7 +15,8 @@ https://cicangeorgealin.github.io/cican-discounts/
 Never invent codes, prices, expiry dates, partnerships or savings claims. A joined affiliate programme is not itself a verified consumer offer.
 
 ## Affiliate partnerships
-- [Awin partner register](AFFILIATE-PARTNER-REGISTER.md)
+- [Affiliate partner register](AFFILIATE-PARTNER-REGISTER.md)
+- [Trip.com integration readiness](TRIPCOM-INTEGRATION-READINESS.md)
 - [Affiliate and merchant outreach pipeline](PARTNER-OUTREACH-PIPELINE.md)
 - [Offer review checklist](OFFER-REVIEW-CHECKLIST.md)
 - [Offer submission template](offer-submission-template.json)\n- [Partner offer import review](PARTNER-OFFER-IMPORT.md)\n- Run `node scripts/prepare-offer-import.mjs partner-export.json` to prepare a draft-only review file; nothing is published automatically.
