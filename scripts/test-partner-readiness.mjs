@@ -6,7 +6,7 @@ const isoDeclaration=source.slice(source.indexOf('const ISO_COUNTRIES='),source.
 const start=source.indexOf(' function isoDate(s){');
 const end=source.indexOf('\n function render()',start);
 assert.ok(start>=0&&end>start,'readiness functions must exist');
-const readiness=runInNewContext('(()=>{'+source.slice(start,end)+';return readiness})()');
+const readiness=runInNewContext('(()=>{'+isoDeclaration+source.slice(start,end)+';return readiness})()');
 const parserStart=source.indexOf(' function parseMarketChecks(');
 const parserEnd=source.indexOf('\n function render()',parserStart);
 assert.ok(parserStart>=0&&parserEnd>parserStart,'evidence parsers must exist');
