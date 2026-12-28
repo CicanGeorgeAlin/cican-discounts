@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { runInNewContext } from 'node:vm';
 const source=readFileSync('partner-workspace.js','utf8');
 const start=source.indexOf(' function isoDate(s){');
-const end=source.indexOf('\\n function render()',start);
+const end=source.indexOf('\n function render()',start);
 assert.ok(start>=0&&end>start,'readiness functions must exist');
 const readiness=runInNewContext('('+source.slice(start,end).trim()+')');
 const good=()=>({status:'joined',placement:'approved',market:'confirmed',markets:'US',marketChecks:[{country:'US',publisher:'confirmed',customer:'confirmed',availability:'confirmed',placement:'confirmed',evidenceUrl:'https://example.org/terms',checked:'2026-12-28'}]});
