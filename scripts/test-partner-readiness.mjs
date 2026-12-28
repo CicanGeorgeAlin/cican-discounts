@@ -46,7 +46,8 @@ for(const field of ['publisher','customer','availability','placement']){const x=
 {const x=good();x.marketChecks[0].customer='denied';assert.equal(readiness(x).programmeReady,false);}
 {const x=good();x.marketChecks[0].evidenceUrl='http://example.org';assert.equal(readiness(x).programmeReady,false);}
 {const x=good();x.marketChecks[0].checked='2026-02-30';assert.equal(readiness(x).programmeReady,false);}
-{const x=good();x.markets='IE';assert.equal(readiness(x).programmeReady,false);}\n{const x=good();x.markets='ZZ';assert.equal(readiness(x).programmeReady,false,'unknown two-letter declared country rejected');}
+{const x=good();x.markets='IE';assert.equal(readiness(x).programmeReady,false)}
+{const x=good();x.markets='ZZ';assert.equal(readiness(x).programmeReady,false,'unknown two-letter declared country rejected');}
 {const x=good();x.marketChecks.push({...x.marketChecks[0]});assert.equal(readiness(x).programmeReady,false);}
 {const x=good();x.status='applied';assert.equal(readiness(x).programmeReady,false);}
 {const x=good();x.placement='unknown';assert.equal(readiness(x).programmeReady,false);}
