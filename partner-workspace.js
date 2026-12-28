@@ -76,6 +76,39 @@ let records=[];try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(Arra
   }
   return result;
  }
+ function validateBackup(d){
+  if(!d||d.format!=='cican-partner-workspace'||d.version!==1||!Array.isArray(d.records))throw Error('Unsupported backup format or version.');
+  const ids=new Set(),allowed=['id','name','network','status','placement','market','markets','marketChecks','offerChecks','nextAction','evidence','checked'];
+  for(const [i,r] of d.records.entries()){
+   const label='Record '+(i+1);
+   if(!r||typeof r!=='object'||Array.isArray(r)||Object.keys(r).some(k=>!allowed.includes(k)))throw Error(label+': invalid object or unexpected field.');
+   if(typeof r.id!=='string'||!r.id.trim()||r.id.length>120||ids.has(r.id))throw Error(label+': missing, oversized or duplicate ID.');
+   ids.add(r.id);
+   if(typeof r.name!=='string'||!r.name.trim()||r.name.length>200)throw Error(label+': name is missing or invalid.');
+   for(const k of ['network','markets','nextAction','evidence','checked'])if(r[k]!==undefined&&typeof r[k]!=='string')throw Error(label+': '+k+' must be text.');
+   if(!statuses.includes(r.status)||!['approved','denied','unknown'].includes(r.placement)||!['confirmed','denied','unknown'].includes(r.market))throw Error(label+': invalid relationship, placement or market status.');
+   const codes=String(r.markets||'').split(',').map(x=>x.trim()).filter(Boolean);
+   if(codes.some(x=>!/^[A-Z]{2}$/.test(x))||new Set(codes).size!==codes.length)throw Error(label+': declared markets must be unique two-letter uppercase ISO codes.');
+   if(r.checked&&!isoDate(r.checked))throw Error(label+': invalid last-checked date.');
+   if(r.marketChecks!==undefined){
+    if(!Array.isArray(r.marketChecks))throw Error(label+': marketChecks must be an array.');
+    const seen=new Set();
+    for(const x of r.marketChecks){
+     if(!x||typeof x!=='object'||Array.isArray(x)||!/^[A-Z]{2}$/.test(x.country||'')||seen.has(x.country)||!['publisher','customer','availability','placement'].every(k=>['confirmed','denied','unknown'].includes(x[k]))||typeof x.evidenceUrl!=='string'||!/^https:\/\//.test(x.evidenceUrl)||!isoDate(x.checked))throw Error(label+': invalid or duplicate country evidence row.');
+     seen.add(x.country);
+    }
+   }
+   if(r.offerChecks!==undefined){
+    if(!Array.isArray(r.offerChecks))throw Error(label+': offerChecks must be an array.');
+    const seen=new Set();
+    for(const x of r.offerChecks){
+     if(!x||typeof x!=='object'||Array.isArray(x)||typeof x.id!=='string'||!x.id.trim()||seen.has(x.id)||typeof x.benefit!=='string'||!['confirmed','denied','unknown'].includes(x.permission)||!['confirmed','denied','unknown'].includes(x.trackingStatus)||!Array.isArray(x.countries)||x.countries.some(v=>typeof v!=='string'||!/^[A-Z]{2}$/.test(v))||new Set(x.countries).size!==x.countries.length||typeof x.terms!=='string'||!isoDate(x.expiry)||typeof x.evidenceUrl!=='string'||!/^https:\/\//.test(x.evidenceUrl)||!isoDate(x.checked))throw Error(label+': invalid or duplicate offer evidence row.');
+     seen.add(x.id);
+    }
+   }
+  }
+  return d.records;
+ }
  function render(){const report=records.map(r=>({record:r,result:readiness(r)}));$('readiness-report').innerHTML=report.map(({record:r,result:x})=>'<article class=\"readiness-card\"><h3>'+esc(r.name)+'</h3><p><strong>Programme setup:</strong> '+(x.programmeReady?'Ready for offer review':'Not ready')+'</p><p><strong>Countries passing checks:</strong> '+esc(x.validCountries.join(', ')||'None')+'</p><ul>'+x.missing.map(m=>'<li>'+esc(m)+'</li>').join('')+'</ul><p><strong>Offer evidence:</strong> '+(x.offerReady?'Evidence complete — manual publication review still required':'Not complete')+'</p><ul>'+x.offerMissing.map(m=>'<li>'+esc(m)+'</li>').join('')+'</ul><p><strong>Publication:</strong> Always manual; workspace never publishes an offer.</p></article>').join('')||'<p>No partner records to assess.</p>';$('readiness-summary').textContent=report.filter(x=>x.result.programmeReady).length+' programme(s) ready for offer review · '+report.filter(x=>!x.result.programmeReady).length+' need evidence · '+report.reduce((n,x)=>n+x.result.offers.filter(o=>o.complete).length,0)+' customer offer(s) evidence-complete (manual review still required).';const f=$('status-filter').value,q=$('partner-search').value.toLowerCase().trim(),shown=records.filter(r=>(f==='all'||r.status===f)&&[r.name,r.network,r.nextAction].join(' ').toLowerCase().includes(q));$('workspace-stats').innerHTML=[['Total',records.length],['Joined',records.filter(r=>r.status==='joined').length],['Applied',records.filter(r=>r.status==='applied').length],['Need review',records.filter(r=>r.placement!=='approved'||r.market!=='confirmed'||!r.evidence).length]].map(([k,v])=>'<div class="workspace-stat"><strong>'+v+'</strong><span>'+k+'</span></div>').join('');$('partner-records').innerHTML=shown.map(r=>'<article class="workspace-record"><div><span class="workspace-status">'+esc(r.status)+'</span><h3>'+esc(r.name)+'</h3><p>'+esc(r.network||'Network not specified')+'</p><p>Placement: '+esc(r.placement)+' · Market evidence: '+esc(r.market)+' · Countries: '+esc(r.markets||'Not recorded')+'</p><p>Country checks: '+esc(marketSummary(r))+'</p><p>Next: '+esc(r.nextAction||'No next action recorded')+'</p><small>Evidence: '+esc(r.evidence||'Missing')+' · Checked: '+esc(r.checked||'Not recorded')+'</small></div><button data-edit="'+esc(r.id)+'">Edit</button></article>').join('');$('workspace-empty').hidden=shown.length>0}
  function edit(r){$('partner-editor').hidden=false;$('editor-title').textContent=r?'Edit partner':'Add partner';$('record-id').value=r?.id||'';$('partner-name').value=r?.name||'';$('partner-network').value=r?.network||'';$('relationship-status').value=r?.status||'prospect';$('placement-status').value=r?.placement||'unknown';$('market-status').value=r?.market||'unknown';$('market-codes').value=r?.markets||'';$('next-action').value=r?.nextAction||'';$('evidence-ref').value=r?.evidence||'';$('checked-date').value=r?.checked||'';$('market-checks').value=(r?.marketChecks||[]).map(x=>[x.country,x.publisher,x.customer,x.availability,x.placement,x.evidenceUrl,x.checked].join('|')).join('\n');$('offer-checks').value=(r?.offerChecks||[]).map(x=>[x.id,x.benefit,x.permission,x.trackingStatus,(x.countries||[]).join(','),x.terms,x.expiry,x.evidenceUrl,x.checked].join('|')).join('\n');$('delete-record').hidden=!r;$('partner-editor').scrollIntoView({behavior:'smooth'})}
  const save=()=>{localStorage.setItem(KEY,JSON.stringify(records));render()};
@@ -84,6 +117,6 @@ let records=[];try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(Arra
  $('partner-form').onsubmit=e=>{e.preventDefault();const markets=$('market-codes').value.toUpperCase().split(',').map(x=>x.trim()).filter(Boolean);if(markets.some(x=>!/^[A-Z]{2}$/.test(x))){alert('Use comma-separated two-letter ISO country codes.');return}let marketChecks,offerChecks;try{marketChecks=parseMarketChecks($('market-checks').value);offerChecks=parseOfferChecks($('offer-checks').value)}catch(err){alert(err.message);return}const id=$('record-id').value||'p-'+Date.now().toString(36),old=records.find(r=>r.id===id),r={id,name:$('partner-name').value.trim(),network:$('partner-network').value.trim(),status:$('relationship-status').value,placement:$('placement-status').value,market:$('market-status').value,markets:markets.join(', '),marketChecks,offerChecks,nextAction:$('next-action').value.trim(),evidence:$('evidence-ref').value.trim(),checked:$('checked-date').value};if(old)records=records.map(x=>x.id===id?r:x);else records.push(r);save();$('partner-editor').hidden=true};
  $('delete-record').onclick=()=>{const id=$('record-id').value;if(id&&confirm('Delete this local partner record?')){records=records.filter(r=>r.id!==id);save();$('partner-editor').hidden=true}};
  $('export-data').onclick=()=>{const blob=new Blob([JSON.stringify({format:'cican-partner-workspace',version:1,records},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='cican-partner-workspace-backup.json';a.click();URL.revokeObjectURL(url)};
- $('import-data').onchange=async e=>{const file=e.target.files?.[0];if(!file)return;try{const d=JSON.parse(await file.text());if(d.format!=='cican-partner-workspace'||!Array.isArray(d.records)||!d.records.every(r=>r&&typeof r.id==='string'&&typeof r.name==='string'&&statuses.includes(r.status)))throw Error('Invalid backup format or records');if(confirm('Replace current records with '+d.records.length+' imported records?')){records=d.records;save()}}catch(err){alert('Import failed: '+err.message)}e.target.value=''};
+ $('import-data').onchange=async e=>{const file=e.target.files?.[0];if(!file)return;try{const d=JSON.parse(await file.text());const imported=validateBackup(d);if(confirm('Replace current records with '+imported.length+' imported records?')){records=imported;save()}}catch(err){alert('Import failed: '+err.message)}e.target.value=''};
  render();
 })();
