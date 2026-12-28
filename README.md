@@ -29,6 +29,7 @@ CICAN Discounts has joined Elah Ring, SlayGo Hair and World Businesses for Sale.
 
 ## Development and marketing
 - [Marketing and growth playbook](MARKETING-PLAYBOOK.md)
+- [Legal and trust launch checklist](LEGAL-AND-TRUST-LAUNCH-CHECKLIST.md)
 - [Newsletter integration readiness](NEWSLETTER-INTEGRATION.md)
 - [Offer data standard](OFFER-DATA-STANDARD.md)
 - [Social media content kit](SOCIAL-CONTENT-KIT.md)
