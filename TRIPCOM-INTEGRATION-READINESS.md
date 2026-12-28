@@ -231,3 +231,10 @@ Official references:
 **Account-specific state (founder evidence):** A welcome email was received and the Affiliate Platform is accessible. The user has not yet generated and tested a Trip.com link in the account. CICAN Discounts site registration/approval, actual link attribution, coupon/deals placement permission and any customer discount remain unverified.
 
 **Verification note:** These public pages do not establish that a specific account rate, CICAN Discounts site approval, customer discount or placement permission exists. Recheck all values in the activated account before implementation.
+
+
+## 13. Campaign evidence worksheet
+
+A structured founder worksheet is available in [TRIPCOM-CAMPAIGN-REVIEW-TEMPLATE.md](TRIPCOM-CAMPAIGN-REVIEW-TEMPLATE.md). It captures customer benefit, dates, markets, restrictions, coupon-site permission, account-specific commission, click attribution and publication decision. Missing information must remain “Not confirmed”; do not publish on assumptions.
+
+The official tools FAQ confirms that Promo Campaigns are time-limited, can include deals for the audience, and have a native **Share** action to generate a campaign link. It also explicitly says only platform-generated affiliate links should be used and they must not be modified. [Official tools FAQ](https://www.trip.com/partners/help/faq/tools).
