@@ -39,6 +39,8 @@ for(const [i,o] of offers.entries()){
  if(o.status&&!statuses.has(o.status))errors.push('Offer '+n+' has unsupported status '+o.status+'.');
  if(o.url&&!https(o.url))errors.push('Offer '+n+' destination must use HTTPS.');
  if(o.status==='verified'){
+  if(o.promotionPermission!==true)errors.push('Verified offer '+n+' needs explicit promotionPermission evidence.');
+  if(o.placementApproved!==true)errors.push('Verified offer '+n+' needs explicit placementApproved evidence.');
   if(!Array.isArray(o.markets)||o.markets.length===0)errors.push('Verified offer '+n+' needs a non-empty markets array of ISO country codes.');
   else for(const market of o.markets)if(!/^[A-Z]{2}$/.test(market))errors.push('Offer '+n+' has invalid market code '+market+'.');
   if(!https(o.sourceUrl))errors.push('Verified offer '+n+' needs an HTTPS sourceUrl.');
