@@ -1,12 +1,24 @@
-# CICAN Discounts — Awin partner register
+# CICAN Discounts — Affiliate partner register
 
 **Strategy:** International from launch. CICAN Discounts is not restricted to Ireland.
 **Owner:** CICAN GEORGE ALIN
-**Last updated:** 2026-12-27
+**Last updated:** 2026-12-28
 
 This is a public operational summary. It deliberately excludes publisher IDs, private account data, non-public tracking URLs and credentials. A programme being joined does not mean a specific promotion is approved or verified.
 
 ## Joined programmes
+
+### Travel affiliate accounts newly accepted
+
+| Programme | Evidence in founder-supplied email | Confirmed account status | Still to verify |
+|---|---|---|---|
+| Viator | Email subject: “You're in! Welcome to the Viator Partner Program”; message says partners can integrate experiences using Viator links and dynamic widgets. | Welcome/acceptance email received. | Confirm account access, CICAN Discounts website approval, coupon/deals placement permission, commission, attribution, payout, countries and offer-specific terms. No customer discount is implied. |
+| Omio | “Welcome to Omio” email thanks the recipient for becoming an Omio Affiliate and describes next steps. | Welcome email received. | Confirm account login and website approval, publisher type, allowed promotional channels, commission, attribution, payout, eligible countries and offer-specific terms. No customer discount is implied. |
+| Trip.com | “Welcome to join Trip.com Affiliate Program” email says the affiliate platform can now be accessed and affiliate tools used. | Welcome/onboarding email received; treat as accepted into the affiliate platform, subject to the live account terms. | Confirm account access, site approval, promotional model, commission, attribution, payout, eligible products/countries and tracking-link rules. Do not copy or publish the private Alliance ID. No customer discount is implied. |
+
+These emails establish a welcome/onboarding milestone, not proof that every placement, market, advertiser offer or customer discount is approved. Keep account identifiers and private tracking links out of this repository.
+
+
 
 | Advertiser | Partnership status | Confirmed commission | Attribution / cookie | Confirmed market | Current action |
 |---|---|---:|---|---|---|
@@ -69,9 +81,9 @@ This is a public operational summary. It deliberately excludes publisher IDs, pr
 
 
 
-## Trip.com — direct affiliate application
+## Trip.com — direct affiliate programme
 
-**Application status:** Submitted; under review (publisher screenshot dated 2026-12-27).
+**Application status:** Welcome/onboarding email received (founder-supplied screenshot dated 2026-12-28). The email says the affiliate platform can now be accessed. Treat the publisher account as accepted; confirm live account settings and site approval before promotion.
 **Account type selected:** Affiliate Partner.
 **Publisher category selected:** Cashback & Coupon.
 **Description submitted:** CICAN Discounts is an international deals and travel discovery website sharing curated offers, travel recommendations and affiliate links with customers across multiple markets.
@@ -89,14 +101,14 @@ This is a public operational summary. It deliberately excludes publisher IDs, pr
 - Test links and landing pages before publishing any offer.
 - Do not claim a discount, special rate or universal destination availability without offer-specific evidence.
 
-**Important:** Application submitted does not mean accepted. No Trip.com tracking links or public offers have been added yet.
+**Important:** Welcome email received, but commission, eligible markets, publisher placement permission and offer-specific customer benefits are not yet verified. No Trip.com tracking links or public offers have been added.
 
-## Viator — direct affiliate application
+## Viator — direct affiliate programme
 
-**Application status:** Submitted; account verification is in review (publisher screenshot dated 2026-12-28).
+**Application status:** Welcome/acceptance email received with subject “You're in! Welcome to the Viator Partner Program” (founder-supplied screenshot dated 2026-12-28).
 **Primary promotional channel selected:** Company/Business Website.
 **Business category selected:** Coupon/Cashback sites.
-**Verification notice:** Platform states account verification may take up to 72 hours. The onboarding wizard says verification is required before creating the first tracking link.
+**Welcome email:** The message says partners can integrate experiences into a website or blog using Viator links and dynamic widgets. Verify current account access and any remaining onboarding steps.
 
 ### Next checks after approval
 - Confirm the account is approved and complete any remaining onboarding steps.
@@ -106,7 +118,7 @@ This is a public operational summary. It deliberately excludes publisher IDs, pr
 - Generate tracking links only from the approved account and test the destination.
 - Add Viator offers only after checking a specific experience, live price, booking conditions, cancellation terms and destination eligibility.
 
-**Important:** Verification pending is not programme approval. No Viator tracking links, discount codes or public offers have been added.
+**Important:** The welcome email confirms a partner-programme welcome milestone. It does not by itself confirm coupon/deals placement approval, market eligibility or any customer discount. No Viator tracking links, discount codes or public offers have been added.
 
 
 ## impact.com — marketplace application
@@ -124,3 +136,17 @@ This is a public operational summary. It deliberately excludes publisher IDs, pr
 - Record each accepted advertiser, commission, cookie window, market eligibility and promotional restrictions before publishing offers.
 
 **Important:** impact.com marketplace application pending is not the same as approval by any individual advertiser. No impact.com advertiser partnerships or public offers are confirmed by this screenshot.
+
+
+## Omio — direct affiliate programme
+
+**Application status:** Welcome email received, subject “Welcome to Omio” (founder-supplied screenshot dated 2026-12-28). The email thanks the recipient for becoming an Omio Affiliate and outlines next steps.
+
+### Next checks
+- Sign in through the official affiliate platform link in the email and confirm the account is active.
+- Confirm CICAN Discounts is approved as a publisher website and whether coupon/deals or cashback placements are permitted.
+- Record commission, qualifying transaction, attribution, payout, eligible countries and products from the live account terms.
+- Generate links only from the approved account; keep private identifiers and tracking URLs out of this repository.
+- Do not call ordinary transport booking links discounts. Publish only verified customer benefits with market-specific terms.
+
+**Important:** Welcome email received; exact market eligibility, placement permission and customer offers are not yet confirmed. No Omio tracking links or public offers have been added.
