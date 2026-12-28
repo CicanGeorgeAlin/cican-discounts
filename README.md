@@ -22,6 +22,7 @@ Never invent codes, prices, expiry dates, partnerships or savings claims. A join
 - [Affiliate partner register](AFFILIATE-PARTNER-REGISTER.md)
 - [Viator partner review](VIATOR-PARTNER-REVIEW.md)
 - [Trip.com integration readiness](TRIPCOM-INTEGRATION-READINESS.md)
+- [Awin first-offer partner audit](AWIN-FIRST-OFFER-AUDIT.md)
 - [Omio tracking setup clarification](OMIO-TRACKING-SETUP-CLARIFICATION.md)
 - [Trip.com campaign review worksheet](TRIPCOM-CAMPAIGN-REVIEW-TEMPLATE.md)
 - [Launch handover and owner action register](LAUNCH-HANDOVER.md)
