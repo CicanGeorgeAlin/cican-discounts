@@ -58,7 +58,7 @@ let records=[];try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(Arra
   const result=[];
   for(const line of String(raw||'').split(/\r?\n/).map(x=>x.trim()).filter(Boolean)){
    const p=line.split('|').map(x=>x.trim());
-   if(p.length!==7||!/^[A-Z]{2}$/.test(p[0])||p.slice(1,5).some(x=>!['confirmed','denied','unknown'].includes(x))||!/^https:\/\//.test(p[5])||!/^\d{4}-\d{2}-\d{2}$/.test(p[6]))throw Error('Each country check needs 7 fields: ISO code|publisher|customer|availability|placement|HTTPS evidence URL|YYYY-MM-DD. Use confirmed, denied or unknown for each status.');
+   if(p.length!==7||!/^[A-Z]{2}$/.test(p[0])||p.slice(1,5).some(x=>!['confirmed','denied','unknown'].includes(x))||!/^https:\/\//.test(p[5])||!isoDate(p[6]))throw Error('Each country check needs 7 fields: ISO code|publisher|customer|availability|placement|HTTPS evidence URL|YYYY-MM-DD. Use confirmed, denied or unknown for each status.');
    if(result.some(x=>x.country===p[0]))throw Error('Duplicate country code: '+p[0]);
    result.push({country:p[0],publisher:p[1],customer:p[2],availability:p[3],placement:p[4],evidenceUrl:p[5],checked:p[6]});
   }
@@ -68,7 +68,7 @@ let records=[];try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(Arra
   const result=[];
   for(const line of String(raw||'').split(/\r?\n/).map(x=>x.trim()).filter(Boolean)){
    const p=line.split('|').map(x=>x.trim());
-   if(p.length!==9||!p[0]||!['confirmed','denied','unknown'].includes(p[2])||!['confirmed','denied','unknown'].includes(p[3])||!/^https:\/\//.test(p[7])||!/^\d{4}-\d{2}-\d{2}$/.test(p[8]))throw Error('Each offer row needs 9 fields: ID|actual customer benefit|permission status|tracking destination status|ISO countries comma-separated|terms|expiry YYYY-MM-DD|HTTPS evidence URL|checked YYYY-MM-DD.');
+   if(p.length!==9||!p[0]||!['confirmed','denied','unknown'].includes(p[2])||!['confirmed','denied','unknown'].includes(p[3])||!/^https:\/\//.test(p[7])||!isoDate(p[6])||!isoDate(p[8]))throw Error('Each offer row needs 9 fields: ID|actual customer benefit|permission status|tracking destination status|ISO countries comma-separated|terms|expiry YYYY-MM-DD|HTTPS evidence URL|checked YYYY-MM-DD.');
    const countries=p[4].split(',').map(x=>x.trim()).filter(Boolean);
    if(countries.some(x=>!/^[A-Z]{2}$/.test(x))||new Set(countries).size!==countries.length)throw Error('Offer countries must be unique two-letter uppercase ISO codes.');
    if(result.some(x=>x.id===p[0]))throw Error('Duplicate offer ID: '+p[0]);
