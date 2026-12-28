@@ -1,0 +1,141 @@
+# CICAN Discounts — Trip.com integration readiness
+
+**Status:** Publisher application submitted; awaiting Trip.com review.  
+**Website:** https://cicangeorgealin.github.io/cican-discounts/  
+**Rule:** This document prepares the integration. It does not imply acceptance, tracking access, a special rate, or permission to publish any promotion.
+
+## 1. Approval gate
+
+Do not create or publish Trip.com affiliate links until all of these are true:
+
+- The Trip.com publisher account is approved.
+- CICAN Discounts is accepted/verified in **Manage My Sites**.
+- The current affiliate agreement and programme rules have been reviewed.
+- The account exposes authorised tracking-link or deep-link tools.
+- The proposed placement and traffic source are permitted.
+- The specific product, destination, market and booking conditions have been checked.
+
+Keep the approval email and relevant programme terms as evidence in the private operational record. Never commit account credentials, private publisher identifiers or confidential dashboard screenshots to this public repository.
+
+## 2. Website registration checklist
+
+After approval, open **Manage My Sites** and add:
+
+- Site name: CICAN Discounts
+- Website URL: https://cicangeorgealin.github.io/cican-discounts/
+- Site type/category: cashback/coupon or content site, whichever accurately matches the platform's available options and rules
+- Description: independent international deals and travel discovery website
+- Traffic sources: disclose only channels actually used
+
+Do not select cashback, coupon distribution, paid search, email, social or sub-network methods unless CICAN Discounts actually uses them and Trip.com expressly permits them. If Trip.com does not accept coupon publishers or the site's model, ask its support team for written clarification before proceeding.
+
+## 3. Commercial terms to capture
+
+Record the current dashboard/agreement values; do not copy old promotional rates from third-party pages:
+
+| Field | Value to record |
+|---|---|
+| Account approval date | Pending |
+| Website approval status | Pending |
+| Commission by product | Pending |
+| Qualifying action | Pending |
+| Attribution/cookie window | Pending |
+| App vs website attribution | Pending |
+| Eligible booking countries | Pending |
+| Eligible traveller/residence countries | Pending |
+| Payout threshold and currency | Pending |
+| Payment schedule and method | Pending |
+| Cancellation/refund/reversal rules | Pending |
+| Coupon/deal-site permission | Pending |
+| Paid search/trademark restrictions | Pending |
+| Social/email/content restrictions | Pending |
+| Link and creative approval rules | Pending |
+
+Commission may vary by product and transaction. A displayed maximum is not a guaranteed rate or a customer discount.
+
+## 4. Offer-level travel verification
+
+Every future public Trip.com offer must be a separate verified record for its actual eligible market. Check:
+
+- Product type: hotel, flight, train, attraction, tour or other booking.
+- Exact destination and travel dates, if relevant.
+- Traveller eligibility and booking country.
+- Currency and total price at checkout.
+- Taxes, fees, baggage, cancellation and refund conditions.
+- Whether a public discount/code is genuinely available and authorised for this publisher placement.
+- Whether the tracking URL leads to the correct product and retains the required affiliate attribution.
+- Source URL and date checked.
+- Expiry date only when explicitly stated by the source.
+
+Do not turn an ordinary booking link into a “discount” claim. A listing or destination page can be useful travel content, but it is not a promotion unless a real consumer saving or special offer is substantiated.
+
+## 5. Safe integration design
+
+When authorised tracking links are available:
+
+1. Keep the existing offer catalogue and exact-market filtering.
+2. Add only Trip.com offers with an explicit ISO country-code `markets` array.
+3. Use a market-specific title and conditions where price, inventory or eligibility differs.
+4. Preserve the affiliate disclosure near the offer and in the site-wide disclosure page.
+5. Test the final link on mobile and desktop, including redirect and destination.
+6. Confirm the merchant checkout remains authoritative for availability and final price.
+7. Run the site's validator and inspect the deployed GitHub Pages website.
+
+Do not store account passwords, API keys, private publisher IDs or confidential data in the repository. Do not scrape the affiliate dashboard or automate account actions.
+
+## 6. Draft offer record — do not publish
+
+Use this structure only after an actual promotion is approved and verified. Replace every placeholder with evidence; keep `status` as `draft` during review.
+
+```json
+{
+  "id": "tripcom-example-market-offer",
+  "merchant": "Trip.com",
+  "category": "travel",
+  "title": "Exact authorised promotion title",
+  "description": "Accurate description of the verified promotion and its material conditions.",
+  "region": "Replace with verified market",
+  "markets": ["GB"],
+  "url": "https://replace-with-authorised-tracking-url.example/",
+  "sourceUrl": "https://replace-with-official-offer-source.example/",
+  "status": "draft",
+  "checkedAt": "YYYY-MM-DD",
+  "expires": "YYYY-MM-DD",
+  "code": "",
+  "conditions": "State eligibility, dates, exclusions, cancellation and other material terms.",
+  "affiliate": true
+}
+```
+
+The example market and URLs are placeholders, not evidence that an offer exists in that market.
+
+## 7. Support questions if terms are unclear
+
+Ask Trip.com affiliate support:
+
+1. Is a coupon/deals directory such as CICAN Discounts eligible under this programme?
+2. Must each website or social channel be separately approved?
+3. Which countries may CICAN Discounts target, and are there restrictions on visitors' residence or booking currency?
+4. Are public discount codes allowed, and how are approved codes supplied?
+5. What are the current commission rates by product and qualifying action?
+6. What attribution window applies to website bookings versus app bookings?
+7. What are the payout threshold, schedule, method and cancellation/reversal rules?
+8. Are deep links, widgets, feeds or APIs available, and what are their usage requirements?
+
+## 8. Go-live checklist
+
+- [ ] Account approved
+- [ ] CICAN Discounts website approved
+- [ ] Current terms reviewed and archived privately
+- [ ] Coupon/deals publisher model explicitly allowed
+- [ ] Market and booking eligibility confirmed
+- [ ] Commission and attribution captured
+- [ ] Payout details understood
+- [ ] Authorised tracking link generated
+- [ ] Destination and tracking tested
+- [ ] Specific consumer offer verified
+- [ ] Affiliate disclosure checked
+- [ ] Offer passes `node scripts/validate-site.mjs`
+- [ ] GitHub Pages deployment checked
+
+**Until every relevant gate is satisfied, keep the Trip.com public offer catalogue empty.**
