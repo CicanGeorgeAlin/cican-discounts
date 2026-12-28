@@ -1,7 +1,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 
 const required = [
-  'index.html','travel.html','styles.css','app.js','offers.js','analytics-config.js','analytics.js',
+  'index.html','travel.html','partners.html','partners.js','styles.css','app.js','offers.js','analytics-config.js','analytics.js',
   'about.html','disclosure.html','privacy.html','terms.html','verification.html',
   'savings-guide.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html',
   'favicon.svg','sitemap.xml','robots.txt','404.html','MARKETING-PLAYBOOK.md',
@@ -14,6 +14,8 @@ const html=read('index.html'), app=read('app.js'), source=read('offers.js');
 const requiredIds=['search-form','search-input','offer-grid','empty-note','offer-count','year','market-select','market-note'];
 const absent=requiredIds.filter(id=>!html.includes('id="'+id+'"'));
 if(absent.length){console.error('Homepage missing required elements:',absent.join(', '));process.exit(1);}
+const partnerJs=read('partners.js');
+if(!partnerJs.includes("markets:['US']")||!partnerJs.includes('Programme relationship only')||!partnerJs.includes("market==='OTHER'")){console.error('Partner directory must enforce recorded market scope and distinguish programme status from customer discounts.');process.exit(1);}
 if(!app.includes('Intl.DisplayNames')||!app.includes('o.markets.includes(market)')){console.error('Global country selector or exact-country eligibility filter missing.');process.exit(1);}
 if(!app.includes('data-offer-id')||!app.includes("o.status==='verified'")||!app.includes('Promotion source')||!app.includes('Checked: ')||!app.includes('o.markets.includes(market)')){console.error('Offer rendering, provenance, outbound attribution or market filter guard missing.');process.exit(1);}
 const match=source.match(/window\.CICAN_OFFERS\s*=\s*(\[[\s\S]*?\]);/);
@@ -51,7 +53,7 @@ if(!config.includes('CICAN_ANALYTICS_CONFIG'))errors.push('Analytics configurati
 const privacy=read('privacy.html');
 if(!privacy.toLowerCase().includes('analytics')||!privacy.toLowerCase().includes('newsletter'))errors.push('Privacy notice must describe analytics and newsletter status.');
 const sitemap=read('sitemap.xml');
-for(const page of ['travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!sitemap.includes(page))errors.push('Sitemap missing '+page+'.');
-for(const file of ['travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!read(file).includes('rel="canonical"'))errors.push(file+' is missing a canonical URL.');
+for(const page of ['partners.html','travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!sitemap.includes(page))errors.push('Sitemap missing '+page+'.');
+for(const file of ['partners.html','travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!read(file).includes('rel="canonical"'))errors.push(file+' is missing a canonical URL.');
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log('CICAN Discounts validation passed: '+required.length+' required files, '+offers.length+' offer records, verification rules, analytics configuration, privacy notice and sitemap checked.');
