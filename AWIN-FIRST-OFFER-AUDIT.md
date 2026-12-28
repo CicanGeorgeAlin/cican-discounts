@@ -1,0 +1,76 @@
+# CICAN Discounts — Awin first-offer partner audit
+
+**Reviewed:** 28 December 2026  
+**Scope:** Elah Ring, SlayGo Hair and World Businesses for Sale  
+**Decision:** SlayGo Hair is the first Awin advertiser to inspect in My Offers, but none is approved for public publication yet.
+
+## Executive finding
+
+Awin's official guidance confirms that publishers can find advertiser-issued offers and voucher codes in **Toolbox → My Offers**, filter by offer type, status, advertiser, category and region, inspect the offer terms, and copy a tracking link from the offer row. Awin says only advertisers create and manage offers and codes; a missing or invalid code should be referred to the advertiser. The Offers API can automate retrieval later, but requires an Awin API token and developer setup. [Awin: offers and vouchers](https://success.awin.com/articles/en_US/Knowledge/How-do-I-find-an-advertiser-offers-vouchers).
+
+This makes the dashboard's actual offer inventory—not a public commission headline—the correct next evidence source. A joined programme alone does not mean that a live voucher exists or that the publisher's specific coupon website placement is approved.
+
+## Priority 1 — SlayGo Hair: inspect My Offers first
+
+**Why first:** CICAN's supplied programme terms say discount-code promotion is allowed, and the public Awin directory describes SlayGo Hair and advertises “up to 20%” commission. This is a lead for inspection, not proof of the user's account rate or a customer discount. [Awin advertiser directory](https://www.awin.com/us/search/advertiser-directory).
+
+### Dashboard checks
+1. Open Awin → Toolbox → My Offers.
+2. Filter advertiser to SlayGo Hair; region to US; status to active/current; inspect voucher and promotional offer types.
+3. Open Terms for each candidate and record the exact code, offer benefit, start/end dates, product exclusions, minimum spend, eligible customers, shipping destinations and currency.
+4. Confirm the exact code is issued through the affiliate programme and available to CICAN. Do not use codes from newsletters, social posts or other channels.
+5. Confirm that CICAN Discounts is an approved website and that the coupon/deals placement method is permitted for this account.
+6. Generate the tracking link from the Awin offer row; keep the complete URL private until approved for publication.
+7. Test destination and tracking separately; a page opening alone does not prove attribution.
+
+**Known restrictions:** supplied account evidence lists US as programme market. The account-specific commission and cookie duration remain unconfirmed. Brand bidding restrictions apply; do not run paid search on SlayGo brand terms. Check the current live terms before use.
+
+**Publication state:** HOLD until a current offer, authorised code, US customer eligibility, website/coupon placement approval, terms, tracking and customer benefit are all evidenced.
+
+## Priority 2 — Elah Ring: only if a specific incentive exists
+
+The current public Awin programme profile describes Elah Ring's product and says 10% commission on confirmed sales with a 30-day attribution window. It says selected/qualified partners may access exclusive promotional incentives such as discount codes. It also prohibits unauthorised codes and medical, diagnostic, treatment or guaranteed health claims. [Awin Elah Ring profile](https://ui.awin.com/merchant-profile/131671).
+
+The supplied account screenshot identifies the US programme market. Do not assume international eligibility. Inspect My Offers and ask the advertiser whether a current code or offer has been specifically issued to CICAN. Do not create a discount from the commission rate.
+
+**Publication state:** HOLD until an authorised current customer incentive, US eligibility, CICAN website/coupon placement approval, product terms and compliant copy are confirmed.
+
+## Priority 3 — World Businesses for Sale: not the first consumer discount candidate
+
+The current public Awin profile says the programme pays 20% on each sale of its Business Selling Plan, with top-performing partners potentially earning additional performance bonuses. It lists a 30-day cookie and describes global buyer interest. [Awin programme profile](https://ui.awin.com/merchant-profile/116725).
+
+This is a publisher commission for referring a customer who buys a business-selling plan; it is not itself a discount for a customer. The founder-supplied invitation mentioned AWN10, but its exact authorisation, customer benefit, expiry, country eligibility and code conditions still require confirmation in the Awin programme offer/terms. The current public profile's general global marketplace description does not prove that the affiliate campaign or code is eligible worldwide.
+
+**Publication state:** HOLD. Treat as a business-service referral candidate, not a consumer coupon, unless a current offer explicitly provides a customer saving.
+
+## Awin's correct evidence workflow
+
+Awin's official support article says:
+- Search in **Toolbox → My Offers**.
+- Filter by offer type, status, advertiser, category and region.
+- Open each offer's Terms to check minimum purchase, products and location restrictions.
+- Copy the tracking link from the offer's Deeplink column.
+- Only advertisers create/manage their offers; exclusive or single-use codes are not automatically available to all publishers. [Awin support](https://success.awin.com/articles/en_US/Knowledge/How-do-I-find-an-advertisers-offers-vouchers).
+
+Awin also says commission rates for joined programmes can be checked in **Advertisers → My Programmes → advertiser → Commission Rates**. Use that dashboard for CICAN's actual rate, not public “up to” marketing. [Awin commission-rate guide](https://success.awin.com/s/article/How-can-i-view-advertiser-commission-rate?language=en_US).
+
+## Founder evidence worksheet
+
+For each candidate, record privately:
+- Advertiser and Awin programme ID (do not publish private publisher identifiers).
+- My Offers offer title and offer ID (non-sensitive reference).
+- Offer type and current status.
+- Exact customer benefit, code and currency.
+- Start/end dates, minimum spend, products and exclusions.
+- Eligible customer country/countries.
+- Shipping/delivery availability and cost where relevant.
+- Whether CICAN's registered website and coupon/deals method are approved.
+- Awin account commission group and attribution terms.
+- Tracking destination test and separately observed click report.
+- Source evidence URL and checked date.
+
+Do not put the private tracking URL, publisher ID, login details or account screenshots containing identifiers in public Git.
+
+## Final rule
+
+No Awin offer is approved by this audit. The public catalogue stays empty until the exact live offer and its conditions are verified, the intended placement and market are authorised, the tracking link is generated from Awin, and the owner approves the public copy.
