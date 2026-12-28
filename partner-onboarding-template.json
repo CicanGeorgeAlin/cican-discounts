@@ -1,0 +1,62 @@
+{
+  "partnerName": "Advertiser name",
+  "network": "Network or direct",
+  "programmeIdPrivate": "KEEP OUT OF PUBLIC REPOSITORY",
+  "relationshipStatus": "applied",
+  "applicationDate": "YYYY-MM-DD",
+  "evidence": [
+    {
+      "type": "programme_terms",
+      "url": "https://example.com/official-terms",
+      "checkedAt": "YYYY-MM-DD",
+      "confidence": "official",
+      "notes": "Summarise the exact fact supported."
+    }
+  ],
+  "placements": {
+    "website": "unknown",
+    "voucher": "unknown",
+    "cashback": "unknown",
+    "email": "unknown",
+    "social": "unknown",
+    "paidSearch": "unknown"
+  },
+  "markets": [
+    {
+      "countryCode": "US",
+      "publisherEligibility": "unknown",
+      "customerEligibility": "unknown",
+      "deliveryOrBooking": "unknown",
+      "currency": "unknown",
+      "evidenceUrl": "https://example.com/market-terms",
+      "checkedAt": "YYYY-MM-DD"
+    }
+  ],
+  "commission": {
+    "rate": "unconfirmed",
+    "basis": "unconfirmed",
+    "qualifyingEvent": "unconfirmed",
+    "attributionWindow": "unconfirmed",
+    "reversalTerms": "unconfirmed",
+    "payoutThreshold": "unconfirmed",
+    "currency": "unconfirmed"
+  },
+  "tracking": {
+    "approvedTrackingLinkAvailable": false,
+    "privateTrackingLink": "KEEP OUT OF PUBLIC REPOSITORY",
+    "destinationDomain": "merchant.example"
+  },
+  "restrictions": [
+    "Record prohibited claims, channels, coupon terms, trademark and traffic rules."
+  ],
+  "contact": {
+    "supportRoute": "official network or advertiser support",
+    "lastContactDate": "YYYY-MM-DD"
+  },
+  "review": {
+    "reviewer": "CICAN",
+    "status": "draft",
+    "nextReviewDate": "YYYY-MM-DD",
+    "notes": "Do not publish until all applicable evidence is confirmed."
+  }
+}
