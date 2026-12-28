@@ -64,7 +64,7 @@ const workspaceHtml=readFileSync('partner-workspace.html','utf8');
 assert.match(source,/records=validateBackup\(\{format:'cican-partner-workspace',version:1,records:x\}\)/,'existing local records are fully validated before hydration');
 assert.match(source,/storageBlocked=true;storageWarning=/,'invalid local data triggers a recovery warning without replacing stored data');
 assert.match(source,/if\(storageBlocked\)\{alert\(/,'editing is blocked while existing local data is invalid');
-assert.match(source,/storageBlocked=false;storageWarning='';save\(\)/,'a valid backup can explicitly recover the workspace');
+assert.match(source,/storageBlocked=false;storageDataUnavailable=false;storageWarning='';save\(\)/,'a valid backup can explicitly recover the workspace');
 assert.match(workspaceHtml,/id="storage-warning"[^>]*role="alert"/,'workspace exposes an accessible recovery warning');
 console.log('Local workspace hydration safety tests passed.');
 
@@ -80,5 +80,5 @@ assert.match(source,/storageBlocked=true;storageWarning=/,'cross-tab conflicts b
 console.log('Cross-tab overwrite protection tests passed.');
 assert.match(source,/storageDataUnavailable=false/,'workspace distinguishes unavailable saved data from ordinary save conflicts');
 assert.match(source,/if\(storageDataUnavailable\)\{alert\(/,'empty exports are blocked when original saved data could not be read');
-assert.match(source,/storageDataUnavailable=false;storageWarning='';save\(\)/,'successful backup import clears the unavailable-data state');
+assert.match(source,/storageBlocked=false;storageDataUnavailable=false;storageWarning='';save\(\)/,'successful backup import clears the unavailable-data state');
 console.log('Workspace recovery export safeguards passed.');
