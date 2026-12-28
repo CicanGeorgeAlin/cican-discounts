@@ -118,10 +118,12 @@ These emails establish a welcome/onboarding milestone, not proof that every plac
 - Confirm CICAN Discounts is listed and accepted as the promotional website.
 - Review the current commission schedule, attribution window, payout threshold and payment terms in the approved account.
 - Confirm permitted coupon/deals placements, eligible products and countries/territories.
-- Generate tracking links only from the approved account and test the destination.
+- Generate tracking links only from the approved account and test the destination. First test completed: Big Bus Tours Dublin — Hop-on Hop-off Tour (`76386P1`), destination page opened successfully (founder-confirmed 28 Dec 2026). Keep the full tracked URL and publisher ID private.
 - Add Viator offers only after checking a specific experience, live price, booking conditions, cancellation terms and destination eligibility.
 
-**Important:** Dashboard access and the five named tool entry points are evidenced. No generated link, shop, selector, widget or banner is yet evidenced as published. Coupon/deals placement approval, market eligibility and any customer discount are still unconfirmed. No Viator tracking links, discount codes or public offers have been added.
+**First link test (founder-confirmed, 28 Dec 2026):** A Viator affiliate URL was generated for Big Bus Tours Dublin — Hop-on Hop-off Tour (product reference `76386P1`; Dublin, Ireland). The founder opened it and confirmed that the destination page works. The supplied URL contains a publisher tracking parameter, so the full URL and publisher ID are intentionally excluded from this public register. This confirms a working destination, not commission attribution, coupon/deals placement permission, customer discount or market-wide eligibility.
+
+**Important:** Dashboard access and the five named tool entry points are evidenced. No shop, selector, widget or banner is yet evidenced as published. Coupon/deals placement approval, market eligibility and any customer discount are still unconfirmed. No Viator tracking links, discount codes or public offers have been added.
 
 
 ## impact.com — marketplace application
