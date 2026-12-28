@@ -6,6 +6,18 @@ const start=source.indexOf(' function isoDate(s){');
 const end=source.indexOf('\n function render()',start);
 assert.ok(start>=0&&end>start,'readiness functions must exist');
 const readiness=runInNewContext('(()=>{'+source.slice(start,end)+';return readiness})()');
+const parserStart=source.indexOf(' function parseMarketChecks(');
+const parserEnd=source.indexOf('\n function render()',parserStart);
+assert.ok(parserStart>=0&&parserEnd>parserStart,'evidence parsers must exist');
+const parsers=runInNewContext('(()=>{'+source.slice(parserStart,parserEnd)+';return {parseMarketChecks,parseOfferChecks}})()');
+const marketRow=(code)=>code+'|confirmed|confirmed|confirmed|confirmed|https://example.org/terms|2026-12-28';
+const offerRow=(id)=>id+'|€10 off eligible order|confirmed|confirmed|US|Minimum spend €50|2027-01-31|https://example.org/offer|2026-12-28';
+assert.deepEqual(Array.from(parsers.parseMarketChecks(marketRow('US')+'\\n'+marketRow('IE'))).map(x=>x.country),['US','IE'],'multiple country rows parse');
+assert.deepEqual(Array.from(parsers.parseOfferChecks(offerRow('deal-1')+'\\n'+offerRow('deal-2'))).map(x=>x.id),['deal-1','deal-2'],'multiple offer rows parse');
+assert.throws(()=>parsers.parseMarketChecks(marketRow('US')+'\\n'+marketRow('US')),/Duplicate country/);
+assert.throws(()=>parsers.parseOfferChecks(offerRow('deal-1')+'\\n'+offerRow('deal-1')),/Duplicate offer ID/);
+assert.throws(()=>parsers.parseOfferChecks(offerRow('deal-1').replace('https://','http://')),/HTTPS/);
+assert.throws(()=>parsers.parseMarketChecks(marketRow('usa')),/7 fields|ISO/);
 const good=()=>({status:'joined',placement:'approved',market:'confirmed',markets:'US',marketChecks:[{country:'US',publisher:'confirmed',customer:'confirmed',availability:'confirmed',placement:'confirmed',evidenceUrl:'https://example.org/terms',checked:'2026-12-28'}]});
 const offer=()=>({id:'deal-1',benefit:'€10 off eligible order',permission:'confirmed',trackingStatus:'confirmed',countries:['US'],terms:'Minimum spend €50; exclusions apply',expiry:'2027-01-31',evidenceUrl:'https://example.org/offer',checked:'2026-12-28'});
 let r=good(),result=readiness(r);
@@ -29,4 +41,4 @@ const broken=[
 ];
 for(const [label,mutate] of broken){const x=good();const o=offer();mutate(o);x.offerChecks=[o];assert.equal(readiness(x).offerReady,false,label+' must block offer readiness');}
 {const x=good();x.offerChecks=[offer()];x.marketChecks[0].customer='unknown';assert.equal(readiness(x).offerReady,false,'offer must depend on programme market approval');}
-console.log('Partner readiness tests passed: programme gates, positive offer evidence case, 13 offer blockers and no-auto-publication safeguard.');
+console.log('Partner readiness tests passed: programme gates, positive offer evidence case, 13 offer blockers, multi-row parser checks, duplicate rejection and no-auto-publication safeguard.');
