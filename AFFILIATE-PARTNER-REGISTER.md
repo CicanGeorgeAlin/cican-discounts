@@ -107,3 +107,20 @@ This is a public operational summary. It deliberately excludes publisher IDs, pr
 - Add Viator offers only after checking a specific experience, live price, booking conditions, cancellation terms and destination eligibility.
 
 **Important:** Verification pending is not programme approval. No Viator tracking links, discount codes or public offers have been added.
+
+
+## impact.com — marketplace application
+
+**Application status:** In Review (publisher dashboard screenshot dated 2026-12-28).
+**Dashboard message:** impact.com states that a response will be provided once the marketplace application has been reviewed.
+**Link creation:** The dashboard displays a “Create a link” search by landing page, but marketplace application approval is still pending. Do not assume advertiser partnerships or link permissions are active.
+**Finance setup:** Dashboard To Do list shows finance setup at 0% complete.
+
+### Next checks
+- Wait for the marketplace application decision and monitor account notifications.
+- Complete finance setup using accurate legal and bank details when ready; never add sensitive banking information to this public repository.
+- Once approved, review advertiser-specific terms and apply to suitable programmes.
+- Generate tracking links only for advertisers that have accepted CICAN Discounts and whose terms permit the intended placement.
+- Record each accepted advertiser, commission, cookie window, market eligibility and promotional restrictions before publishing offers.
+
+**Important:** impact.com marketplace application pending is not the same as approval by any individual advertiser. No impact.com advertiser partnerships or public offers are confirmed by this screenshot.
