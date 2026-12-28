@@ -24,6 +24,7 @@ Never invent codes, prices, expiry dates, partnerships or savings claims. A join
 - [Trip.com integration readiness](TRIPCOM-INTEGRATION-READINESS.md)
 - [Travel partner readiness page](travel-partners.html)
 - [Travel partner link controls](travel-partners.js)
+- [Private browser-only partner link checker](partner-link-check.html)
 - [Omio integration readiness](OMIO-INTEGRATION-READINESS.md)
 - [International travel affiliate prospects](TRAVEL-AFFILIATE-PROSPECTS.md)
 - [Travel partner pipeline](TRAVEL-PARTNER-PIPELINE.md)
