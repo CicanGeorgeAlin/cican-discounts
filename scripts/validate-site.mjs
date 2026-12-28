@@ -1,7 +1,8 @@
+import { publicationGate } from './offer-publication-gate.mjs';
 import { readFileSync, existsSync } from 'node:fs';
 
 const required = [
-  'index.html','travel.html','travel-partners.html','travel-partners.js','partner-link-check.html','partner-link-check.js','scripts/test-partner-link-check.mjs','destinations.html','dublin.html','london.html','paris.html','amsterdam.html','rome.html','berlin.html','madrid.html','lisbon.html','vienna.html','partners.html','partners.js','partner-workspace.html','partner-workspace.js','styles.css','app.js','offers.js','analytics-config.js','analytics.js',
+  'index.html','travel.html','travel-partners.html','travel-partners.js','partner-link-check.html','partner-link-check.js','scripts/test-partner-link-check.mjs','scripts/offer-publication-gate.mjs','scripts/test-offer-publication-gate.mjs','destinations.html','dublin.html','london.html','paris.html','amsterdam.html','rome.html','berlin.html','madrid.html','lisbon.html','vienna.html','partners.html','partners.js','partner-workspace.html','partner-workspace.js','styles.css','app.js','offers.js','analytics-config.js','analytics.js',
   'about.html','disclosure.html','privacy.html','terms.html','verification.html',
   'savings-guide.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html',
   'favicon.svg','sitemap.xml','robots.txt','404.html','MARKETING-PLAYBOOK.md','LEGAL-AND-TRUST-LAUNCH-CHECKLIST.md',
@@ -39,6 +40,7 @@ for(const [i,o] of offers.entries()){
  if(o.status&&!statuses.has(o.status))errors.push('Offer '+n+' has unsupported status '+o.status+'.');
  if(o.url&&!https(o.url))errors.push('Offer '+n+' destination must use HTTPS.');
  if(o.status==='verified'){
+  const gate=publicationGate(o);if(!gate.ready)errors.push('Verified offer '+n+' failed publication gate: '+gate.missing.join('; ')+'.');
   if(o.promotionPermission!==true)errors.push('Verified offer '+n+' needs explicit promotionPermission evidence.');
   if(o.placementApproved!==true)errors.push('Verified offer '+n+' needs explicit placementApproved evidence.');
   if(!Array.isArray(o.markets)||o.markets.length===0)errors.push('Verified offer '+n+' needs a non-empty markets array of ISO country codes.');
