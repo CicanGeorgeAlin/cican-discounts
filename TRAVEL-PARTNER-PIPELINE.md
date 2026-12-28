@@ -1,0 +1,61 @@
+# Travel Partner Pipeline — CICAN Discounts
+
+Last reviewed: 28 December 2026
+
+This document tracks travel affiliate opportunities separately from approved partnerships. A programme appearing here is a research candidate only: it is **not** an approval, partnership, discount, or live offer.
+
+## Current applications to monitor
+
+| Programme | Current status | Next action |
+|---|---|---|
+| Trip.com | Application under review (publisher dashboard screenshot supplied by founder) | Wait for decision; once approved, review market scope, commission, cookie, link tools and promotion rules. |
+| Viator | Account verification in review (dashboard screenshot supplied by founder) | Wait for verification; then complete onboarding and confirm publisher category, commission, attribution and permitted channels. |
+| impact.com | Marketplace application in review (dashboard screenshot supplied by founder) | Wait for marketplace access; then evaluate individual advertiser programmes separately. |
+
+Do not create public offers from these applications while they remain under review.
+
+## Research candidates
+
+### 1. Expedia Group Travel Creator Program
+
+- Official entry point: https://creator.expediagroup.com/affiliates?locale=en_GB
+- The official UK page advertises up to 4% commission on qualifying bookings, access to Expedia Group brands including Expedia, Hotels.com and Vrbo, and link-building tools, widgets and banners.
+- The programme describes a creator-oriented model and says anyone can apply; the account and programme terms determine actual eligibility and commission.
+- Fit for CICAN Discounts: **conditional**. Strong travel inventory, but confirm in the application whether a website-led deals publisher/coupon site is accepted, whether the Ireland-based publisher can participate, and whether coupon/deal promotion is allowed.
+- Do not advertise a customer discount merely because an affiliate link exists. Affiliate commission is not the same as a consumer discount.
+
+Source: official Expedia Group programme page, checked 28 December 2026.
+
+### 2. GetYourGuide
+
+- Official creator onboarding guidance: https://partner.getyourguide.support/hc/en-us/articles/23082933149981-How-to-get-started-with-the-Affiliate-Program-as-a-Creator
+- The current creator help article describes up to 8% commission and a 30-day attribution window for the Creator Community affiliate programme. These are advertised maxima/standard guidance, not a guaranteed rate for this publisher.
+- Awin also lists separate regional programmes. The US Awin profile advertises 7% base commission and 30-day cookie; the UK profile lists 7% base commission and 30-day cookie, with programme terms and eligibility applying.
+- Important fit warning: GetYourGuide's affiliate reference-link guidance says the link itself does not give customers a discount. A regional third-party programme listing states coupon, incentive and other non-editorial models require written approval. Therefore do not assume CICAN Discounts can operate as a coupon/cashback publisher without written permission.
+- Fit for CICAN Discounts: **conditional / seek written approval first**. Better suited to editorial travel guides and experience recommendations than unapproved voucher claims.
+- Verify which route is open to this publisher (Creator Community, Awin UK/US, or another approved route) before applying to multiple overlapping programmes.
+
+Sources:
+- https://partner.getyourguide.support/hc/en-us/articles/23082933149981-How-to-get-started-with-the-Affiliate-Program-as-a-Creator
+- https://ui.awin.com/merchant-profile/18925
+- https://ui.awin.com/merchant-profile/77814
+- https://partner.getyourguide.support/hc/en-us/articles/14070514622749-Booking-through-my-GetYourGuide-reference-link
+- https://directory.tradedoubler.com/en/programs/301197-getyourguide-es
+
+## Application and approval checklist
+
+Before adding any travel partner to the live offer catalogue, record:
+
+1. Publisher account status and the exact approved legal/publisher entity.
+2. Accepted promotional model: editorial website, deals/coupons, cashback, social media, email, paid search, or other channels.
+3. Approved countries/markets and any market-specific programme IDs.
+4. Commission rate and calculation basis, qualifying transaction definition, exclusions and reversal rules.
+5. Attribution window and attribution model.
+6. Payment threshold, payment method, currency and payment schedule.
+7. Approved tracking-link generation method and any deep-link restrictions.
+8. Customer-facing offer evidence: actual discount, code, dates, eligibility, exclusions, booking conditions and checkout validation.
+9. Required affiliate disclosure and brand/trademark rules.
+
+## Publishing rule
+
+A joined network, approved publisher account, or ordinary affiliate link is not itself a discount. Only publish an offer when the advertiser authorises the promotion, the customer benefit is evidenced, destination-market eligibility is checked, and the offer passes `OFFER-REVIEW-CHECKLIST.md`. Keep unverified opportunities out of the public catalogue.
