@@ -1,0 +1,72 @@
+# CICAN Discounts — Launch handover
+
+**Updated:** 28 December 2026  
+**Repository:** https://github.com/CicanGeorgeAlin/cican-discounts  
+**Website:** https://cicangeorgealin.github.io/cican-discounts/
+
+## 1. Release status
+
+The latest verified release commit is `25b9791`.
+
+- GitHub Actions validation: **success**.
+- GitHub Pages deployment: **success**.
+- Automated JavaScript syntax checks: passed.
+- Offer publication gate tests: passed.
+- Private partner-link checker tests: passed.
+- Partner offer importer tests: passed.
+- Partner readiness evidence tests: passed.
+- Website and offer-data validation: passed.
+- Responsive navigation and keyboard-focus checks: passed.
+
+This confirms the repository build and deployment. It does not certify every live page visually on every device or establish commercial/legal readiness.
+
+## 2. What is technically ready
+
+- Static international offer and travel discovery site on GitHub Pages.
+- Destination guides and directory.
+- Country-aware offer data model and empty-state behaviour.
+- Draft-only partner offer importer.
+- Partner workspace with evidence and country checks.
+- Publication gate requiring documented permission, website placement approval, explicit countries, HTTPS evidence, check date, customer benefit, terms and nearby affiliate disclosure where relevant.
+- Private browser-only partner-link address checker. It is not a tracking-attribution test.
+- Automated validation and GitHub Actions deployment.
+
+## 3. What is not ready for commercial publication
+
+- The public offer catalogue remains intentionally empty.
+- No unverified partner link or discount should be added to public offer cards.
+- Affiliate programme membership does not itself authorise every publisher type, placement, market or customer promotion.
+- A successful destination load does not prove tracking attribution.
+- Legal and privacy pages are operational drafts/checklists, not legal certification.
+
+## 4. Partner queue
+
+| Partner | Evidence currently available | Next action |
+|---|---|---|
+| Elah Ring | Joined Awin programme; supplied programme page lists US publisher market; health claims and promotion restrictions apply | Confirm website placement, country eligibility and a specific authorised customer promotion |
+| SlayGo Hair | Joined Awin; discount-code promotion allowed under programme terms; public listing says up to 20% commission, not the user's confirmed rate | Confirm CICAN website placement, actual commission, eligible markets and a specific current customer offer |
+| World Businesses for Sale | Joined Awin; programme invitation/terms indicate commission up to 20% and variable bonus terms | Confirm placement, commission calculation, market eligibility and actual customer benefit |
+| Viator | Direct partner dashboard accessible; one Dublin product link was generated and destination opened | Obtain written CICAN website/deals placement and market approval; verify attribution and campaign terms |
+| Trip.com | Affiliate dashboard accessible; link tool available but no founder-tested generated link confirmed | Generate a link privately, test destination and dashboard click attribution, confirm site placement and markets |
+| Omio | Affiliate tools accessible; link generator blocked pending Impact Partner ID clarification | Await support reply about Alliance ID / Impact Partner ID and supported tracking setup |
+| impact.com Marketplace | Application shown as In Review; finance setup incomplete | Complete account steps privately and wait for marketplace decision; no advertiser partnership confirmed |
+
+Do not publish publisher IDs, credentials, bank details or private tracking URLs in the repository.
+
+## 5. Owner actions required
+
+1. Choose a monitored public email for business and privacy enquiries.
+2. Confirm the accurate operator/business identity and required public details.
+3. Obtain appropriate legal/privacy review for Ireland/EU and each intended additional market.
+4. Confirm each affiliate partner's written website placement and market permissions.
+5. Complete private partner-link tests and confirm actual attribution.
+6. Perform manual deployed-site testing on a physical phone and desktop: navigation, search, country selector, empty states, destination links, footer/legal pages, keyboard navigation, contrast and 404 behaviour.
+7. Only then add genuinely authorised customer offers through the draft review process.
+
+## 6. Release rule
+
+Do not treat the project as commercially launch-ready until the owner actions and partner-specific approvals are completed. Keep the public catalogue empty until real offers pass the evidence gate. A high technical completion percentage must not be used to imply legal, partner or customer-offer readiness.
+
+## 7. Recommended next development stage
+
+Continue with a private founder checklist and partner evidence collection. The most useful immediate partner test is Trip.com because its dashboard link tool is available, while Omio remains blocked by the missing Partner ID. Keep all private tracking data outside public Git.
