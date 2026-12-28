@@ -70,7 +70,9 @@ const sitemap=read('sitemap.xml');
 if(sitemap.includes('partner-link-check.html'))errors.push('Noindex private partner link checker must not be included in the public sitemap.');
 if(!read('partner-link-check.html').includes('name="robots" content="noindex,nofollow"'))errors.push('Private partner link checker must remain noindex/nofollow.');
 for(const page of ['partners.html','travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!sitemap.includes(page))errors.push('Sitemap missing '+page+'.');
-for(const file of ['partners.html','travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!read(file).includes('rel="canonical"'))errors.push(file+' is missing a canonical URL.');
+for(const file of ['partners.html','travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html','terms.html'])if(!read(file).includes('rel="canonical"'))errors.push(file+' is missing a canonical URL.');
+if(!read('terms.html').includes('name="description"'))errors.push('Terms page is missing a meta description.');
+
 
 const travelHub=read('travel.html');
 const travelPartners=read('travel-partners.js');
@@ -88,6 +90,14 @@ for(const page of ['dublin.html','london.html','paris.html','amsterdam.html','ro
 }
 if(!travelHub.includes('not live prices or confirmed discounts'))errors.push('Travel hub must distinguish destination guides from live prices and confirmed discounts.');
 
+const publicPages=['index.html','travel.html','travel-partners.html','destinations.html','partners.html','about.html','disclosure.html','privacy.html','terms.html','verification.html','savings-guide.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html', 'dublin.html','london.html','paris.html','amsterdam.html','rome.html','berlin.html','madrid.html','lisbon.html','vienna.html'];
+for(const file of publicPages){
+ const page=read(file);
+ for(const m of page.matchAll(/(?:href|src)="([^"]+)"/g)){
+  const value=m[1];if(/^(?:https?:|mailto:|tel:|#|javascript:|data:)/i.test(value))continue;
+  const target=decodeURIComponent(value.split(/[?#]/)[0]);if(target&&target!=='./'&&!existsSync(target))errors.push(file+' references missing local asset or page: '+target);
+ }
+}
 const destinationPages=['dublin.html','london.html','paris.html','amsterdam.html','rome.html','berlin.html','madrid.html','lisbon.html','vienna.html'];
 for(const file of ['destinations.html',...destinationPages]){
  const page=read(file);
