@@ -10,6 +10,15 @@ const parserStart=source.indexOf(' function parseMarketChecks(');
 const parserEnd=source.indexOf('\n function render()',parserStart);
 assert.ok(parserStart>=0&&parserEnd>parserStart,'evidence parsers must exist');
 const parsers=runInNewContext('(()=>{'+source.slice(start,parserEnd)+';return {parseMarketChecks,parseOfferChecks}})()');
+const backupValidator=runInNewContext('(()=>{'+source.slice(start,source.indexOf('\\n function render()',start))+';return validateBackup})()');
+const validBackup=()=>({format:'cican-partner-workspace',version:1,records:[{id:'p1',name:'Example Partner',network:'Awin',status:'joined',placement:'unknown',market:'unknown',markets:'US'}]});
+assert.equal(backupValidator(validBackup()).length,1,'valid versioned backup imports');
+{const d=validBackup();d.version=2;assert.throws(()=>backupValidator(d),/Unsupported/);}
+{const d=validBackup();d.records.push({...d.records[0]});assert.throws(()=>backupValidator(d),/duplicate ID/);}
+{const d=validBackup();d.records[0].unexpected='private';assert.throws(()=>backupValidator(d),/unexpected field/);}
+{const d=validBackup();d.records[0].markets='USA';assert.throws(()=>backupValidator(d),/declared markets/);}
+{const d=validBackup();d.records[0].marketChecks=[{country:'US',publisher:'confirmed',customer:'confirmed',availability:'confirmed',placement:'confirmed',evidenceUrl:'http://example.org',checked:'2026-12-28'}];assert.throws(()=>backupValidator(d),/country evidence/);}
+{const d=validBackup();d.records[0].offerChecks=[{id:'x',benefit:'€5 off',permission:'confirmed',trackingStatus:'confirmed',countries:['US'],terms:'Terms',expiry:'2027-01-31',evidenceUrl:'https://example.org',checked:'2026-02-30'}];assert.throws(()=>backupValidator(d),/offer evidence/);}
 const marketRow=(code)=>code+'|confirmed|confirmed|confirmed|confirmed|https://example.org/terms|2026-12-28';
 const offerRow=(id)=>id+'|€10 off eligible order|confirmed|confirmed|US|Minimum spend €50|2027-01-31|https://example.org/offer|2026-12-28';
 assert.deepEqual(Array.from(parsers.parseMarketChecks(marketRow('US')+'\n'+marketRow('IE'))).map(x=>x.country),['US','IE'],'multiple country rows parse');
