@@ -31,10 +31,12 @@ assert.deepEqual(Array.from(parsers.parseOfferChecks(offerRow('deal-1')+'\n'+off
 assert.throws(()=>parsers.parseMarketChecks(marketRow('US')+'\n'+marketRow('US')),/Duplicate country/);
 assert.throws(()=>parsers.parseOfferChecks(offerRow('deal-1')+'\n'+offerRow('deal-1')),/Duplicate offer ID/);
 assert.throws(()=>parsers.parseOfferChecks(offerRow('deal-1').replace('https://','http://')),/HTTPS/);
-assert.throws(()=>parsers.parseMarketChecks(marketRow('usa')),/7 fields|ISO/);\nassert.throws(()=>parsers.parseMarketChecks(marketRow('ZZ')),/7 fields|ISO/,'unknown two-letter code rejected');
+assert.throws(()=>parsers.parseMarketChecks(marketRow('usa')),/7 fields|ISO/);
+assert.throws(()=>parsers.parseMarketChecks(marketRow('ZZ')),/7 fields|ISO/,'unknown two-letter code rejected');
 assert.throws(()=>parsers.parseMarketChecks(marketRow('US').replace('2026-12-28','2026-02-30')),/7 fields|ISO/);
 assert.throws(()=>parsers.parseOfferChecks(offerRow('deal-1').replace('2027-01-31','2027-02-30')),/9 fields|HTTPS/);
-assert.throws(()=>parsers.parseOfferChecks(offerRow('deal-1').replace('2026-12-28','2026-02-30')),/9 fields|HTTPS/);\nassert.throws(()=>parsers.parseOfferChecks(offerRow('deal-1').replace('IE,US','ZZ')),/ISO/,'unknown offer country rejected');
+assert.throws(()=>parsers.parseOfferChecks(offerRow('deal-1').replace('2026-12-28','2026-02-30')),/9 fields|HTTPS/);
+assert.throws(()=>parsers.parseOfferChecks(offerRow('deal-1').replace('IE,US','ZZ')),/ISO/,'unknown offer country rejected');
 const good=()=>({status:'joined',placement:'approved',market:'confirmed',markets:'US',marketChecks:[{country:'US',publisher:'confirmed',customer:'confirmed',availability:'confirmed',placement:'confirmed',evidenceUrl:'https://example.org/terms',checked:'2026-12-28'}]});
 const offer=()=>({id:'deal-1',benefit:'€10 off eligible order',permission:'confirmed',trackingStatus:'confirmed',countries:['US'],terms:'Minimum spend €50; exclusions apply',expiry:'2027-01-31',evidenceUrl:'https://example.org/offer',checked:'2026-12-28'});
 let r=good(),result=readiness(r);
