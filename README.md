@@ -22,6 +22,8 @@ Never invent codes, prices, expiry dates, partnerships or savings claims. A join
 - [Affiliate partner register](AFFILIATE-PARTNER-REGISTER.md)
 - [Viator partner review](VIATOR-PARTNER-REVIEW.md)
 - [Trip.com integration readiness](TRIPCOM-INTEGRATION-READINESS.md)
+- [Travel partner readiness page](travel-partners.html)
+- [Travel partner link controls](travel-partners.js)
 - [Omio integration readiness](OMIO-INTEGRATION-READINESS.md)
 - [International travel affiliate prospects](TRAVEL-AFFILIATE-PROSPECTS.md)
 - [Travel partner pipeline](TRAVEL-PARTNER-PIPELINE.md)
