@@ -24,6 +24,7 @@ Never invent codes, prices, expiry dates, partnerships or savings claims. A join
 - [International travel affiliate prospects](TRAVEL-AFFILIATE-PROSPECTS.md)
 - [Travel partner pipeline](TRAVEL-PARTNER-PIPELINE.md)
 - [Affiliate and merchant outreach pipeline](PARTNER-OUTREACH-PIPELINE.md)
+- [First-offer readiness review — SlayGo Hair](FIRST-OFFER-READINESS.md)
 - [Offer review checklist](OFFER-REVIEW-CHECKLIST.md)
 - [Offer submission template](offer-submission-template.json)
 - [Partner offer import review](PARTNER-OFFER-IMPORT.md)
