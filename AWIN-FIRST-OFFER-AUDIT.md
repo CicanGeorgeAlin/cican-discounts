@@ -74,3 +74,8 @@ Do not put the private tracking URL, publisher ID, login details or account scre
 ## Final rule
 
 No Awin offer is approved by this audit. The public catalogue stays empty until the exact live offer and its conditions are verified, the intended placement and market are authorised, the tracking link is generated from Awin, and the owner approves the public copy.
+
+
+## Founder evidence capture
+
+Use [AWIN-OFFER-REVIEW-TEMPLATE.md](AWIN-OFFER-REVIEW-TEMPLATE.md) to record a specific offer from My Offers. It distinguishes customer benefit from publisher commission, requires market and coupon-site placement checks, and records destination and click attribution separately. Keep full tracking URLs and private publisher IDs out of public Git.
