@@ -12,7 +12,7 @@ This is a public operational summary. It deliberately excludes publisher IDs, pr
 
 | Programme | Evidence in founder-supplied email | Confirmed account status | Still to verify |
 |---|---|---|---|
-| Viator | Welcome email plus founder-supplied dashboard screenshots showing access to the Viator partner experience, a “Get Affiliate Link” control, and the Viator Shop creation flow. | Partner dashboard access and affiliate-link interface observed; shop creation not evidenced as completed. | Confirm CICAN Discounts site approval and coupon/deals placement permission; create/finish shop only if useful; verify commission, attribution, payout, countries and offer-specific terms. No customer discount is implied. |
+| Viator | Welcome email plus founder-supplied dashboard screenshots showing access to the Viator partner tools overview: Affiliate Links (Create link), Viator Shop (Go to Shop), Viator Selector (Start Selecting), Widgets (Create widget) and Banners (Create banner). | Partner dashboard access and affiliate-link interface observed; shop creation not evidenced as completed. | Confirm CICAN Discounts site approval and coupon/deals placement permission; create/finish shop only if useful; verify commission, attribution, payout, countries and offer-specific terms. No customer discount is implied. |
 | Omio | “Welcome to Omio” email thanks the recipient for becoming an Omio Affiliate and describes next steps. | Welcome email received. | Confirm account login and website approval, publisher type, allowed promotional channels, commission, attribution, payout, eligible countries and offer-specific terms. No customer discount is implied. |
 | Trip.com | “Welcome to join Trip.com Affiliate Program” email says the affiliate platform can now be accessed and affiliate tools used. | Welcome/onboarding email received; treat as accepted into the affiliate platform, subject to the live account terms. | Confirm account access, site approval, promotional model, commission, attribution, payout, eligible products/countries and tracking-link rules. Do not copy or publish the private Alliance ID. No customer discount is implied. |
 
@@ -108,10 +108,12 @@ These emails establish a welcome/onboarding milestone, not proof that every plac
 **Application status:** Welcome/acceptance email received with subject “You're in! Welcome to the Viator Partner Program” (founder-supplied screenshot dated 2026-12-28).
 **Primary promotional channel selected:** Company/Business Website.
 **Business category selected:** Coupon/Cashback sites.
-**Dashboard evidence (founder screenshots dated 2026-12-28):** The Viator partner experience is accessible. A banner offers “Get Affiliate Link”; a separate screen presents “Create Your Shop” with shop name, shop URL slug, optional icon/description and primary social platform/handle. The screenshots do not prove a shop was submitted or published, nor that CICAN Discounts is approved for coupon/deals placements.
+**Dashboard evidence (founder screenshots dated 2026-12-28):** The Viator tools overview is accessible and shows five tools: Affiliate Links (Create link), Viator Shop (Go to Shop), Viator Selector (Start Selecting), Widgets (Create widget) and Banners (Create banner). A separate screen shows the Shop creation form (shop name, URL slug, optional icon/description and primary social platform/handle). The screenshots do not prove a shop was submitted or published, a widget/banner/link was generated, nor that CICAN Discounts is approved for coupon/deals placements.
 
 ### Next checks after approval
 - Confirm the account is approved and complete any remaining onboarding steps.
+- Choose a first test asset: create one affiliate link for a relevant Viator experience, or create a Viator Shop if it is the better storefront. Use the approved account tools and retain evidence of the final destination.
+- Treat Selector, Widgets and Banners as available dashboard tools, not proof that any asset is configured or approved for a particular placement.
 - If creating a Viator Shop, use a clear CICAN-branded name and a short URL slug; do not imply a customer discount. Record the shop URL only after it is created and publicly accessible.
 - Confirm CICAN Discounts is listed and accepted as the promotional website.
 - Review the current commission schedule, attribution window, payout threshold and payment terms in the approved account.
@@ -119,7 +121,7 @@ These emails establish a welcome/onboarding milestone, not proof that every plac
 - Generate tracking links only from the approved account and test the destination.
 - Add Viator offers only after checking a specific experience, live price, booking conditions, cancellation terms and destination eligibility.
 
-**Important:** Dashboard access and the “Get Affiliate Link” control are now evidenced. Shop completion, coupon/deals placement approval, market eligibility and any customer discount are still unconfirmed. No Viator tracking links, discount codes or public offers have been added.
+**Important:** Dashboard access and the five named tool entry points are evidenced. No generated link, shop, selector, widget or banner is yet evidenced as published. Coupon/deals placement approval, market eligibility and any customer discount are still unconfirmed. No Viator tracking links, discount codes or public offers have been added.
 
 
 ## impact.com — marketplace application
