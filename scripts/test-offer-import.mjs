@@ -23,7 +23,8 @@ try{
  assert.equal(output.offers[0].status,'draft','Importer must force draft status');
  assert.deepEqual(output.offers[0].markets,['GB','IE']);
 
- rmSync(join(dir,'offers-import-review.json'));\n const invalid=join(dir,'invalid.json');
+ rmSync(join(dir,'offers-import-review.json'));
+ const invalid=join(dir,'invalid.json');
  writeFileSync(invalid,JSON.stringify([{...valid[0],markets:[],url:'http://example.com'}]));
  const bad=spawnSync(process.execPath,[importer,invalid],{cwd:dir,encoding:'utf8'});
  assert.notEqual(bad.status,0,'Invalid input must fail');
