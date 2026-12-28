@@ -1,5 +1,5 @@
 (()=>{
- const KEY='cican-discounts-partner-workspace-v1',statuses=['prospect','applied','invited','joined','paused','declined','terminated'], $=id=>document.getElementById(id);
+ const ISO_COUNTRIES=new Set(["AD","AE","AF","AG","AI","AL","AM","AO","AQ","AR","AS","AT","AU","AW","AX","AZ","BA","BB","BD","BE","BF","BG","BH","BI","BJ","BL","BM","BN","BO","BQ","BR","BS","BT","BV","BW","BY","BZ","CA","CC","CD","CF","CG","CH","CI","CK","CL","CM","CN","CO","CR","CU","CV","CW","CX","CY","CZ","DE","DJ","DK","DM","DO","DZ","EC","EE","EG","EH","ER","ES","ET","FI","FJ","FK","FM","FO","FR","GA","GB","GD","GE","GF","GG","GH","GI","GL","GM","GN","GP","GQ","GR","GS","GT","GU","GW","GY","HK","HM","HN","HR","HT","HU","ID","IE","IL","IM","IN","IO","IQ","IR","IS","IT","JE","JM","JO","JP","KE","KG","KH","KI","KM","KN","KP","KR","KW","KY","KZ","LA","LB","LC","LI","LK","LR","LS","LT","LU","LV","LY","MA","MC","MD","ME","MF","MG","MH","MK","ML","MM","MN","MO","MP","MQ","MR","MS","MT","MU","MV","MW","MX","MY","MZ","NA","NC","NE","NF","NG","NI","NL","NO","NP","NR","NU","NZ","OM","PA","PE","PF","PG","PH","PK","PL","PM","PN","PR","PS","PT","PW","PY","QA","RE","RO","RS","RU","RW","SA","SB","SC","SD","SE","SG","SH","SI","SJ","SK","SL","SM","SN","SO","SR","SS","ST","SV","SX","SY","SZ","TC","TD","TF","TG","TH","TJ","TK","TL","TM","TN","TO","TR","TT","TV","TW","TZ","UA","UG","UM","US","UY","UZ","VA","VC","VE","VG","VI","VN","VU","WF","WS","YE","YT","ZA","ZM","ZW"]),KEY='cican-discounts-partner-workspace-v1',statuses=['prospect','applied','invited','joined','paused','declined','terminated'], $=id=>document.getElementById(id);
  const starterRecords=[
  {id:'awin-elah-ring',name:'Elah Ring',network:'Awin',status:'joined',placement:'unknown',market:'unknown',markets:'US',nextAction:'Confirm approved website/deal placement, authorised assets or codes, and customer eligibility. No medical or guaranteed health claims.',evidence:'AFFILIATE-PARTNER-REGISTER.md — Awin programme screenshot summary; US publisher region stated.',checked:'2026-12-27'},
  {id:'awin-slaygo-hair',name:'SlayGo Hair',network:'Awin',status:'joined',placement:'unknown',market:'unknown',markets:'US',nextAction:'Confirm commission group, cookie duration, customer destinations and authorised offer/code. Paid-search brand restrictions apply.',evidence:'AFFILIATE-PARTNER-REGISTER.md — Awin programme screenshot and supplied terms summary.',checked:'2026-12-27'},
@@ -18,13 +18,13 @@ let records=[],storageBlocked=false,storageWarning='',storageDataUnavailable=fal
   if(r.placement!=='approved')missing.push('Overall placement permission is not confirmed.');
   if(r.market!=='confirmed')missing.push('Overall market eligibility is not confirmed.');
   const declared=String(r.markets||'').split(',').map(x=>x.trim()).filter(Boolean);
-  if(declared.some(x=>!/^[A-Z]{2}$/.test(x)))missing.push('Declared country list contains an invalid ISO country code.');
+  if(declared.some(x=>!ISO_COUNTRIES.has(x)))missing.push('Declared country list contains an invalid ISO country code.');
   const rows=Array.isArray(r.marketChecks)?r.marketChecks:[];
   const validCountries=[],seen=new Set(),counts=new Map();
   for(const row of rows){const code=typeof row.country==='string'?row.country:'';counts.set(code,(counts.get(code)||0)+1);}
   if(!rows.length)missing.push('No country-by-country evidence rows recorded.');
   for(const x of rows){
-   const country=typeof x.country==='string'?x.country:'',countryValid=/^[A-Z]{2}$/.test(country);
+   const country=typeof x.country==='string'?x.country:'',countryValid=ISO_COUNTRIES.has(country);
    if(!countryValid)missing.push('A country check has an invalid ISO country code.');
    if(seen.has(country))missing.push(country+': duplicate country check.');
    seen.add(country);
@@ -58,7 +58,7 @@ let records=[],storageBlocked=false,storageWarning='',storageDataUnavailable=fal
   const result=[];
   for(const line of String(raw||'').split(/\r?\n/).map(x=>x.trim()).filter(Boolean)){
    const p=line.split('|').map(x=>x.trim());
-   if(p.length!==7||!/^[A-Z]{2}$/.test(p[0])||p.slice(1,5).some(x=>!['confirmed','denied','unknown'].includes(x))||!/^https:\/\//.test(p[5])||!isoDate(p[6]))throw Error('Each country check needs 7 fields: ISO code|publisher|customer|availability|placement|HTTPS evidence URL|YYYY-MM-DD. Use confirmed, denied or unknown for each status.');
+   if(p.length!==7||!ISO_COUNTRIES.has(p[0])||p.slice(1,5).some(x=>!['confirmed','denied','unknown'].includes(x))||!/^https:\/\//.test(p[5])||!isoDate(p[6]))throw Error('Each country check needs 7 fields: ISO code|publisher|customer|availability|placement|HTTPS evidence URL|YYYY-MM-DD. Use confirmed, denied or unknown for each status.');
    if(result.some(x=>x.country===p[0]))throw Error('Duplicate country code: '+p[0]);
    result.push({country:p[0],publisher:p[1],customer:p[2],availability:p[3],placement:p[4],evidenceUrl:p[5],checked:p[6]});
   }
@@ -70,7 +70,7 @@ let records=[],storageBlocked=false,storageWarning='',storageDataUnavailable=fal
    const p=line.split('|').map(x=>x.trim());
    if(p.length!==9||!p[0]||!['confirmed','denied','unknown'].includes(p[2])||!['confirmed','denied','unknown'].includes(p[3])||!/^https:\/\//.test(p[7])||!isoDate(p[6])||!isoDate(p[8]))throw Error('Each offer row needs 9 fields: ID|actual customer benefit|permission status|tracking destination status|ISO countries comma-separated|terms|expiry YYYY-MM-DD|HTTPS evidence URL|checked YYYY-MM-DD.');
    const countries=p[4].split(',').map(x=>x.trim()).filter(Boolean);
-   if(countries.some(x=>!/^[A-Z]{2}$/.test(x))||new Set(countries).size!==countries.length)throw Error('Offer countries must be unique two-letter uppercase ISO codes.');
+   if(countries.some(x=>!ISO_COUNTRIES.has(x))||new Set(countries).size!==countries.length)throw Error('Offer countries must be unique two-letter uppercase ISO codes.');
    if(result.some(x=>x.id===p[0]))throw Error('Duplicate offer ID: '+p[0]);
    result.push({id:p[0],benefit:p[1],permission:p[2],trackingStatus:p[3],countries,terms:p[5],expiry:p[6],evidenceUrl:p[7],checked:p[8]});
   }
@@ -94,7 +94,7 @@ let records=[],storageBlocked=false,storageWarning='',storageDataUnavailable=fal
     if(!Array.isArray(r.marketChecks)||r.marketChecks.length>250)throw Error(label+': marketChecks must be an array of at most 250 rows.');
     const seen=new Set();
     for(const x of r.marketChecks){
-     if(!x||typeof x!=='object'||Array.isArray(x)||Object.keys(x).some(k=>!['country','publisher','customer','availability','placement','evidenceUrl','checked'].includes(k))||!/^[A-Z]{2}$/.test(x.country||'')||seen.has(x.country)||!['publisher','customer','availability','placement'].every(k=>['confirmed','denied','unknown'].includes(x[k]))||typeof x.evidenceUrl!=='string'||x.evidenceUrl.length>2000||!/^https:\/\//.test(x.evidenceUrl)||!isoDate(x.checked))throw Error(label+': invalid or duplicate country evidence row.');
+     if(!x||typeof x!=='object'||Array.isArray(x)||Object.keys(x).some(k=>!['country','publisher','customer','availability','placement','evidenceUrl','checked'].includes(k))||!ISO_COUNTRIES.has(x.country||'')||seen.has(x.country)||!['publisher','customer','availability','placement'].every(k=>['confirmed','denied','unknown'].includes(x[k]))||typeof x.evidenceUrl!=='string'||x.evidenceUrl.length>2000||!/^https:\/\//.test(x.evidenceUrl)||!isoDate(x.checked))throw Error(label+': invalid or duplicate country evidence row.');
      seen.add(x.country);
     }
    }
@@ -102,7 +102,7 @@ let records=[],storageBlocked=false,storageWarning='',storageDataUnavailable=fal
     if(!Array.isArray(r.offerChecks)||r.offerChecks.length>500)throw Error(label+': offerChecks must be an array of at most 500 rows.');
     const seen=new Set();
     for(const x of r.offerChecks){
-     if(!x||typeof x!=='object'||Array.isArray(x)||Object.keys(x).some(k=>!['id','benefit','permission','trackingStatus','countries','terms','expiry','evidenceUrl','checked'].includes(k))||typeof x.id!=='string'||!x.id.trim()||x.id.length>120||seen.has(x.id)||typeof x.benefit!=='string'||x.benefit.length>1000||!['confirmed','denied','unknown'].includes(x.permission)||!['confirmed','denied','unknown'].includes(x.trackingStatus)||!Array.isArray(x.countries)||x.countries.length>250||x.countries.some(v=>typeof v!=='string'||!/^[A-Z]{2}$/.test(v))||new Set(x.countries).size!==x.countries.length||typeof x.terms!=='string'||x.terms.length>3000||!isoDate(x.expiry)||typeof x.evidenceUrl!=='string'||x.evidenceUrl.length>2000||!/^https:\/\//.test(x.evidenceUrl)||!isoDate(x.checked))throw Error(label+': invalid or duplicate offer evidence row.');
+     if(!x||typeof x!=='object'||Array.isArray(x)||Object.keys(x).some(k=>!['id','benefit','permission','trackingStatus','countries','terms','expiry','evidenceUrl','checked'].includes(k))||typeof x.id!=='string'||!x.id.trim()||x.id.length>120||seen.has(x.id)||typeof x.benefit!=='string'||x.benefit.length>1000||!['confirmed','denied','unknown'].includes(x.permission)||!['confirmed','denied','unknown'].includes(x.trackingStatus)||!Array.isArray(x.countries)||x.countries.length>250||x.countries.some(v=>typeof v!=='string'||!ISO_COUNTRIES.has(v))||new Set(x.countries).size!==x.countries.length||typeof x.terms!=='string'||x.terms.length>3000||!isoDate(x.expiry)||typeof x.evidenceUrl!=='string'||x.evidenceUrl.length>2000||!/^https:\/\//.test(x.evidenceUrl)||!isoDate(x.checked))throw Error(label+': invalid or duplicate offer evidence row.');
      seen.add(x.id);
     }
    }
