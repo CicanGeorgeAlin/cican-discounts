@@ -91,3 +91,14 @@ Kind regards,
 CICAN GEORGE ALIN
 Founder — CICAN Discounts
 https://cicangeorgealin.github.io/cican-discounts/
+
+
+## Omio — tracking setup support follow-up
+
+**Status:** welcome email received and affiliate tools accessible; link generation blocked because the official Omio tool requires an Impact Radius Partner ID not currently available to CICAN. A support enquiry was previously sent to `affiliates@omio.com`.
+
+Omio's official link/widget generator explicitly requests an Impact Radius (IR) Partner ID. Do not use the example ID shown on the public page; it is illustrative only. Omio's public programme FAQ describes unique tracking links and alternative integrations (widgets, banners, deeplinks and Search API), but it does not prove which route is enabled for this account. [Official tool](https://www.omio.com/affiliate/search-widget) · [Programme FAQ](https://www.omio.co.uk/affiliate).
+
+**Next action:** send the follow-up in the existing support email thread, asking whether the existing Alliance account is linked to Impact, where to find the ID, whether a separate Impact registration is required, or whether Omio can enable an approved direct tracking link. Also confirm CICAN website and coupon/deals placement permission, eligible markets, commission basis, attribution and payout terms.
+
+See [OMIO-TRACKING-SETUP-CLARIFICATION.md](OMIO-TRACKING-SETUP-CLARIFICATION.md) for the ready-to-send email and evidence checklist. Do not publish untracked Omio links or duplicate the account before support confirms the correct route.
