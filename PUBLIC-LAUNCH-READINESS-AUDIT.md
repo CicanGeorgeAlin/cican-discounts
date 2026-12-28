@@ -12,8 +12,9 @@ The repository has a substantial static-site foundation, destination guides, par
 
 ## Verified technical state
 
-- GitHub Actions validation for commit `8668e98` completed successfully.
-- GitHub Pages deployment for commit `8668e98` completed successfully.
+- GitHub Actions validation for commit `895decb` completed successfully, including JavaScript syntax, offer publication gate tests, private partner-link checker tests, offer importer tests, partner readiness evidence tests and website/offer-data validation.
+- GitHub Pages deployment for commit `895decb` completed successfully.
+- Responsive navigation and keyboard-focus CSS checks are included in the passing validation run.
 - The private partner-link checker is marked `noindex,nofollow`.
 - Its URL was removed from the public sitemap because noindex utility pages should not be submitted as indexable content.
 - Offer publication requires explicit promotion permission, website placement approval, country eligibility, HTTPS evidence, check date, customer benefit, material conditions and nearby affiliate disclosure where relevant.
