@@ -8,7 +8,7 @@ This document tracks travel affiliate opportunities separately from approved par
 
 | Programme | Latest evidence | Next action |
 |---|---|---|
-| Viator | Welcome email plus partner dashboard screenshots showing “Get Affiliate Link” and the Viator Shop creation flow (28 Dec 2026). | Decide whether to create a branded Shop; verify CICAN Discounts site approval, coupon/deals permission, commission, markets and terms. |
+| Viator | Welcome email plus dashboard tools overview showing Affiliate Links, Viator Shop, Selector, Widgets and Banners; separate Shop creation form also visible (28 Dec 2026). | Decide whether to create a branded Shop; verify CICAN Discounts site approval, coupon/deals permission, commission, markets and terms. |
 | Omio | Welcome email thanks publisher for becoming an Omio Affiliate (28 Dec 2026). | Sign in; verify website approval, permitted placements, commission, markets and tracking tools. |
 | Trip.com | Welcome email says affiliate platform access and tools are available (28 Dec 2026). | Sign in; confirm live account status, website approval, publisher category, markets, commission and tracking rules. Keep Alliance ID private. |
 
