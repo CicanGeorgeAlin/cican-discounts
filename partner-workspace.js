@@ -91,18 +91,18 @@ let records=[];try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(Arra
    if(codes.some(x=>!/^[A-Z]{2}$/.test(x))||new Set(codes).size!==codes.length)throw Error(label+': declared markets must be unique two-letter uppercase ISO codes.');
    if(r.checked&&!isoDate(r.checked))throw Error(label+': invalid last-checked date.');
    if(r.marketChecks!==undefined){
-    if(!Array.isArray(r.marketChecks))throw Error(label+': marketChecks must be an array.');
+    if(!Array.isArray(r.marketChecks)||r.marketChecks.length>250)throw Error(label+': marketChecks must be an array of at most 250 rows.');
     const seen=new Set();
     for(const x of r.marketChecks){
-     if(!x||typeof x!=='object'||Array.isArray(x)||!/^[A-Z]{2}$/.test(x.country||'')||seen.has(x.country)||!['publisher','customer','availability','placement'].every(k=>['confirmed','denied','unknown'].includes(x[k]))||typeof x.evidenceUrl!=='string'||!/^https:\/\//.test(x.evidenceUrl)||!isoDate(x.checked))throw Error(label+': invalid or duplicate country evidence row.');
+     if(!x||typeof x!=='object'||Array.isArray(x)||Object.keys(x).some(k=>!['country','publisher','customer','availability','placement','evidenceUrl','checked'].includes(k))||!/^[A-Z]{2}$/.test(x.country||'')||seen.has(x.country)||!['publisher','customer','availability','placement'].every(k=>['confirmed','denied','unknown'].includes(x[k]))||typeof x.evidenceUrl!=='string'||x.evidenceUrl.length>2000||!/^https:\/\//.test(x.evidenceUrl)||!isoDate(x.checked))throw Error(label+': invalid or duplicate country evidence row.');
      seen.add(x.country);
     }
    }
    if(r.offerChecks!==undefined){
-    if(!Array.isArray(r.offerChecks))throw Error(label+': offerChecks must be an array.');
+    if(!Array.isArray(r.offerChecks)||r.offerChecks.length>500)throw Error(label+': offerChecks must be an array of at most 500 rows.');
     const seen=new Set();
     for(const x of r.offerChecks){
-     if(!x||typeof x!=='object'||Array.isArray(x)||typeof x.id!=='string'||!x.id.trim()||seen.has(x.id)||typeof x.benefit!=='string'||!['confirmed','denied','unknown'].includes(x.permission)||!['confirmed','denied','unknown'].includes(x.trackingStatus)||!Array.isArray(x.countries)||x.countries.some(v=>typeof v!=='string'||!/^[A-Z]{2}$/.test(v))||new Set(x.countries).size!==x.countries.length||typeof x.terms!=='string'||!isoDate(x.expiry)||typeof x.evidenceUrl!=='string'||!/^https:\/\//.test(x.evidenceUrl)||!isoDate(x.checked))throw Error(label+': invalid or duplicate offer evidence row.');
+     if(!x||typeof x!=='object'||Array.isArray(x)||Object.keys(x).some(k=>!['id','benefit','permission','trackingStatus','countries','terms','expiry','evidenceUrl','checked'].includes(k))||typeof x.id!=='string'||!x.id.trim()||x.id.length>120||seen.has(x.id)||typeof x.benefit!=='string'||x.benefit.length>1000||!['confirmed','denied','unknown'].includes(x.permission)||!['confirmed','denied','unknown'].includes(x.trackingStatus)||!Array.isArray(x.countries)||x.countries.length>250||x.countries.some(v=>typeof v!=='string'||!/^[A-Z]{2}$/.test(v))||new Set(x.countries).size!==x.countries.length||typeof x.terms!=='string'||x.terms.length>3000||!isoDate(x.expiry)||typeof x.evidenceUrl!=='string'||x.evidenceUrl.length>2000||!/^https:\/\//.test(x.evidenceUrl)||!isoDate(x.checked))throw Error(label+': invalid or duplicate offer evidence row.');
      seen.add(x.id);
     }
    }
