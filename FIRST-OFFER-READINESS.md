@@ -6,7 +6,7 @@
 
 ## Why this is the first candidate
 
-The supplied Awin programme evidence records CICAN as joined, identifies the United States as the programme publisher market, and says discount-code promotion is allowed under the supplied terms. This makes SlayGo a practical candidate for the first evidence review. It does **not** establish that CICAN Discounts itself has approval for website coupon/deal placement, that a particular code exists, or that a customer can redeem a promotion.
+The supplied Awin programme evidence records CICAN as joined, identifies the United States as the programme publisher market, and says discount-code promotion is allowed under the supplied terms. This makes SlayGo a practical candidate for the first evidence review. Awin's public advertiser directory currently describes SlayGo Hair and advertises commission of **up to 20%**; that is a public maximum, not a confirmed CICAN rate or customer saving. It does **not** establish that CICAN Discounts itself has approval for website coupon/deal placement, that a particular code exists, or that a customer can redeem a promotion. [Awin advertiser directory](https://www.awin.com/us/search/advertiser-directory).
 
 ## Evidence still required
 
@@ -19,7 +19,7 @@ The supplied Awin programme evidence records CICAN as joined, identifies the Uni
 | Code authorisation | Unknown | Exact code, permitted publisher use, dates and restrictions |
 | Customer eligibility | Unknown | US customer eligibility, shipping destinations, product exclusions and checkout conditions |
 | Destination | Not tested for a specific offer | Approved HTTPS destination; test redirect and final landing page |
-| Commission and cookie | Unconfirmed | Current publisher-specific rate, qualifying event, attribution window and reversals |
+| Commission and cookie | Public directory says up to 20%; CICAN account rate/cookie unconfirmed | Current publisher-specific rate, qualifying event, attribution window and reversals |
 | Public disclosure | Site disclosure exists | Confirm affiliate link is marked and offer wording does not imply a saving unsupported by the source |
 
 ## Required next evidence from the partner account
@@ -37,4 +37,4 @@ The supplied Awin programme evidence records CICAN as joined, identifies the Uni
 
 ## Evidence boundary
 
-This review is based on the programme evidence already recorded in the CICAN partner register and founder-supplied programme terms summary. It does not independently verify the live Awin dashboard or current merchant promotion.
+This review is based on the programme evidence already recorded in the CICAN partner register and founder-supplied programme terms summary, plus Awin's public advertiser directory listing. The public 'up to 20%' statement is not treated as CICAN's account-specific commission. This review does not independently verify the live Awin dashboard or a current merchant promotion.
