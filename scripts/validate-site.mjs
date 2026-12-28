@@ -1,7 +1,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 
 const required = [
-  'index.html','travel.html','travel-partners.html','travel-partners.js','partner-link-check.html','partner-link-check.js','destinations.html','dublin.html','london.html','paris.html','amsterdam.html','rome.html','berlin.html','madrid.html','lisbon.html','vienna.html','partners.html','partners.js','partner-workspace.html','partner-workspace.js','styles.css','app.js','offers.js','analytics-config.js','analytics.js',
+  'index.html','travel.html','travel-partners.html','travel-partners.js','partner-link-check.html','partner-link-check.js','scripts/test-partner-link-check.mjs','destinations.html','dublin.html','london.html','paris.html','amsterdam.html','rome.html','berlin.html','madrid.html','lisbon.html','vienna.html','partners.html','partners.js','partner-workspace.html','partner-workspace.js','styles.css','app.js','offers.js','analytics-config.js','analytics.js',
   'about.html','disclosure.html','privacy.html','terms.html','verification.html',
   'savings-guide.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html',
   'favicon.svg','sitemap.xml','robots.txt','404.html','MARKETING-PLAYBOOK.md','LEGAL-AND-TRUST-LAUNCH-CHECKLIST.md',
@@ -72,6 +72,7 @@ const travelHub=read('travel.html');
 const travelPartners=read('travel-partners.js');
 const privateLinkTool=read('partner-link-check.js');
 const privateLinkPage=read('partner-link-check.html');
+if(!read('scripts/test-partner-link-check.mjs').includes('Partner link checker tests passed'))errors.push('Private partner link checker automated tests are missing.');
 if(!privateLinkTool.includes('new URL(input.value.trim())')||!privateLinkTool.includes("u.protocol!=='https:'")||!privateLinkTool.includes('hostAllowed')||!privateLinkTool.includes('window.open')||privateLinkTool.includes('localStorage')||privateLinkTool.includes('fetch(')||privateLinkTool.includes('sendBeacon')||privateLinkTool.includes('XMLHttpRequest'))errors.push('Private partner link checker must validate HTTPS and partner host locally without storing or transmitting links.');
 if(!privateLinkPage.includes('not saved, sent to CICAN')||!privateLinkPage.includes('cannot verify approval'))errors.push('Private partner link checker must explain privacy and verification limitations.');
 
