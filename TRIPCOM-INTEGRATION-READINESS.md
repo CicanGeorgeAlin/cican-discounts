@@ -139,3 +139,23 @@ Ask Trip.com affiliate support:
 - [ ] GitHub Pages deployment checked
 
 **Until every relevant gate is satisfied, keep the Trip.com public offer catalogue empty.**
+
+
+## 9. Trip.com public programme facts — checked 2026-12-28
+
+The following are public programme-level statements from Trip.com's own affiliate pages. They are planning references only; the signed agreement, account dashboard and any direct programme communication control the publisher's actual terms.
+
+- Trip.com advertises a **maximum basic commission of up to 7%**. This is not a guaranteed rate for every product or for this account.
+- Trip.com advertises a **30-day website cookie window** and a **7-day app cookie window**.
+- Trip.com states a minimum payout threshold of **US$200 or HK$1,500**, by bank transfer. Its public FAQ says settlement typically takes **40–60 business days** after initiation, subject to settlement requirements.
+- Trip.com instructs publishers to create affiliate links through the Affiliate Platform and **not modify generated tracking links**.
+- Trip.com help says sites can be added under **Account → Manage My Sites → Create New Sites**. This menu may only be available after account activation.
+- Trip.com says joining is free and that individual publishers and small sites may apply.
+
+### Official references
+
+- Programme overview, commission ceiling, cookie windows and payout FAQ: https://www.trip.com/partners/index
+- Account and site-management FAQ: https://www.trip.com/partners/help/faq/account
+- Affiliate link tracking and tools FAQ: https://www.trip.com/partners/help/faq/tools
+
+**Verification note:** These public pages do not establish that this user's application has been approved, that CICAN Discounts has a verified Site ID, or that any particular offer/discount is available. Recheck all values in the activated account before implementation.
