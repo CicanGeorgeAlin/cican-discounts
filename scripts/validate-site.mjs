@@ -68,6 +68,12 @@ const sitemap=read('sitemap.xml');
 for(const page of ['partners.html','travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!sitemap.includes(page))errors.push('Sitemap missing '+page+'.');
 for(const file of ['partners.html','travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!read(file).includes('rel="canonical"'))errors.push(file+' is missing a canonical URL.');
 
+const travelHub=read('travel.html');
+for(const page of ['dublin.html','london.html','paris.html','amsterdam.html','rome.html','berlin.html','madrid.html','lisbon.html','vienna.html']){
+ if(!travelHub.includes('href="'+page+'"'))errors.push('Travel hub missing destination link: '+page+'.');
+}
+if(!travelHub.includes('not live prices or confirmed discounts'))errors.push('Travel hub must distinguish destination guides from live prices and confirmed discounts.');
+
 const destinationPages=['dublin.html','london.html','paris.html','amsterdam.html','rome.html','berlin.html','madrid.html','lisbon.html','vienna.html'];
 for(const file of ['destinations.html',...destinationPages]){
  const page=read(file);
