@@ -9,7 +9,7 @@ const readiness=runInNewContext('(()=>{'+source.slice(start,end)+';return readin
 const parserStart=source.indexOf(' function parseMarketChecks(');
 const parserEnd=source.indexOf('\n function render()',parserStart);
 assert.ok(parserStart>=0&&parserEnd>parserStart,'evidence parsers must exist');
-const parsers=runInNewContext('(()=>{'+source.slice(parserStart,parserEnd)+';return {parseMarketChecks,parseOfferChecks}})()');
+const parsers=runInNewContext('(()=>{'+source.slice(start,parserEnd)+';return {parseMarketChecks,parseOfferChecks}})()');
 const marketRow=(code)=>code+'|confirmed|confirmed|confirmed|confirmed|https://example.org/terms|2026-12-28';
 const offerRow=(id)=>id+'|€10 off eligible order|confirmed|confirmed|US|Minimum spend €50|2027-01-31|https://example.org/offer|2026-12-28';
 assert.deepEqual(Array.from(parsers.parseMarketChecks(marketRow('US')+'\n'+marketRow('IE'))).map(x=>x.country),['US','IE'],'multiple country rows parse');
