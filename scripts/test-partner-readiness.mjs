@@ -78,3 +78,7 @@ assert.match(source,/event\.key!==KEY/,'only the partner workspace storage key t
 assert.match(source,/Another browser tab changed or removed this partner workspace/,'cross-tab changes pause editing with a clear recovery warning');
 assert.match(source,/storageBlocked=true;storageWarning=/,'cross-tab conflicts block further writes in the stale tab');
 console.log('Cross-tab overwrite protection tests passed.');
+assert.match(source,/storageDataUnavailable=false/,'workspace distinguishes unavailable saved data from ordinary save conflicts');
+assert.match(source,/if\(storageDataUnavailable\)\{alert\(/,'empty exports are blocked when original saved data could not be read');
+assert.match(source,/storageDataUnavailable=false;storageWarning='';save\(\)/,'successful backup import clears the unavailable-data state');
+console.log('Workspace recovery export safeguards passed.');
