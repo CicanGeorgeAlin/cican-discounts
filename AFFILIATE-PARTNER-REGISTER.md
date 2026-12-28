@@ -67,3 +67,26 @@ This is a public operational summary. It deliberately excludes publisher IDs, pr
 6. Run `node scripts/validate-site.mjs`, inspect the site and review the deployment.
 7. Track clicks and confirmed commissions using Awin reporting; do not invent conversion or revenue figures.
 
+
+
+## Trip.com — direct affiliate application
+
+**Application status:** Submitted; under review (publisher screenshot dated 2026-12-27).
+**Account type selected:** Affiliate Partner.
+**Publisher category selected:** Cashback & Coupon.
+**Description submitted:** CICAN Discounts is an international deals and travel discovery website sharing curated offers, travel recommendations and affiliate links with customers across multiple markets.
+**Market scope selected:** United Kingdom and Others.
+**Preferred payment currency selected:** USD.
+**Publisher location:** Dublin, Ireland.
+**Review estimate shown by platform:** 1–14 business days.
+
+### Next checks after approval
+- Confirm approval status and any additional onboarding requirements.
+- Add and verify the CICAN Discounts website in Manage My Sites.
+- Review the current affiliate agreement, commission schedule, attribution window, payout threshold and payment method.
+- Confirm eligible booking products, countries/territories and permitted promotional channels.
+- Generate tracking links only from the approved account.
+- Test links and landing pages before publishing any offer.
+- Do not claim a discount, special rate or universal destination availability without offer-specific evidence.
+
+**Important:** Application submitted does not mean accepted. No Trip.com tracking links or public offers have been added yet.
