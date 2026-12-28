@@ -8,6 +8,12 @@
 
 The supplied Awin programme evidence records CICAN as joined, identifies the United States as the programme publisher market, and says discount-code promotion is allowed under the supplied terms. This makes SlayGo a practical candidate for the first evidence review. Awin's public advertiser directory currently describes SlayGo Hair and advertises commission of **up to 20%**; that is a public maximum, not a confirmed CICAN rate or customer saving. It does **not** establish that CICAN Discounts itself has approval for website coupon/deal placement, that a particular code exists, or that a customer can redeem a promotion. [Awin advertiser directory](https://www.awin.com/us/search/advertiser-directory).
 
+## Latest Awin offer-discovery method
+
+Awin's official support guidance confirms that joined publishers can inspect live advertiser-issued vouchers and offers under Toolbox → My Offers, filter by advertiser, offer type, status and region, inspect Terms and copy a tracking link from the offer row. Only advertisers create/manage their offers; exclusive or single-use codes are not automatically available to all publishers. See [Awin's official offers and vouchers guide](https://success.awin.com/articles/en_US/Knowledge/How-do-I-find-advertiser-offers-vouchers).
+
+For CICAN, inspect SlayGo Hair with region US and active status first. This is a search priority only, not evidence that a code exists or is approved. Record the actual offer and permission evidence before changing the publication decision.
+
 ## Evidence still required
 
 | Gate | Current state | Evidence required before proceeding |
