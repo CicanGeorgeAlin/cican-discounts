@@ -25,6 +25,8 @@ Never invent codes, prices, expiry dates, partnerships or savings claims. A join
 - [Travel partner readiness page](travel-partners.html)
 - [Travel partner link controls](travel-partners.js)
 - [Private browser-only partner link checker](partner-link-check.html)
+- [Offer publication gate](scripts/offer-publication-gate.mjs)
+- [Offer publication gate tests](scripts/test-offer-publication-gate.mjs)
 - [Omio integration readiness](OMIO-INTEGRATION-READINESS.md)
 - [International travel affiliate prospects](TRAVEL-AFFILIATE-PROSPECTS.md)
 - [Travel partner pipeline](TRAVEL-PARTNER-PIPELINE.md)
