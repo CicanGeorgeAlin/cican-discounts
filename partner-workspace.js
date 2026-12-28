@@ -16,16 +16,24 @@ let records=[];try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(Arra
   if(r.status!=='joined')missing.push('Affiliate programme relationship is not marked joined.');
   if(r.placement!=='approved')missing.push('Overall placement permission is not confirmed.');
   if(r.market!=='confirmed')missing.push('Overall market eligibility is not confirmed.');
+  const declared=String(r.markets||'').split(',').map(x=>x.trim()).filter(Boolean);
+  if(declared.some(x=>!/^[A-Z]{2}$/.test(x)))missing.push('Declared country list contains an invalid ISO country code.');
   const rows=Array.isArray(r.marketChecks)?r.marketChecks:[];
-  const validCountries=[];
+  const validCountries=[],seen=new Set();
   if(!rows.length)missing.push('No country-by-country evidence rows recorded.');
   for(const x of rows){
+   const country=typeof x.country==='string'?x.country:'';
+   const countryValid=/^[A-Z]{2}$/.test(country);
+   if(!countryValid)missing.push('A country check has an invalid ISO country code.');
+   if(seen.has(country))missing.push(country+': duplicate country check.');
+   seen.add(country);
+   if(countryValid&&!declared.includes(country))missing.push(country+': country is not included in the declared partner market list.');
    const fields=['publisher','customer','availability','placement'];
    const incomplete=fields.filter(k=>x[k]!=='confirmed');
    const validUrl=typeof x.evidenceUrl==='string'&&/^https:\/\//.test(x.evidenceUrl);
    const validDate=typeof x.checked==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.checked)&&!Number.isNaN(Date.parse(x.checked+'T00:00:00Z'))&&new Date(x.checked+'T00:00:00Z').toISOString().slice(0,10)===x.checked;
-   if(!incomplete.length&&validUrl&&validDate)validCountries.push(x.country);
-   else missing.push(x.country+': '+(incomplete.length?'needs confirmed '+incomplete.join(', '):'')+(!validUrl?' missing valid HTTPS evidence URL':'')+(!validDate?' missing valid check date':''));
+   if(countryValid&&!seen.has(country+'-invalid')&&!incomplete.length&&validUrl&&validDate&&declared.includes(country))validCountries.push(country);
+   else missing.push((country||'Unknown country')+': '+(incomplete.length?'needs confirmed '+incomplete.join(', '):'')+(!validUrl?' missing valid HTTPS evidence URL':'')+(!validDate?' missing valid check date':''));
   }
   if(!validCountries.length)missing.push('No country currently passes all four checks with dated HTTPS evidence.');
   const programmeReady=missing.length===0;
