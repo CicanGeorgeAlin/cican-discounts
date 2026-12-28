@@ -69,4 +69,4 @@ Do not treat the project as commercially launch-ready until the owner actions an
 
 ## 7. Recommended next development stage
 
-Continue with a private founder checklist and partner evidence collection. The most useful immediate partner test is Trip.com because its dashboard link tool is available, while Omio remains blocked by the missing Partner ID. Keep all private tracking data outside public Git.
+Continue with a private founder checklist and partner evidence collection. The most useful immediate partner action is to send the prepared Omio follow-up in the existing support thread, while separately inspecting Trip.com's Promo Campaign dashboard. Omio's public link tool confirms the Impact Partner ID requirement; support must clarify the correct account connection or alternative. Keep all private tracking data outside public Git.
