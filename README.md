@@ -17,6 +17,7 @@ Never invent codes, prices, expiry dates, partnerships or savings claims. A join
 ## Affiliate partnerships
 - [Affiliate partner register](AFFILIATE-PARTNER-REGISTER.md)
 - [Trip.com integration readiness](TRIPCOM-INTEGRATION-READINESS.md)
+- [International travel affiliate prospects](TRAVEL-AFFILIATE-PROSPECTS.md)
 - [Affiliate and merchant outreach pipeline](PARTNER-OUTREACH-PIPELINE.md)
 - [Offer review checklist](OFFER-REVIEW-CHECKLIST.md)
 - [Offer submission template](offer-submission-template.json)\n- [Partner offer import review](PARTNER-OFFER-IMPORT.md)\n- Run `node scripts/prepare-offer-import.mjs partner-export.json` to prepare a draft-only review file; nothing is published automatically.
