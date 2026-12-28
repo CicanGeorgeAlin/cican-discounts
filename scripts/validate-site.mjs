@@ -1,7 +1,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 
 const required = [
-  'index.html','travel.html','destinations.html','dublin.html','london.html','paris.html','amsterdam.html','rome.html','partners.html','partners.js','partner-workspace.html','partner-workspace.js','styles.css','app.js','offers.js','analytics-config.js','analytics.js',
+  'index.html','travel.html','destinations.html','dublin.html','london.html','paris.html','amsterdam.html','rome.html','berlin.html','partners.html','partners.js','partner-workspace.html','partner-workspace.js','styles.css','app.js','offers.js','analytics-config.js','analytics.js',
   'about.html','disclosure.html','privacy.html','terms.html','verification.html',
   'savings-guide.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html',
   'favicon.svg','sitemap.xml','robots.txt','404.html','MARKETING-PLAYBOOK.md','LEGAL-AND-TRUST-LAUNCH-CHECKLIST.md',
