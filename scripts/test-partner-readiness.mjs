@@ -10,7 +10,7 @@ const parserStart=source.indexOf(' function parseMarketChecks(');
 const parserEnd=source.indexOf('\n function render()',parserStart);
 assert.ok(parserStart>=0&&parserEnd>parserStart,'evidence parsers must exist');
 const parsers=runInNewContext('(()=>{'+source.slice(start,parserEnd)+';return {parseMarketChecks,parseOfferChecks}})()');
-const backupValidator=runInNewContext('(()=>{'+source.slice(start,source.indexOf('\\n function render()',start))+';return validateBackup})()');
+const backupValidator=runInNewContext('(()=>{'+source.slice(start,source.indexOf('\n function render()',start))+';return validateBackup})()');
 const validBackup=()=>({format:'cican-partner-workspace',version:1,records:[{id:'p1',name:'Example Partner',network:'Awin',status:'joined',placement:'unknown',market:'unknown',markets:'US'}]});
 assert.equal(backupValidator(validBackup()).length,1,'valid versioned backup imports');
 {const d=validBackup();d.version=2;assert.throws(()=>backupValidator(d),/Unsupported/);}
