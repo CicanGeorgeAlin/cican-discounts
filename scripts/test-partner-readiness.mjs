@@ -67,3 +67,9 @@ assert.match(source,/if\(storageBlocked\)\{alert\(/,'editing is blocked while ex
 assert.match(source,/storageBlocked=false;storageWarning='';save\(\)/,'a valid backup can explicitly recover the workspace');
 assert.match(workspaceHtml,/id="storage-warning"[^>]*role="alert"/,'workspace exposes an accessible recovery warning');
 console.log('Local workspace hydration safety tests passed.');
+
+assert.match(source,/try\{localStorage\.setItem\(KEY,JSON\.stringify\(records\)\);render\(\);return true\}catch\(err\)/,'storage write failures are caught and surfaced');
+assert.match(source,/if\(save\(\)\)\$\('partner-editor'\)\.hidden=true/,'editor remains open when saving fails');
+assert.match(source,/format:'cican-partner-workspace',version:1,records/,'exports use the versioned validated backup envelope');
+assert.equal(backupValidator({format:'cican-partner-workspace',version:1,records:[]}).length,0,'empty workspace backups are valid');
+console.log('Workspace save and backup recovery safeguards passed.');
