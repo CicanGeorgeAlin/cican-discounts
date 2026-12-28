@@ -13,6 +13,9 @@ const parsers=runInNewContext('(()=>{'+source.slice(start,parserEnd)+';return {p
 const backupValidator=runInNewContext('(()=>{const statuses=[\'prospect\',\'applied\',\'invited\',\'joined\',\'paused\',\'declined\',\'terminated\'];'+source.slice(start,source.indexOf('\n function render()',start))+';return validateBackup})()');
 const validBackup=()=>({format:'cican-partner-workspace',version:1,records:[{id:'p1',name:'Example Partner',network:'Awin',status:'joined',placement:'unknown',market:'unknown',markets:'US'}]});
 assert.equal(backupValidator(validBackup()).length,1,'valid versioned backup imports');
+{const d=validBackup();d.extra='unexpected';assert.throws(()=>backupValidator(d),/Unsupported/);}
+{const d=validBackup();d.records=Array.from({length:1001},(_,i)=>({id:'p'+i,name:'Partner '+i,status:'joined',placement:'unknown',market:'unknown'}));assert.throws(()=>backupValidator(d),/record count/);}
+{const d=validBackup();d.records[0].nextAction='x'.repeat(2001);assert.throws(()=>backupValidator(d),/length limit/);}
 {const d=validBackup();d.version=2;assert.throws(()=>backupValidator(d),/Unsupported/);}
 {const d=validBackup();d.records.push({...d.records[0]});assert.throws(()=>backupValidator(d),/duplicate ID/);}
 {const d=validBackup();d.records[0].unexpected='private';assert.throws(()=>backupValidator(d),/unexpected field/);}
