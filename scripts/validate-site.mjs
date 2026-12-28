@@ -5,7 +5,7 @@ const required = [
   'about.html','disclosure.html','privacy.html','terms.html','verification.html',
   'savings-guide.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html',
   'favicon.svg','sitemap.xml','robots.txt','404.html','MARKETING-PLAYBOOK.md','LEGAL-AND-TRUST-LAUNCH-CHECKLIST.md',
-  'NEWSLETTER-INTEGRATION.md','OFFER-DATA-STANDARD.md','scripts/audit-expiry.mjs','scripts/prepare-offer-import.mjs','scripts/test-partner-readiness.mjs','PARTNER-OUTREACH-PIPELINE.md','PARTNER-ONBOARDING-WORKFLOW.md','partner-onboarding-template.json','AFFILIATE-PARTNER-REGISTER.md','TRAVEL-PARTNER-PIPELINE.md','TRAVEL-AFFILIATE-PROSPECTS.md','SOCIAL-CONTENT-KIT.md','OFFER-REVIEW-CHECKLIST.md','offer-submission-template.json'
+  'NEWSLETTER-INTEGRATION.md','OFFER-DATA-STANDARD.md','DESTINATION-PAGE-STANDARD.md','destination-page-template.html','scripts/audit-expiry.mjs','scripts/prepare-offer-import.mjs','scripts/test-partner-readiness.mjs','PARTNER-OUTREACH-PIPELINE.md','PARTNER-ONBOARDING-WORKFLOW.md','partner-onboarding-template.json','AFFILIATE-PARTNER-REGISTER.md','TRAVEL-PARTNER-PIPELINE.md','TRAVEL-AFFILIATE-PROSPECTS.md','SOCIAL-CONTENT-KIT.md','OFFER-REVIEW-CHECKLIST.md','offer-submission-template.json'
 ];
 const missing=required.filter(file=>!existsSync(file));
 if(missing.length){console.error('Missing required files:',missing.join(', '));process.exit(1);}
