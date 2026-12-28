@@ -10,7 +10,8 @@ const parserStart=source.indexOf(' function parseMarketChecks(');
 const parserEnd=source.indexOf('\n function render()',parserStart);
 assert.ok(parserStart>=0&&parserEnd>parserStart,'evidence parsers must exist');
 const parsers=runInNewContext('(()=>{'+source.slice(start,parserEnd)+';return {parseMarketChecks,parseOfferChecks}})()');
-const backupValidator=runInNewContext('(()=>{const statuses=[\'prospect\',\'applied\',\'invited\',\'joined\',\'paused\',\'declined\',\'terminated\'];'+source.slice(start,source.indexOf('\n function render()',start))+';return validateBackup})()');
+const isoDeclaration=source.slice(source.indexOf('const ISO_COUNTRIES='),source.indexOf(',KEY=',source.indexOf('const ISO_COUNTRIES=')))+';';
+const backupValidator=runInNewContext('(()=>{'+isoDeclaration+'const statuses=[\'prospect\',\'applied\',\'invited\',\'joined\',\'paused\',\'declined\',\'terminated\'];'+source.slice(start,source.indexOf('\n function render()',start))+';return validateBackup})()');
 const validBackup=()=>({format:'cican-partner-workspace',version:1,records:[{id:'p1',name:'Example Partner',network:'Awin',status:'joined',placement:'unknown',market:'unknown',markets:'US'}]});
 assert.equal(backupValidator(validBackup()).length,1,'valid versioned backup imports');
 {const d=validBackup();d.extra='unexpected';assert.throws(()=>backupValidator(d),/Unsupported/);}
