@@ -2,6 +2,10 @@
 
 An independent international offer-discovery and shopping-intelligence project, designed for free GitHub Pages hosting. CICAN Discounts is international from launch: offers are organised by the countries and markets in which each advertiser authorises them. Ireland is one market, not the only market.
 
+## Destination guides
+
+Use the [destination page standard](DESTINATION-PAGE-STANDARD.md) and its [noindex drafting template](destination-page-template.html) before publishing a new city guide. Replace all template tokens and verify every factual source; the template is not a public destination page.
+
 ## Website
 https://cicangeorgealin.github.io/cican-discounts/
 
