@@ -90,3 +90,20 @@ This is a public operational summary. It deliberately excludes publisher IDs, pr
 - Do not claim a discount, special rate or universal destination availability without offer-specific evidence.
 
 **Important:** Application submitted does not mean accepted. No Trip.com tracking links or public offers have been added yet.
+
+## Viator — direct affiliate application
+
+**Application status:** Submitted; account verification is in review (publisher screenshot dated 2026-12-28).
+**Primary promotional channel selected:** Company/Business Website.
+**Business category selected:** Coupon/Cashback sites.
+**Verification notice:** Platform states account verification may take up to 72 hours. The onboarding wizard says verification is required before creating the first tracking link.
+
+### Next checks after approval
+- Confirm the account is approved and complete any remaining onboarding steps.
+- Confirm CICAN Discounts is listed and accepted as the promotional website.
+- Review the current commission schedule, attribution window, payout threshold and payment terms in the approved account.
+- Confirm permitted coupon/deals placements, eligible products and countries/territories.
+- Generate tracking links only from the approved account and test the destination.
+- Add Viator offers only after checking a specific experience, live price, booking conditions, cancellation terms and destination eligibility.
+
+**Important:** Verification pending is not programme approval. No Viator tracking links, discount codes or public offers have been added.
