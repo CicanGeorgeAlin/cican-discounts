@@ -1,7 +1,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 
 const required = [
-  'index.html','travel.html','partners.html','partners.js','styles.css','app.js','offers.js','analytics-config.js','analytics.js',
+  'index.html','travel.html','partners.html','partners.js','partner-workspace.html','partner-workspace.js','styles.css','app.js','offers.js','analytics-config.js','analytics.js',
   'about.html','disclosure.html','privacy.html','terms.html','verification.html',
   'savings-guide.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html',
   'favicon.svg','sitemap.xml','robots.txt','404.html','MARKETING-PLAYBOOK.md',
@@ -14,6 +14,8 @@ const html=read('index.html'), app=read('app.js'), source=read('offers.js');
 const requiredIds=['search-form','search-input','offer-grid','empty-note','offer-count','year','market-select','market-note'];
 const absent=requiredIds.filter(id=>!html.includes('id="'+id+'"'));
 if(absent.length){console.error('Homepage missing required elements:',absent.join(', '));process.exit(1);}
+const workspace=read('partner-workspace.js');
+if(!workspace.includes('localStorage')||!workspace.includes('Export backup')||!read('partner-workspace.html').includes('not a secure login')){console.error('Partner workspace must be local-only and disclose its security limits.');process.exit(1);}
 const partnerJs=read('partners.js');
 if(!partnerJs.includes("markets:['US']")||!partnerJs.includes('Programme relationship only')||!partnerJs.includes("market==='OTHER'")){console.error('Partner directory must enforce recorded market scope and distinguish programme status from customer discounts.');process.exit(1);}
 if(!app.includes('Intl.DisplayNames')||!app.includes('o.markets.includes(market)')){console.error('Global country selector or exact-country eligibility filter missing.');process.exit(1);}
