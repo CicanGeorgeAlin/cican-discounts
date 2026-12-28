@@ -9,10 +9,10 @@ This document tracks travel affiliate opportunities separately from approved par
 | Programme | Latest evidence | Next action |
 |---|---|---|
 | Viator | Welcome email and tools overview; founder generated a tracked affiliate link for Big Bus Tours Dublin (`76386P1`) and confirmed the destination page opens successfully (28 Dec 2026). | Keep tracking URL and publisher ID private. Verify attribution in reporting, site/placement approval, commission, eligible markets and terms. Consider Shop/Selector/widgets after the first link test. |
-| Omio | Welcome email thanks publisher for becoming an Omio Affiliate (28 Dec 2026). | Sign in; verify website approval, permitted placements, commission, markets and tracking tools. |
-| Trip.com | Welcome email says affiliate platform access and tools are available (28 Dec 2026). | Sign in; confirm live account status, website approval, publisher category, markets, commission and tracking rules. Keep Alliance ID private. |
+| Omio | Welcome email received; founder accessed Affiliate Tools but link generator requires an Impact Partner ID not available to the founder. Support email sent to clarify ID/Alliance ID relationship and correct tracking setup. | Await written support response; do not guess an ID or create an untracked link. Verify website/coupon placement, commission, markets and payout. |
+| Trip.com | Welcome email and Affiliate Platform access reported; public official programme documentation confirms affiliate link tools, Promotion Center and Promo Campaign modules. Founder has not yet generated/tested a link. | Generate a private test link through the official account tool; confirm CICAN website approval, promotional model, markets and account-specific terms. Keep Alliance ID private. |
 
-Welcome emails move these accounts beyond the prior application-review stage. Viator's first tracked link has passed a founder-confirmed destination-page test. This does not yet prove commission attribution, all placements or markets are approved, or that a customer discount exists.
+Welcome emails move these accounts beyond the prior application-review stage. Viator's first tracked link has passed a founder-confirmed destination-page test. Omio's integration remains blocked by the Partner ID question; Trip.com's account link generation remains to be tested. This does not yet prove commission attribution, all placements or markets are approved, or that a customer discount exists.
 
 ## Remaining applications to monitor
 
