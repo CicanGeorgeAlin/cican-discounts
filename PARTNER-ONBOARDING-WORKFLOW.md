@@ -44,7 +44,7 @@ For every market, record the exact ISO 3166-1 alpha-2 country code and evidence:
 - Publisher eligibility for CICAN.
 - Customer residence/checkout eligibility.
 - Product/service availability and delivery or booking destination.
-- Currency and any taxes, duties, shipping or booking fees.
+- Currency and any taxes, duties, shipping or booking fees.\n- Placement permission for that market.\n\nThe local partner workspace accepts one country-check row per line: `ISO|publisher|customer|availability|placement|HTTPS evidence URL|YYYY-MM-DD`. Each status is `confirmed`, `denied` or `unknown`. A country is not eligible unless all four statuses are confirmed and the evidence URL/date are recorded. These checks are operational notes, not an automatic legal or advertiser approval.
 - Market-specific exclusions and customer eligibility.
 
 A programme's publisher-region list is not proof of customer delivery. A brand shipping page is not proof that CICAN is authorised to promote there. Keep these as separate evidence fields.
