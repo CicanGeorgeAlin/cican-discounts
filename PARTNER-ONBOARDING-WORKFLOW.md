@@ -61,7 +61,7 @@ Create a separate offer review for each materially different country, code, prod
 
 Do not invent a code, reference price, saving percentage, expiry date, market, or shipping promise. An affiliate link without a consumer promotion must not be labelled a discount.
 
-## Stage E — publish and monitor
+The local workspace accepts one offer-evidence row per line: `ID|actual customer benefit|permission|tracking destination status|ISO countries comma-separated|material terms|expiry YYYY-MM-DD|HTTPS evidence URL|checked YYYY-MM-DD`. Permission and tracking status must be `confirmed`; countries must each pass the programme country gate. Never put private tracking URLs or tokens in the workspace. “Evidence complete” is only a hand-off for manual review and does not publish or verify an offer automatically.\n\n## Stage E — publish and monitor
 
 Only a reviewer may manually promote a record to `verified` after every required check passes. The importer always creates drafts and cannot publish offers. Public offer records must include source, checked date and exact market list.
 
