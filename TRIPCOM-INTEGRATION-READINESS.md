@@ -158,6 +158,47 @@ The following are public programme-level statements from Trip.com's own affiliat
 - Account and site-management FAQ: https://www.trip.com/partners/help/faq/account
 - Affiliate link tracking and tools FAQ: https://www.trip.com/partners/help/faq/tools
 
+
+## 10. Private founder test — next action
+
+**Current state:** dashboard access is reported, but no founder-generated link or click-attribution test has been evidenced. This is the next manual action; do not mark it complete from public documentation.
+
+### Generate and test one link
+
+1. Sign in to the official Trip.com Affiliate Platform using the private account session.
+2. Open Affiliate Tools → Affiliate Link → Custom link.
+3. Choose a neutral destination page for a first test (for example, an official Trip.com Dublin destination or hotel search page). Do not use a customer discount claim.
+4. Generate the link inside the dashboard. Copy it exactly; do not edit, shorten, rebuild, or strip any parameters. Trip.com explicitly warns that modifying generated links can affect commission tracking.
+5. Paste it into the CICAN private link checker only to check HTTPS and the recognised domain. This local checker cannot prove tracking.
+6. Open the link in a private/incognito browser tab and confirm that it reaches the intended Trip.com destination. Record the test date and result without recording the private tracking URL in this public file.
+7. Return to the affiliate dashboard reporting area and check whether the test click appears. Allow for the dashboard's stated reporting delay; do not claim attribution if no click is shown.
+8. Record only a safe evidence note such as “destination opened; click report observed on YYYY-MM-DD” in the private partner workspace. Keep screenshots and the complete URL private.
+9. Before publishing, confirm that CICAN Discounts is registered/approved under Manage My Sites and that the actual coupon/deals placement and intended customer markets are allowed in the account terms or in writing from Trip.com.
+
+### Pass criteria
+
+- [ ] Dashboard-generated link copied without modification
+- [ ] HTTPS and Trip.com domain check passed
+- [ ] Intended destination opened
+- [ ] Click visible in the affiliate reporting dashboard (or documented support clarification if reporting delay applies)
+- [ ] CICAN Discounts website registered/approved
+- [ ] Coupon/deals placement permission confirmed
+- [ ] Eligible publisher and customer markets confirmed
+- [ ] Account-specific commission, attribution and payout terms recorded privately
+
+A successful URL open alone is only a destination test. A click report is stronger evidence of click tracking but is still not proof of a qualifying booking or commission payment.
+
+## 11. Public programme facts checked 2026-12-28
+
+Trip.com's official public affiliate overview currently advertises up to **7% maximum basic commission**, a **30-day website cookie window** and a **7-day app cookie window**. These are programme-level headline terms, not this account's guaranteed rate. Its public FAQ lists a minimum payout threshold of **US$200 / HK$1,500** and says bank-transfer settlement typically takes **40–60 business days** after initiation. Check the current agreement and dashboard for the user's actual terms.
+
+Trip.com's official tools FAQ says affiliate links must be generated in its platform and must not be modified, and describes its reporting, link tools and time-limited Promo Campaign tools. Promo Campaigns are the more promising place to investigate genuine customer-facing offers; their presence does not automatically grant CICAN website/coupon placement permission or mean every campaign is available in every market.
+
+Official references:
+- https://www.trip.com/partners/index
+- https://www.trip.com/partners/help/faq/tools
+- https://www.trip.com/partners/help/faq/account
+
 **Account-specific state (founder evidence):** A welcome email was received and the Affiliate Platform is accessible. The user has not yet generated and tested a Trip.com link in the account. CICAN Discounts site registration/approval, actual link attribution, coupon/deals placement permission and any customer discount remain unverified.
 
 **Verification note:** These public pages do not establish that a specific account rate, CICAN Discounts site approval, customer discount or placement permission exists. Recheck all values in the activated account before implementation.
