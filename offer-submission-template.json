@@ -15,7 +15,9 @@
   "expires": "YYYY-MM-DD",
   "code": "",
   "conditions": "Minimum spend, exclusions, customer eligibility, shipping and other material terms",
+  "customerBenefit": "Describe the evidenced customer saving or benefit; do not claim a discount without proof",
   "affiliate": false,
+  "affiliateDisclosure": "near-link",
   "promotionPermission": false,
   "placementApproved": false
 }
