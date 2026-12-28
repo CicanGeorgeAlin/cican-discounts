@@ -59,3 +59,11 @@ const broken=[
 for(const [label,mutate] of broken){const x=good();const o=offer();mutate(o);x.offerChecks=[o];assert.equal(readiness(x).offerReady,false,label+' must block offer readiness');}
 {const x=good();x.offerChecks=[offer()];x.marketChecks[0].customer='unknown';assert.equal(readiness(x).offerReady,false,'offer must depend on programme market approval');}
 console.log('Partner readiness tests passed: programme gates, positive offer evidence case, 13 offer blockers, multi-row parser checks, duplicate rejection and no-auto-publication safeguard.');
+
+const workspaceHtml=readFileSync('partner-workspace.html','utf8');
+assert.match(source,/records=validateBackup\(\{format:'cican-partner-workspace',version:1,records:x\}\)/,'existing local records are fully validated before hydration');
+assert.match(source,/storageBlocked=true;storageWarning=/,'invalid local data triggers a recovery warning without replacing stored data');
+assert.match(source,/if\(storageBlocked\)\{alert\(/,'editing is blocked while existing local data is invalid');
+assert.match(source,/storageBlocked=false;storageWarning='';save\(\)/,'a valid backup can explicitly recover the workspace');
+assert.match(workspaceHtml,/id="storage-warning"[^>]*role="alert"/,'workspace exposes an accessible recovery warning');
+console.log('Local workspace hydration safety tests passed.');
