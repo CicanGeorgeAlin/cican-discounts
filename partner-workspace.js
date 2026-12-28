@@ -77,7 +77,7 @@ let records=[];try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(Arra
   return result;
  }
  function validateBackup(d){
-  if(!d||d.format!=='cican-partner-workspace'||d.version!==1||!Array.isArray(d.records))throw Error('Unsupported backup format or version.');
+  if(!d||typeof d!=='object'||Array.isArray(d)||Object.keys(d).some(k=>!['format','version','records'].includes(k))||d.format!=='cican-partner-workspace'||d.version!==1||!Array.isArray(d.records)||d.records.length>1000)throw Error('Unsupported backup format, version or record count (maximum 1,000).');
   const ids=new Set(),allowed=['id','name','network','status','placement','market','markets','marketChecks','offerChecks','nextAction','evidence','checked'];
   for(const [i,r] of d.records.entries()){
    const label='Record '+(i+1);
@@ -85,7 +85,7 @@ let records=[];try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(Arra
    if(typeof r.id!=='string'||!r.id.trim()||r.id.length>120||ids.has(r.id))throw Error(label+': missing, oversized or duplicate ID.');
    ids.add(r.id);
    if(typeof r.name!=='string'||!r.name.trim()||r.name.length>200)throw Error(label+': name is missing or invalid.');
-   for(const k of ['network','markets','nextAction','evidence','checked'])if(r[k]!==undefined&&typeof r[k]!=='string')throw Error(label+': '+k+' must be text.');
+   for(const k of ['network','markets','nextAction','evidence','checked'])if(r[k]!==undefined&&(typeof r[k]!=='string'||r[k].length>(k==='nextAction'||k==='evidence'?2000:500)))throw Error(label+': '+k+' must be text within its length limit.');
    if(!statuses.includes(r.status)||!['approved','denied','unknown'].includes(r.placement)||!['confirmed','denied','unknown'].includes(r.market))throw Error(label+': invalid relationship, placement or market status.');
    const codes=String(r.markets||'').split(',').map(x=>x.trim()).filter(Boolean);
    if(codes.some(x=>!/^[A-Z]{2}$/.test(x))||new Set(codes).size!==codes.length)throw Error(label+': declared markets must be unique two-letter uppercase ISO codes.');
