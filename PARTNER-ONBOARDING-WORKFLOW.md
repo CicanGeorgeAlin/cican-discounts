@@ -86,12 +86,13 @@ Use the narrowest status supported by evidence. Do not turn a pending applicatio
 
 ## Current operational queue
 
-- Elah Ring — joined; supplied Awin page lists US publisher market; confirm placement and specific promotion before any offer.
-- SlayGo Hair — joined; supplied Awin page lists US publisher market; obtain commission/cookie details and confirm the exact promotion.
-- World Businesses for Sale — joined; publisher market and commission basis need clarification; do not publish AWN10 until expressly authorised.
-- Trip.com — application submitted, review pending in the last supplied dashboard evidence.
-- Viator — application verification pending in the last supplied dashboard evidence.
-- impact.com — marketplace application in review; finance setup and individual advertiser approvals are separate.
+- Elah Ring — joined; supplied Awin page lists the United States publisher market. Placement and any specific promotion remain unconfirmed; health-related claims are restricted.
+- SlayGo Hair — joined; supplied Awin page lists the United States publisher market and supplied terms allow discount-code promotion. Obtain an authorised, currently valid customer code or official promotion; confirm CICAN website placement, code terms, checkout eligibility, commission and cookie details. This is the first conditional candidate for a customer-offer evidence review, not a live offer.
+- World Businesses for Sale — joined; publisher market and commission basis need clarification. Do not publish AWN10 until expressly authorised.
+- Trip.com — welcome/onboarding email received and affiliate platform access reported. Confirm site approval, placement type, eligible markets, commission and tracking rules.
+- Viator — welcome/onboarding email and partner dashboard tools access reported. A tracked Big Bus Tours Dublin link was generated and its destination page opened successfully; this does not prove commission attribution, website/coupon placement permission, customer discount or market eligibility.
+- Omio — welcome/onboarding email received. Impact Partner ID issue was referred to Omio support; tracking integration remains pending their response.
+- impact.com — marketplace application was in review in the latest recorded dashboard evidence; finance setup and individual advertiser approvals are separate.
 
 Recheck live account state before changing any of these statuses. The public partner directory should include only relationships with supported public facts and must not imply a customer discount.
 
