@@ -1,7 +1,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 
 const required = [
-  'index.html','travel.html','destinations.html','dublin.html','london.html','paris.html','amsterdam.html','rome.html','berlin.html','madrid.html','lisbon.html','vienna.html','partners.html','partners.js','partner-workspace.html','partner-workspace.js','styles.css','app.js','offers.js','analytics-config.js','analytics.js',
+  'index.html','travel.html','travel-partners.html','travel-partners.js','destinations.html','dublin.html','london.html','paris.html','amsterdam.html','rome.html','berlin.html','madrid.html','lisbon.html','vienna.html','partners.html','partners.js','partner-workspace.html','partner-workspace.js','styles.css','app.js','offers.js','analytics-config.js','analytics.js',
   'about.html','disclosure.html','privacy.html','terms.html','verification.html',
   'savings-guide.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html',
   'favicon.svg','sitemap.xml','robots.txt','404.html','MARKETING-PLAYBOOK.md','LEGAL-AND-TRUST-LAUNCH-CHECKLIST.md',
@@ -69,6 +69,10 @@ for(const page of ['partners.html','travel.html','savings-calculator.html','news
 for(const file of ['partners.html','travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!read(file).includes('rel="canonical"'))errors.push(file+' is missing a canonical URL.');
 
 const travelHub=read('travel.html');
+const travelPartners=read('travel-partners.js');
+if(!travelHub.includes('travel-partners.html')||!travelPartners.includes("status:'review'")||!travelPartners.includes("status:'blocked'")||!travelPartners.includes('No public booking link enabled'))errors.push('Travel partner page must show readiness and keep unapproved links disabled.');
+if(!travelPartners.includes("allowed=new Set(['approved'])")||!travelPartners.includes('p.markets.length>0')||!travelPartners.includes('https:'))errors.push('Travel partner links must require approved status, explicit markets and HTTPS.');
+
 for(const page of ['dublin.html','london.html','paris.html','amsterdam.html','rome.html','berlin.html','madrid.html','lisbon.html','vienna.html']){
  if(!travelHub.includes('href="'+page+'"'))errors.push('Travel hub missing destination link: '+page+'.');
 }
