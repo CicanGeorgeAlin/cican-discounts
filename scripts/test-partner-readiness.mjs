@@ -73,3 +73,8 @@ assert.match(source,/if\(save\(\)\)\$\('partner-editor'\)\.hidden=true/,'editor 
 assert.match(source,/format:'cican-partner-workspace',version:1,records/,'exports use the versioned validated backup envelope');
 assert.equal(backupValidator({format:'cican-partner-workspace',version:1,records:[]}).length,0,'empty workspace backups are valid');
 console.log('Workspace save and backup recovery safeguards passed.');
+assert.match(source,/window\.addEventListener\('storage',event=>\{/,'cross-tab storage changes are detected');
+assert.match(source,/event\.key!==KEY/,'only the partner workspace storage key triggers cross-tab protection');
+assert.match(source,/Another browser tab changed or removed this partner workspace/,'cross-tab changes pause editing with a clear recovery warning');
+assert.match(source,/storageBlocked=true;storageWarning=/,'cross-tab conflicts block further writes in the stale tab');
+console.log('Cross-tab overwrite protection tests passed.');
