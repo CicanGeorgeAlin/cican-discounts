@@ -4,12 +4,20 @@ Last reviewed: 28 December 2026
 
 This document tracks travel affiliate opportunities separately from approved partnerships. A programme appearing here is a research candidate only: it is **not** an approval, partnership, discount, or live offer.
 
-## Current applications to monitor
+## Recently welcomed affiliate programmes
+
+| Programme | Latest evidence | Next action |
+|---|---|---|
+| Viator | Welcome email: “You're in! Welcome to the Viator Partner Program” (28 Dec 2026). | Sign in; verify site approval, coupon/deals permission, commission, markets, terms and tracking tools. |
+| Omio | Welcome email thanks publisher for becoming an Omio Affiliate (28 Dec 2026). | Sign in; verify website approval, permitted placements, commission, markets and tracking tools. |
+| Trip.com | Welcome email says affiliate platform access and tools are available (28 Dec 2026). | Sign in; confirm live account status, website approval, publisher category, markets, commission and tracking rules. Keep Alliance ID private. |
+
+Welcome emails move these accounts beyond the prior application-review stage. They do not prove all placements or markets are approved and do not establish a customer discount.
+
+## Remaining applications to monitor
 
 | Programme | Current status | Next action |
 |---|---|---|
-| Trip.com | Application under review (publisher dashboard screenshot supplied by founder) | Wait for decision; once approved, review market scope, commission, cookie, link tools and promotion rules. |
-| Viator | Account verification in review (dashboard screenshot supplied by founder) | Wait for verification; then complete onboarding and confirm publisher category, commission, attribution and permitted channels. |
 | impact.com | Marketplace application in review (dashboard screenshot supplied by founder) | Wait for marketplace access; then evaluate individual advertiser programmes separately. |
 
 Do not create public offers from these applications while they remain under review.
