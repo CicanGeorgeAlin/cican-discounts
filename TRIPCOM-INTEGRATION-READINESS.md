@@ -1,17 +1,17 @@
 # CICAN Discounts — Trip.com integration readiness
 
-**Status:** Publisher application submitted; awaiting Trip.com review.  
+**Status:** Welcome/onboarding email received; affiliate platform access reported by founder. Actual link generation and tracking test not yet evidenced. CICAN Discounts site and placement approval remain unconfirmed.  
 **Website:** https://cicangeorgealin.github.io/cican-discounts/  
 **Rule:** This document prepares the integration. It does not imply acceptance, tracking access, a special rate, or permission to publish any promotion.
 
 ## 1. Approval gate
 
-Do not create or publish Trip.com affiliate links until all of these are true:
+Do not publish Trip.com affiliate links or offers until all of these are true. A private test link may be generated for technical testing only after the account's own tool permits it; do not treat that test as site approval or commission attribution:
 
-- The Trip.com publisher account is approved.
+- The affiliate account is active and the current agreement is accepted.
 - CICAN Discounts is accepted/verified in **Manage My Sites**.
 - The current affiliate agreement and programme rules have been reviewed.
-- The account exposes authorised tracking-link or deep-link tools.
+- The account exposes authorised tracking-link or deep-link tools, and CICAN's website is registered/approved as required.
 - The proposed placement and traffic source are permitted.
 - The specific product, destination, market and booking conditions have been checked.
 
@@ -158,4 +158,6 @@ The following are public programme-level statements from Trip.com's own affiliat
 - Account and site-management FAQ: https://www.trip.com/partners/help/faq/account
 - Affiliate link tracking and tools FAQ: https://www.trip.com/partners/help/faq/tools
 
-**Verification note:** These public pages do not establish that this user's application has been approved, that CICAN Discounts has a verified Site ID, or that any particular offer/discount is available. Recheck all values in the activated account before implementation.
+**Account-specific state (founder evidence):** A welcome email was received and the Affiliate Platform is accessible. The user has not yet generated and tested a Trip.com link in the account. CICAN Discounts site registration/approval, actual link attribution, coupon/deals placement permission and any customer discount remain unverified.
+
+**Verification note:** These public pages do not establish that a specific account rate, CICAN Discounts site approval, customer discount or placement permission exists. Recheck all values in the activated account before implementation.
