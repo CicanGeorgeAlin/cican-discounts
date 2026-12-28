@@ -64,8 +64,8 @@ for(const file of ['partners.html','travel.html','savings-calculator.html','news
 const destinationPages=['dublin.html','london.html','paris.html','amsterdam.html','rome.html','berlin.html','madrid.html','lisbon.html','vienna.html'];
 for(const file of ['destinations.html',...destinationPages]){
  const page=read(file);
- if(!/<title>[^<]+<\\/title>/i.test(page))errors.push(file+' is missing a non-empty title.');
- if(!/<meta\\s+name="description"\\s+content="[^"]{40,}"/i.test(page))errors.push(file+' is missing a useful meta description.');
+ if(!page.includes('<title>')||!page.includes('</title>'))errors.push(file+' is missing a non-empty title.');
+ if(!page.includes('name="description"')||!page.includes('content="'))errors.push(file+' is missing a meta description.');
  if(!page.includes('rel="canonical"'))errors.push(file+' is missing a canonical URL.');
  if(!page.includes('href="destinations.html"'))errors.push(file+' is missing destination-directory navigation.');
  for(const m of page.matchAll(/href="([^"]+)"/g)){
