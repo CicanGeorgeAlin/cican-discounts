@@ -5,7 +5,7 @@ const required = [
   'about.html','disclosure.html','privacy.html','terms.html','verification.html',
   'savings-guide.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html',
   'favicon.svg','sitemap.xml','robots.txt','404.html','MARKETING-PLAYBOOK.md',
-  'NEWSLETTER-INTEGRATION.md','OFFER-DATA-STANDARD.md','scripts/audit-expiry.mjs','scripts/prepare-offer-import.mjs','PARTNER-OUTREACH-PIPELINE.md','AFFILIATE-PARTNER-REGISTER.md','SOCIAL-CONTENT-KIT.md','OFFER-REVIEW-CHECKLIST.md','offer-submission-template.json'
+  'NEWSLETTER-INTEGRATION.md','OFFER-DATA-STANDARD.md','scripts/audit-expiry.mjs','scripts/prepare-offer-import.mjs','PARTNER-OUTREACH-PIPELINE.md','AFFILIATE-PARTNER-REGISTER.md','TRAVEL-PARTNER-PIPELINE.md','TRAVEL-AFFILIATE-PROSPECTS.md','SOCIAL-CONTENT-KIT.md','OFFER-REVIEW-CHECKLIST.md','offer-submission-template.json'
 ];
 const missing=required.filter(file=>!existsSync(file));
 if(missing.length){console.error('Missing required files:',missing.join(', '));process.exit(1);}
@@ -50,7 +50,7 @@ if(!config.includes('CICAN_ANALYTICS_CONFIG'))errors.push('Analytics configurati
 const privacy=read('privacy.html');
 if(!privacy.toLowerCase().includes('analytics')||!privacy.toLowerCase().includes('newsletter'))errors.push('Privacy notice must describe analytics and newsletter status.');
 const sitemap=read('sitemap.xml');
-for(const page of ['savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!sitemap.includes(page))errors.push('Sitemap missing '+page+'.');
-for(const file of ['savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!read(file).includes('rel="canonical"'))errors.push(file+' is missing a canonical URL.');
+for(const page of ['travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!sitemap.includes(page))errors.push('Sitemap missing '+page+'.');
+for(const file of ['travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!read(file).includes('rel="canonical"'))errors.push(file+' is missing a canonical URL.');
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log('CICAN Discounts validation passed: '+required.length+' required files, '+offers.length+' offer records, verification rules, analytics configuration, privacy notice and sitemap checked.');
