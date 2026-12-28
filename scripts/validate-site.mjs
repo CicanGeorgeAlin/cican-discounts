@@ -67,6 +67,8 @@ for(const phrase of ['Programme relationship only','No customer discount implied
 const privacy=read('privacy.html');
 if(!privacy.toLowerCase().includes('analytics')||!privacy.toLowerCase().includes('newsletter'))errors.push('Privacy notice must describe analytics and newsletter status.');
 const sitemap=read('sitemap.xml');
+if(sitemap.includes('partner-link-check.html'))errors.push('Noindex private partner link checker must not be included in the public sitemap.');
+if(!read('partner-link-check.html').includes('name="robots" content="noindex,nofollow"'))errors.push('Private partner link checker must remain noindex/nofollow.');
 for(const page of ['partners.html','travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!sitemap.includes(page))errors.push('Sitemap missing '+page+'.');
 for(const file of ['partners.html','travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!read(file).includes('rel="canonical"'))errors.push(file+' is missing a canonical URL.');
 
