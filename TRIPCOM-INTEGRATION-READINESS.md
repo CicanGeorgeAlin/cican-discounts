@@ -199,6 +199,35 @@ Official references:
 - https://www.trip.com/partners/help/faq/tools
 - https://www.trip.com/partners/help/faq/account
 
+
+## 12. Promotion Center and Promo Campaign review
+
+Trip.com's official affiliate homepage describes two distinct tools:
+
+- **Promotion Center:** an official list of top deals and popular sellers, intended to help affiliates select products.
+- **Promo Campaign:** monthly updated promotions that may include discounted products and promo-code deals.
+
+The official tools FAQ says Promo Campaign items are time-limited and affiliates can use **Share** to generate a campaign link or **Book** to go directly to booking. It also says the affiliate dashboard generates links and they must not be modified.
+
+### Recommended dashboard inspection
+
+1. Open Affiliate Tools → Promotion Center. Review whether the selected item has a real current customer price/benefit, exact product, booking/travel dates, market, conditions and expiry.
+2. Open Affiliate Tools → Promo Campaign. Inspect each campaign's audience, country eligibility, code restrictions, campaign dates, product exclusions and whether sharing on a coupon/deals website is allowed.
+3. Prefer a campaign with explicit customer saving and a native **Share** link. Do not copy a consumer coupon from Trip.com's public consumer site and assume it is an affiliate campaign.
+4. Capture evidence privately: campaign title, checked date, market, benefit, conditions, expiry and dashboard-generated link. Do not store publisher identifiers or complete private tracking URLs in this public repository.
+5. If the campaign does not state whether coupon/deals websites are allowed, ask the affiliate manager for written confirmation before adding it to CICAN Discounts.
+
+### Important commission consideration
+
+Trip.com's official programme materials advertise commission on eligible bookings, not a guaranteed percentage of the total customer basket. The current public programme page describes commission plans and cookie windows; the account's Commission Plan and eligible-booking report are authoritative for actual rates and calculation. A discount code or voucher may affect the commissionable amount. Check the precise current account terms before selecting campaigns on the assumption that a customer discount and publisher commission stack normally.
+
+**Current state:** Promotion Center and Promo Campaign are documented as available programme tools, but no founder-inspected campaign, current customer code, market, customer saving or coupon-site permission has been evidenced. The public CICAN catalogue must remain empty for Trip.com until that evidence is obtained.
+
+Official references:
+- https://www.trip.com/partners/index
+- https://www.trip.com/partners/help/faq/tools
+- https://www.trip.com/partners/help/commissionPlan/
+
 **Account-specific state (founder evidence):** A welcome email was received and the Affiliate Platform is accessible. The user has not yet generated and tested a Trip.com link in the account. CICAN Discounts site registration/approval, actual link attribution, coupon/deals placement permission and any customer discount remain unverified.
 
 **Verification note:** These public pages do not establish that a specific account rate, CICAN Discounts site approval, customer discount or placement permission exists. Recheck all values in the activated account before implementation.
