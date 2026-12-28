@@ -5,7 +5,9 @@
   "title": "Exact promotion headline",
   "description": "Accurate short description of the offer",
   "region": "United States",
-  "markets": ["US"],
+  "markets": [
+    "US"
+  ],
   "url": "https://merchant.example/approved-destination",
   "sourceUrl": "https://merchant.example/official-offer-page",
   "status": "draft",
@@ -13,5 +15,7 @@
   "expires": "YYYY-MM-DD",
   "code": "",
   "conditions": "Minimum spend, exclusions, customer eligibility, shipping and other material terms",
-  "affiliate": false
+  "affiliate": false,
+  "promotionPermission": false,
+  "placementApproved": false
 }
