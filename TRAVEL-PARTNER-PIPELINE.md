@@ -8,11 +8,11 @@ This document tracks travel affiliate opportunities separately from approved par
 
 | Programme | Latest evidence | Next action |
 |---|---|---|
-| Viator | Welcome email plus dashboard tools overview showing Affiliate Links, Viator Shop, Selector, Widgets and Banners; separate Shop creation form also visible (28 Dec 2026). | Decide whether to create a branded Shop; verify CICAN Discounts site approval, coupon/deals permission, commission, markets and terms. |
+| Viator | Welcome email and tools overview; founder generated a tracked affiliate link for Big Bus Tours Dublin (`76386P1`) and confirmed the destination page opens successfully (28 Dec 2026). | Keep tracking URL and publisher ID private. Verify attribution in reporting, site/placement approval, commission, eligible markets and terms. Consider Shop/Selector/widgets after the first link test. |
 | Omio | Welcome email thanks publisher for becoming an Omio Affiliate (28 Dec 2026). | Sign in; verify website approval, permitted placements, commission, markets and tracking tools. |
 | Trip.com | Welcome email says affiliate platform access and tools are available (28 Dec 2026). | Sign in; confirm live account status, website approval, publisher category, markets, commission and tracking rules. Keep Alliance ID private. |
 
-Welcome emails move these accounts beyond the prior application-review stage. They do not prove all placements or markets are approved and do not establish a customer discount.
+Welcome emails move these accounts beyond the prior application-review stage. Viator's first tracked link has passed a founder-confirmed destination-page test. This does not yet prove commission attribution, all placements or markets are approved, or that a customer discount exists.
 
 ## Remaining applications to monitor
 
