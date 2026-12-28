@@ -5,7 +5,7 @@ const required = [
   'about.html','disclosure.html','privacy.html','terms.html','verification.html',
   'savings-guide.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html',
   'favicon.svg','sitemap.xml','robots.txt','404.html','MARKETING-PLAYBOOK.md',
-  'NEWSLETTER-INTEGRATION.md','OFFER-DATA-STANDARD.md','scripts/audit-expiry.mjs','scripts/prepare-offer-import.mjs','PARTNER-OUTREACH-PIPELINE.md','PARTNER-ONBOARDING-WORKFLOW.md','partner-onboarding-template.json','AFFILIATE-PARTNER-REGISTER.md','TRAVEL-PARTNER-PIPELINE.md','TRAVEL-AFFILIATE-PROSPECTS.md','SOCIAL-CONTENT-KIT.md','OFFER-REVIEW-CHECKLIST.md','offer-submission-template.json'
+  'NEWSLETTER-INTEGRATION.md','OFFER-DATA-STANDARD.md','scripts/audit-expiry.mjs','scripts/prepare-offer-import.mjs','scripts/test-partner-readiness.mjs','PARTNER-OUTREACH-PIPELINE.md','PARTNER-ONBOARDING-WORKFLOW.md','partner-onboarding-template.json','AFFILIATE-PARTNER-REGISTER.md','TRAVEL-PARTNER-PIPELINE.md','TRAVEL-AFFILIATE-PROSPECTS.md','SOCIAL-CONTENT-KIT.md','OFFER-REVIEW-CHECKLIST.md','offer-submission-template.json'
 ];
 const missing=required.filter(file=>!existsSync(file));
 if(missing.length){console.error('Missing required files:',missing.join(', '));process.exit(1);}
@@ -18,7 +18,7 @@ const workspace=read('partner-workspace.js');
 if(!workspace.includes('marketChecks')||!workspace.includes('market-checks')||!workspace.includes('evidenceUrl')){console.error('Partner workspace must validate country-by-country publisher, customer, availability and placement evidence.');process.exit(1);}
 if(!workspace.includes('localStorage')||!read('partner-workspace.html').includes('Export backup')||!read('partner-workspace.html').includes('not a secure login')){console.error('Partner workspace must be local-only and disclose its security limits.');process.exit(1);}
 const readiness=read('partner-workspace.js');
-if(!read('partner-workspace.html').includes('readiness-report')||!read('partner-workspace.html').includes('readiness-summary')||!readiness.includes('function readiness(r)')||!readiness.includes('offerReady:false')||!readiness.includes('validCountries')){console.error('Partner readiness report must separate programme evidence from customer-offer approval.');process.exit(1);}
+if(!read('scripts/test-partner-readiness.mjs').includes('Partner readiness tests passed')||!read('partner-workspace.html').includes('readiness-report')||!read('partner-workspace.html').includes('readiness-summary')||!readiness.includes('function readiness(r)')||!readiness.includes('offerReady:false')||!readiness.includes('validCountries')){console.error('Partner readiness report must separate programme evidence from customer-offer approval.');process.exit(1);}
 const partnerJs=read('partners.js');
 if(!partnerJs.includes("markets:['US']")||!partnerJs.includes('Programme relationship only')||!partnerJs.includes("market==='UNKNOWN'")||!partnerJs.includes('const pending=')){console.error('Partner directory must enforce exact market scope and separately show joined programmes with unconfirmed market eligibility.');process.exit(1);}
 if(!app.includes('Intl.DisplayNames')||!app.includes('o.markets.includes(market)')){console.error('Global country selector or exact-country eligibility filter missing.');process.exit(1);}
