@@ -60,5 +60,21 @@ if(!privacy.toLowerCase().includes('analytics')||!privacy.toLowerCase().includes
 const sitemap=read('sitemap.xml');
 for(const page of ['partners.html','travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!sitemap.includes(page))errors.push('Sitemap missing '+page+'.');
 for(const file of ['partners.html','travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!read(file).includes('rel="canonical"'))errors.push(file+' is missing a canonical URL.');
+
+const destinationPages=['dublin.html','london.html','paris.html','amsterdam.html','rome.html','berlin.html','madrid.html','lisbon.html','vienna.html'];
+for(const file of ['destinations.html',...destinationPages]){
+ const page=read(file);
+ if(!/<title>[^<]+<\\/title>/i.test(page))errors.push(file+' is missing a non-empty title.');
+ if(!/<meta\\s+name="description"\\s+content="[^"]{40,}"/i.test(page))errors.push(file+' is missing a useful meta description.');
+ if(!page.includes('rel="canonical"'))errors.push(file+' is missing a canonical URL.');
+ if(!page.includes('href="destinations.html"'))errors.push(file+' is missing destination-directory navigation.');
+ for(const m of page.matchAll(/href="([^"]+)"/g)){
+  const href=m[1];if(/^(?:https?:|mailto:|tel:|#|javascript:)/i.test(href))continue;
+  const target=decodeURIComponent(href.split(/[?#]/)[0]);if(target&&target!=='./'&&!existsSync(target))errors.push(file+' links to missing local file: '+target);
+ }
+}
+const directory=read('destinations.html');
+for(const page of destinationPages)if(!directory.includes('href="'+page+'"'))errors.push('Destination directory missing '+page+'.');
+for(const page of destinationPages)if(!sitemap.includes('/'+page+'</loc>'))errors.push('Sitemap missing destination '+page+'.');
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log('CICAN Discounts validation passed: '+required.length+' required files, '+offers.length+' offer records, verification rules, analytics configuration, privacy notice and sitemap checked.');
