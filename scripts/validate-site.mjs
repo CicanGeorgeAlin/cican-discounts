@@ -15,7 +15,7 @@ const requiredIds=['search-form','search-input','offer-grid','empty-note','offer
 const absent=requiredIds.filter(id=>!html.includes('id="'+id+'"'));
 if(absent.length){console.error('Homepage missing required elements:',absent.join(', '));process.exit(1);}
 const workspace=read('partner-workspace.js');
-if(!workspace.includes('localStorage')||!workspace.includes('Export backup')||!read('partner-workspace.html').includes('not a secure login')){console.error('Partner workspace must be local-only and disclose its security limits.');process.exit(1);}
+if(!workspace.includes('localStorage')||!read('partner-workspace.html').includes('Export backup')||!read('partner-workspace.html').includes('not a secure login')){console.error('Partner workspace must be local-only and disclose its security limits.');process.exit(1);}
 const partnerJs=read('partners.js');
 if(!partnerJs.includes("markets:['US']")||!partnerJs.includes('Programme relationship only')||!partnerJs.includes("market==='OTHER'")){console.error('Partner directory must enforce recorded market scope and distinguish programme status from customer discounts.');process.exit(1);}
 if(!app.includes('Intl.DisplayNames')||!app.includes('o.markets.includes(market)')){console.error('Global country selector or exact-country eligibility filter missing.');process.exit(1);}
