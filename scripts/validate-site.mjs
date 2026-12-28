@@ -67,6 +67,8 @@ for(const phrase of ['Programme relationship only','No customer discount implied
 const privacy=read('privacy.html');
 if(!privacy.toLowerCase().includes('analytics')||!privacy.toLowerCase().includes('newsletter'))errors.push('Privacy notice must describe analytics and newsletter status.');
 const sitemap=read('sitemap.xml');
+const css=read('styles.css');
+if(!css.includes('.top>nav{display:flex;flex-wrap:wrap')||!css.includes(':focus-visible')||!css.includes('@media(max-width:420px)'))errors.push('Responsive navigation or visible keyboard focus styles are missing.');
 if(sitemap.includes('partner-link-check.html'))errors.push('Noindex private partner link checker must not be included in the public sitemap.');
 if(!read('partner-link-check.html').includes('name="robots" content="noindex,nofollow"'))errors.push('Private partner link checker must remain noindex/nofollow.');
 for(const page of ['partners.html','travel.html','savings-calculator.html','newsletter.html','IRELAND-SHOPPING-GUIDE.html'])if(!sitemap.includes(page))errors.push('Sitemap missing '+page+'.');
