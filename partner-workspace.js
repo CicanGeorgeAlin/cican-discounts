@@ -118,5 +118,13 @@ let records=[],storageBlocked=false,storageWarning='';try{const raw=localStorage
  $('delete-record').onclick=()=>{const id=$('record-id').value;if(id&&confirm('Delete this local partner record?')){records=records.filter(r=>r.id!==id);if(save())$('partner-editor').hidden=true}};
  $('export-data').onclick=()=>{const blob=new Blob([JSON.stringify({format:'cican-partner-workspace',version:1,records},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='cican-partner-workspace-backup.json';a.click();URL.revokeObjectURL(url)};
  $('import-data').onchange=async e=>{const file=e.target.files?.[0];if(!file)return;try{const d=JSON.parse(await file.text());const imported=validateBackup(d);if(confirm('Replace current records with '+imported.length+' imported records?')){records=imported;storageBlocked=false;storageWarning='';save()}}catch(err){alert('Import failed: '+err.message)}e.target.value=''};
+ // Pause editing if another tab changes or removes the shared local workspace.
+ window.addEventListener('storage',event=>{
+  if(event.key!==KEY)return;
+  storageBlocked=true;
+  storageWarning='Another browser tab changed or removed this partner workspace. Editing is paused in this tab to prevent overwriting the other tab’s changes. Export any unsaved work if needed, then reload this tab to use the latest saved version.';
+  render();
+ });
+
  render();
 })();
