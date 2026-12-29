@@ -92,3 +92,8 @@ The full seven-partner evidence matrix is now maintained in [PARTNER-READINESS-M
 Updated source-level review is recorded in [PUBLIC-LAUNCH-READINESS-AUDIT.md](PUBLIC-LAUNCH-READINESS-AUDIT.md). Homepage empty state, country filtering, affiliate disclosure, privacy notice, inactive newsletter, draft terms, responsive navigation and keyboard focus styles were inspected. The analytics measurement ID remains blank; newsletter does not collect email addresses. Automated validation now guards these safety boundaries.
 
 **Decision:** informational preview may be shared; commercial launch remains on HOLD until a monitored public contact and operator details are supplied, terms/privacy review is completed, affiliate website/placement/market permissions and tracking are evidenced, a genuine customer offer is verified, and manual deployed mobile/desktop QA is completed. This is not a legal compliance certification.
+
+
+## 10. Multi-page source QA — 29 December 2026
+
+A 19-page source smoke test found one main landmark and a non-empty title per page; no missing image alt attributes or unsafe new-tab link patterns were found in the inspected pages. The validator now enforces these checks for the same page set. Actual live-browser, device and assistive-technology testing remains outstanding.
