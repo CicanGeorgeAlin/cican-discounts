@@ -20,6 +20,7 @@ Never invent codes, prices, expiry dates, partnerships or savings claims. A join
 
 ## Affiliate partnerships
 - [Consolidated partner readiness matrix](PARTNER-READINESS-MATRIX.md)
+- [Partner approval request templates](PARTNER-APPROVAL-REQUESTS.md)
 - [Affiliate partner register](AFFILIATE-PARTNER-REGISTER.md)
 - [Viator partner review](VIATOR-PARTNER-REVIEW.md)
 - [Trip.com integration readiness](TRIPCOM-INTEGRATION-READINESS.md)
