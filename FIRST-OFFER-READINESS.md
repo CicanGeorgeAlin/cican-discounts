@@ -53,3 +53,10 @@ A review of SlayGo's official affiliate page now shows advertiser ID **132466** 
 SlayGo's public website currently displays a dynamic product flash sale with selected markdowns (20%–50%) and a separate email-gated $30-off-plus-two-gifts offer. These are public customer promotions, not confirmed Awin campaigns for CICAN. The latter's full eligibility, minimum spend, expiry and gift terms are only disclosed in the signup flow/email. Neither should be listed until SlayGo confirms affiliate attribution, eligible countries, exact campaign terms and CICAN's placement permission.
 
 Official pages: [SlayGo affiliate programme](https://slaygohair.com/pages/slaygo-affiliate), [SlayGo homepage](https://slaygohair.com/), [email-gated offer](https://slaygohair.com/pages/bad-wig-tax-refund).
+
+
+## 2026-12-29 — Awin dashboard route refresh
+
+Awin's current help documents two possible publisher interfaces. In the newer interface, use **Campaigns → Offers** and filter by advertiser, status, type and region; open View details for dates, regions and terms. In Awin Classic, use **Toolbox → My Offers** and inspect the Terms entry beside the offer. Use the interface actually available in CICAN's account. Official references: https://success.awin.com/s/article/Promoting-products-and-campaigns-from-New-Awin?language=en_US and https://success.awin.com/articles/en_US/Knowledge/How-do-I-find-an-advertiser-offers-vouchers.
+
+No live Awin dashboard evidence has been supplied in this review, so this interface update does not change SlayGo's candidate-only status or authorise any customer offer.
