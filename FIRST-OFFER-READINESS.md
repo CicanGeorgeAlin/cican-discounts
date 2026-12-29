@@ -44,3 +44,12 @@ For CICAN, inspect SlayGo Hair with region US and active status first. This is a
 ## Evidence boundary
 
 This review is based on the programme evidence already recorded in the CICAN partner register and founder-supplied programme terms summary, plus Awin's public advertiser directory listing. The public 'up to 20%' statement is not treated as CICAN's account-specific commission. This review does not independently verify the live Awin dashboard or a current merchant promotion.
+
+
+## 2026-12-29 public SlayGo website discovery
+
+A review of SlayGo's official affiliate page now shows advertiser ID **132466** and an 8% starting commission tier, with conditional monthly tiers up to 20% based on approved order volume. It also describes a one-time $100 bonus after 50 approved orders. These are public programme descriptions; the account's live rate and terms in Awin remain authoritative. The affiliate page specifically describes reviews, tutorials and blog posts as promotion formats; it does not explicitly approve coupon/deals website placement.
+
+SlayGo's public website currently displays a dynamic product flash sale with selected markdowns (20%–50%) and a separate email-gated $30-off-plus-two-gifts offer. These are public customer promotions, not confirmed Awin campaigns for CICAN. The latter's full eligibility, minimum spend, expiry and gift terms are only disclosed in the signup flow/email. Neither should be listed until SlayGo confirms affiliate attribution, eligible countries, exact campaign terms and CICAN's placement permission.
+
+Official pages: [SlayGo affiliate programme](https://slaygohair.com/pages/slaygo-affiliate), [SlayGo homepage](https://slaygohair.com/), [email-gated offer](https://slaygohair.com/pages/bad-wig-tax-refund).
