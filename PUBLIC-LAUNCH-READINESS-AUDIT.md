@@ -82,3 +82,8 @@ The Irish Data Protection Commission states that electronic direct marketing gen
 
 **Informational preview: suitable to share with its current empty catalogue and clear limitations.**
 **Commercial affiliate/discount launch: HOLD.** Operator contact/identity, completed terms and privacy review, partner site/placement/market permissions, real tracking evidence, a verified customer offer and manual deployed QA remain open.
+
+
+## 29 December 2026 — keyboard and mobile navigation improvement
+
+The homepage now includes a keyboard-visible **Skip to main content** link targeting the main landmark. The navigation disclosure control and mobile navigation links have minimum 44px touch targets. Automated validation checks the skip-link target, labelled navigation landmark, search label/live result region and touch-target CSS. This improves source-level accessibility but does not replace testing with keyboard-only navigation, screen readers, browser zoom or physical devices.
