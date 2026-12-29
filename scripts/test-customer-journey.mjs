@@ -41,7 +41,8 @@ assert.match(els['#offer-grid'].innerHTML,/href="#"/,'unsafe URL is not used as 
 els['#market-select'].value='US';els['#market-select'].listeners.change();
 assert.match(els['#offer-grid'].innerHTML,/CICAN Demo US/,'changing market displays only US offer');
 assert.doesNotMatch(els['#offer-grid'].innerHTML,/CICAN Demo Ireland/,'Irish offer hidden in US market');
-els['#market-select'].value='IE';els['#market-select'].listeners.change();\nels['#search-input'].value='CICAN20';els['#search-input'].listeners.input();
+els['#market-select'].value='IE';els['#market-select'].listeners.change();
+els['#search-input'].value='CICAN20';els['#search-input'].listeners.input();
 assert.match(els['#offer-grid'].innerHTML,/CICAN Demo Ireland/,'search matches voucher code');
 assert.match(els['#offer-count'].textContent,/1 matching verified offer/,'count updates to matching result count');
 els['#search-input'].value='not-a-match';els['#search-input'].listeners.input();
