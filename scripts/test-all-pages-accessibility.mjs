@@ -22,8 +22,12 @@ for(const page of pages){
     if(/type=["']hidden["']/i.test(attrs)) continue;
     const id=(attrs.match(/\bid=["']([^"']+)/i)||[])[1];
     const aria=/\baria-label=["'][^"']+["']/i.test(attrs);
-    const labelled=id && html.includes('for="'+id+'"') || id && html.includes("for='"+id+"'");
-    if(!aria&&!labelled) failures.push(page+': '+match[1]+' control lacks explicit label');
+    const labelled=id && (html.includes('for="'+id+'"') || html.includes("for='"+id+"'"));
+    const before=html.slice(0,match.index);
+    const lastLabel=before.lastIndexOf('<label');
+    const lastClose=before.lastIndexOf('</label>');
+    const wrapped=lastLabel>lastClose && html.indexOf('</label>',match.index)>match.index;
+    if(!aria&&!labelled&&!wrapped) failures.push(page+': '+match[1]+' control lacks explicit label');
   }
 }
 for(const page of pages) console.log('CHECK '+page);
