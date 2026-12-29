@@ -54,3 +54,12 @@ When SlayGo replies, classify each point as confirmed, denied or unknown. A gene
 SlayGo's official affiliate page currently lists Awin advertiser ID **132466**, an 8% starting tier, conditional monthly commission tiers up to 20%, and a one-time $100 bonus after 50 approved orders. It describes reviews, tutorials and blog posts as promotion examples. Please confirm the current account-specific rate in Awin and whether CICAN's deal/coupon format is approved; the public affiliate page does not expressly grant that placement permission.
 
 The SlayGo homepage currently shows a dynamic product flash sale with selected 20%–50% markdowns. Its separate $30-off-plus-two-gifts landing page requires email subscription and says eligibility, minimum spend, expiry and gift details are supplied in the signup form/offer email. Please confirm whether either promotion is approved for Awin attribution and may be promoted by CICAN, with exact country eligibility and terms.
+
+
+## Awin contact route and response follow-up
+
+Use the official Awin publisher dashboard: **Advertisers → Join Program → SlayGo Hair (ID 132466) → Account Users → Send Email**. Awin's current help article says this is the correct route for advertiser-specific programme, commission and promotional-rule questions. It notes that response times vary and recommends a follow-up after five working days if there is no reply.
+
+Official Awin guidance: https://success.awin.com/articles/en_US/Knowledge/How-can-I-contact-an-advertiser
+
+**Follow-up schedule:** record the sent date privately; wait five working days; if unanswered, reply once in the same Awin thread. This document remains a draft. No message has been sent by ChatGPT. Keep the publication decision HOLD until written answers cover exact offer, markets, tracking and coupon/deals placement.
