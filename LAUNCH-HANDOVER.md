@@ -69,4 +69,4 @@ Do not treat the project as commercially launch-ready until the owner actions an
 
 ## 7. Recommended next development stage
 
-Continue with a private founder checklist and partner evidence collection. The most useful immediate affiliate action is to inspect Awin Toolbox → My Offers for SlayGo Hair, filtered to US and current offers. SlayGo is the first Awin candidate because the supplied terms allow discount-code promotion, but no current customer code or placement approval has been evidenced. See AWIN-FIRST-OFFER-AUDIT.md. Continue the Omio support follow-up and Trip.com campaign inspection in parallel. Keep all private tracking data outside public Git.
+Continue with a private founder checklist and partner evidence collection. The next Awin action is to inspect My Offers for SlayGo Hair (US, active) and, if no suitable current promotion is listed, send the prepared advertiser request in SLAYGO-PROMOTION-REQUEST.md. No current customer code or coupon-site placement approval has been evidenced. Continue the Omio support follow-up and Trip.com campaign inspection in parallel. Keep all private tracking data outside public Git.
