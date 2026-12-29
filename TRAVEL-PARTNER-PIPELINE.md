@@ -67,3 +67,26 @@ Before adding any travel partner to the live offer catalogue, record:
 ## Publishing rule
 
 A joined network, approved publisher account, or ordinary affiliate link is not itself a discount. Only publish an offer when the advertiser authorises the promotion, the customer benefit is evidenced, destination-market eligibility is checked, and the offer passes `OFFER-REVIEW-CHECKLIST.md`. Keep unverified opportunities out of the public catalogue.
+
+
+## 29 December 2026 — official programme documentation recheck
+
+### Trip.com direct affiliate platform
+
+The official programme FAQ currently states that publishers should use platform-generated affiliate links without modifying them, and describes Promo Campaigns as time-limited offers that can include deals for the audience. The official programme page also describes the Promotion Center and Promo Campaign modules. These public materials support testing the official campaign tools, but they do **not** establish that CICAN's specific account is approved for coupon/deals placements or that any particular campaign is available to this publisher. Keep the next step as a private dashboard inspection and request written placement clarification if the terms are not explicit.
+
+Official references: https://www.trip.com/partners/help/faq/tools and https://www.trip.com/partners/index.
+
+### Omio direct affiliate programme
+
+The official Omio tool requires an Impact Radius Partner ID to create tracked links/widgets and explicitly identifies affiliates@omio.com for questions. Omio's public programme FAQ describes a unique tracking link and market-dependent, performance-based commission. This corroborates the recorded integration blocker; do not enter an example Partner ID or invent a link.
+
+Official references: https://www.omio.com/affiliate/search-widget and https://www.omio.co.uk/affiliate.
+
+### SlayGo Hair and Viator
+
+No new account-specific approval evidence was obtained in this review. Keep SlayGo website/deals placement and a specific customer promotion on hold. Keep Viator coupon/deals placements and any promo-code campaign on hold; ordinary affiliate-link access is not a consumer discount.
+
+### Next action
+
+Use [PARTNER-APPROVAL-REQUESTS.md](PARTNER-APPROVAL-REQUESTS.md) to request written, account-specific answers. Save actual replies privately; only non-sensitive status and evidence references belong in this public repository.
