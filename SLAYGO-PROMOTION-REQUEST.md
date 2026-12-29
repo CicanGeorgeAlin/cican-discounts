@@ -1,0 +1,49 @@
+# CICAN Discounts — SlayGo Hair promotion request
+
+**Purpose:** Request a current, authorised customer promotion and confirmation of website/coupon placement permissions.  
+**Status:** Draft template — not sent.  
+**Partner network:** Awin.
+
+## Ready-to-send email
+
+**Subject:** Request for an authorised customer promotion — CICAN Discounts
+
+Hello SlayGo Hair Affiliate Team,
+
+I am an approved Awin publisher and have joined the SlayGo Hair affiliate programme through Awin.
+
+I am preparing CICAN Discounts, an international offer-discovery website that only publishes promotions with verified customer benefits, clear country eligibility and approved affiliate placement.
+
+Could you please confirm:
+
+1. Whether SlayGo Hair currently has an active customer-facing promotion or voucher code available to Awin publishers.
+2. The exact customer benefit, code (if applicable), start and expiry dates, minimum spend, product exclusions and other redemption conditions.
+3. Whether the promotion is valid for customers in the United States, including any shipping or delivery restrictions.
+4. Whether CICAN Discounts' website placement is approved under the programme and, specifically, whether coupon, voucher and deals website placement is permitted.
+5. Whether the promotion/code is available for use by CICAN, or whether separate advertiser approval is required.
+6. The correct Awin offer entry or tracking-link method to use for this promotion.
+7. Whether any additional restrictions apply to paid search, social media, email, cashback, incentives or other promotional channels.
+
+I will only publish a promotion after its customer benefit, terms, eligible market and permitted placement have been confirmed. I will not use an unapproved code or make unsupported savings claims.
+
+Thank you for your help.
+
+Kind regards,
+
+CICAN GEORGE ALIN  
+Founder — CICAN Discounts  
+https://cicangeorgealin.github.io/cican-discounts/
+
+## Before sending
+
+- Use the advertiser contact route shown inside the authenticated Awin programme page, or the advertiser's verified business contact.
+- Keep the message in the Awin programme context if a programme messaging facility is available.
+- Do not attach account screenshots containing publisher IDs, payment details or private tracking links.
+- Do not state that the website has coupon placement approval unless Awin/SlayGo confirms it.
+- Save the reply privately and record only a non-sensitive evidence reference in the partner workspace.
+
+## Reply handling
+
+When SlayGo replies, classify each point as confirmed, denied or unknown. A generic statement that the programme accepts discount codes does not prove that a particular code exists, that the code is available to CICAN, or that this website placement is approved.
+
+**Publication state remains HOLD** until the specific promotion and all required permissions are evidenced.
