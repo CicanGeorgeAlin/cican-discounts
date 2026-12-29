@@ -1,12 +1,12 @@
 # CICAN Discounts — Launch handover
 
-**Updated:** 28 December 2026  
+**Updated:** 29 December 2026  
 **Repository:** https://github.com/CicanGeorgeAlin/cican-discounts  
 **Website:** https://cicangeorgealin.github.io/cican-discounts/
 
 ## 1. Release status
 
-The latest verified release commit is `25b9791`.
+The latest verified release commit at this update is `149b694`.
 
 - GitHub Actions validation: **success**.
 - GitHub Pages deployment: **success**.
@@ -80,3 +80,8 @@ SlayGo's official affiliate page now confirms advertiser ID 132466, an 8% starti
 ### Awin SlayGo contact execution
 
 Awin's official publisher instructions specify **Advertisers → Join Program → SlayGo → Account Users → Send Email**. For advertiser-specific programme terms and promotional rules, contact the advertiser/account manager directly. If no answer arrives after five working days, send a follow-up in the same thread. See https://success.awin.com/articles/en_US/Knowledge/How-can-I-contact-an-advertiser. The SlayGo request is still a draft and has not been sent; keep offers on HOLD.
+
+
+## 8. Consolidated partner readiness review — 29 December 2026
+
+The full seven-partner evidence matrix is now maintained in [PARTNER-READINESS-MATRIX.md](PARTNER-READINESS-MATRIX.md). It distinguishes relationship, website approval, placement permission, country eligibility, customer offer, tracking and publication gates. No partner currently has all evidence required for a public customer offer; the public catalogue must remain empty. SlayGo remains the first outreach priority, followed by Elah Ring, Trip.com and Viator.
