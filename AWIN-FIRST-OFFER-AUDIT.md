@@ -111,3 +111,19 @@ Official public pages:
 The visible homepage sale is dynamic and product-specific; no fixed end date or country eligibility for CICAN's affiliate campaign has been established. The $30 + gifts offer is gated by email subscription and its material redemption terms are not public on the landing page. Public website availability does not confirm Awin tracking, affiliate commission eligibility, coupon-site placement permission or that the exact promotion can be advertised by CICAN.
 
 **Decision remains HOLD.** Ask SlayGo through the Awin programme contact route whether the dynamic sale and/or the $30 + gifts campaign can be promoted by CICAN, which countries are eligible, and whether a native Awin tracking link or code can be issued for the exact campaign.
+
+
+## Awin contact and follow-up procedure — checked 29 December 2026
+
+Awin's current publisher help article confirms the correct contact route:
+1. Sign in to the Awin publisher dashboard.
+2. Open **Advertisers → Join Program**.
+3. Select SlayGo Hair (advertiser ID 132466).
+4. Open **Account Users**.
+5. Use the displayed contact details or **Send Email**.
+
+Awin says programme-specific questions—commission, validation, creatives, campaign requirements and promotional rules—must be addressed to the advertiser or its account manager. Awin's help article says advertiser response times vary; if there is no response after **five working days**, send a follow-up directly. [Awin official contact guide](https://success.awin.com/articles/en_US/Knowledge/How-can-I-contact-an-advertiser).
+
+**Operational sequence for CICAN:** send the prepared request once through the programme page; record the date privately; wait up to five working days; send one concise follow-up in the same thread if needed. Do not send repeated daily messages. If the advertiser confirms only content/editorial promotion, treat coupon/deals placement as not approved unless they separately confirm it.
+
+No contact has been sent by ChatGPT and no advertiser response is evidenced. The offer remains HOLD.
