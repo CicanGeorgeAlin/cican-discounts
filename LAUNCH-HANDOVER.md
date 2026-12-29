@@ -70,3 +70,8 @@ Do not treat the project as commercially launch-ready until the owner actions an
 ## 7. Recommended next development stage
 
 Continue with a private founder checklist and partner evidence collection. The next Awin action is to inspect My Offers for SlayGo Hair (US, active) and, if no suitable current promotion is listed, send the prepared advertiser request in SLAYGO-PROMOTION-REQUEST.md. No current customer code or coupon-site placement approval has been evidenced. Continue the Omio support follow-up and Trip.com campaign inspection in parallel. Keep all private tracking data outside public Git.
+
+
+### SlayGo update — 29 December 2026
+
+SlayGo's official affiliate page now confirms advertiser ID 132466, an 8% starting tier and conditional tiers up to 20% based on approved monthly orders, plus a one-time $100 bonus after 50 approved orders. Its public page suggests blog/review/tutorial promotion, but does not expressly approve coupon/deals sites. The brand's public website also displays a dynamic 20%–50% product flash sale and a separate email-gated $30-off-plus-two-gifts offer. Neither is confirmed as an Awin campaign or authorised for CICAN. Ask the advertiser via Awin to approve the exact campaign, country eligibility, tracking and coupon/deals placement. See AWIN-FIRST-OFFER-AUDIT.md.
