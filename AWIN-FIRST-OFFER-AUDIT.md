@@ -127,3 +127,14 @@ Awin says programme-specific questions—commission, validation, creatives, camp
 **Operational sequence for CICAN:** send the prepared request once through the programme page; record the date privately; wait up to five working days; send one concise follow-up in the same thread if needed. Do not send repeated daily messages. If the advertiser confirms only content/editorial promotion, treat coupon/deals placement as not approved unless they separately confirm it.
 
 No contact has been sent by ChatGPT and no advertiser response is evidenced. The offer remains HOLD.
+
+
+## 2026-12-29 — Awin interface guidance refresh
+
+A fresh check of Awin's official publisher help confirms that the newer Awin interface presents promotions under **Campaigns → Offers**. Filter by Type, Status, Advertiser and Region, open View details to inspect dates, regions, description and terms, then copy the authorised code or affiliate link. The older Awin Classic route remains documented as **Toolbox → My Offers**, with offer terms and tracking link available from the offer row. Use whichever interface is active on CICAN's account; do not assume the account has migrated.
+
+Official references:
+- New Awin Offers workflow: https://success.awin.com/s/article/Promoting-products-and-campaigns-from-New-Awin?language=en_US
+- My Offers / Offers API guidance: https://success.awin.com/articles/en_US/Knowledge/How-do-I-find-an-advertiser-offers-vouchers
+
+**Next founder action:** inspect SlayGo Hair using the available interface, region US, active status, and both voucher and promotional offer types. Capture the exact offer terms and non-sensitive offer reference. If no eligible offer appears, contact SlayGo through Awin's advertiser contact route and request an authorised customer promotion plus explicit CICAN Discounts website and coupon/deals placement permission. Keep the public catalogue on HOLD until all gates pass.
