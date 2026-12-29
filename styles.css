@@ -49,3 +49,11 @@ footer{border-top:1px solid var(--line);padding:30px max(24px,calc((100vw - var(
   .top>nav{gap:7px 11px}
   .top>nav a{font-size:11px}
 }
+
+
+/* Keyboard-first access and small-screen navigation targets. */
+.skip-link{position:fixed;top:8px;left:8px;z-index:1000;transform:translateY(-160%);background:var(--lime);color:#111;padding:12px 16px;border-radius:8px;font-weight:700;text-decoration:none;box-shadow:0 4px 18px #0008}
+.skip-link:focus{transform:translateY(0);outline:3px solid #fff;outline-offset:3px}
+.menu summary{min-height:40px;display:flex;align-items:center;padding:8px 10px}
+@media(max-width:760px){.menu[open] nav a{min-height:44px;display:flex;align-items:center}.menu summary{min-height:44px}}
+@media(prefers-reduced-motion:reduce){.skip-link{transition:none!important}}
