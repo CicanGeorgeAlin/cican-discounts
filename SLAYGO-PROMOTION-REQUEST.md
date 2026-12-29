@@ -47,3 +47,10 @@ https://cicangeorgealin.github.io/cican-discounts/
 When SlayGo replies, classify each point as confirmed, denied or unknown. A generic statement that the programme accepts discount codes does not prove that a particular code exists, that the code is available to CICAN, or that this website placement is approved.
 
 **Publication state remains HOLD** until the specific promotion and all required permissions are evidenced.
+
+
+## Public programme and promotion details checked 2026-12-29
+
+SlayGo's official affiliate page currently lists Awin advertiser ID **132466**, an 8% starting tier, conditional monthly commission tiers up to 20%, and a one-time $100 bonus after 50 approved orders. It describes reviews, tutorials and blog posts as promotion examples. Please confirm the current account-specific rate in Awin and whether CICAN's deal/coupon format is approved; the public affiliate page does not expressly grant that placement permission.
+
+The SlayGo homepage currently shows a dynamic product flash sale with selected 20%–50% markdowns. Its separate $30-off-plus-two-gifts landing page requires email subscription and says eligibility, minimum spend, expiry and gift details are supplied in the signup form/offer email. Please confirm whether either promotion is approved for Awin attribution and may be promoted by CICAN, with exact country eligibility and terms.
