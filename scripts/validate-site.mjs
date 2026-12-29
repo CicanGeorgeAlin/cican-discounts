@@ -137,5 +137,17 @@ if(!html.includes('<details class="menu">')||!html.includes('<summary aria-label
 if(!html.includes('aria-live="polite"')||!html.includes('for="search-input"'))errors.push('Homepage search and dynamic offer results must retain accessible labels and announcements.');
 if(!read('styles.css').includes('.skip-link:focus')||!read('styles.css').includes('min-height:44px'))errors.push('Keyboard skip link and mobile navigation touch targets must remain visible and usable.');
 
+
+
+// Shared page-level accessibility and document-structure checks.
+const auditedHtmlPages=['404.html','about.html','dublin.html','london.html','paris.html','amsterdam.html','rome.html','berlin.html','madrid.html','lisbon.html','vienna.html','destinations.html','partners.html','travel.html','travel-partners.html','privacy.html','terms.html','disclosure.html','newsletter.html'];
+for(const page of auditedHtmlPages){
+ const source=read(page);
+ if(!/<title>\s*[^<]+<\/title>/i.test(source))errors.push(page+' must have a non-empty document title.');
+ if((source.match(/<main\\b/gi)||[]).length!==1)errors.push(page+' must contain exactly one main landmark.');
+ if(/<img\\b[^>]*>/gi.test(source)){for(const tag of source.match(/<img\\b[^>]*>/gi)||[])if(!/\\balt\\s*=/.test(tag))errors.push(page+' contains an image without an alt attribute.');}
+ for(const tag of source.match(/<a\\b[^>]*target=["']_blank["'][^>]*>/gi)||[])if(!/\\brel=["'][^"']*noopener/i.test(tag))errors.push(page+' opens a new tab without rel=noopener.');
+}
+
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log('CICAN Discounts validation passed: '+required.length+' required files, '+offers.length+' offer records, verification rules, analytics configuration, privacy notice and sitemap checked.');
