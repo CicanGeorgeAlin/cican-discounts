@@ -85,3 +85,10 @@ Awin's official publisher instructions specify **Advertisers → Join Program �
 ## 8. Consolidated partner readiness review — 29 December 2026
 
 The full seven-partner evidence matrix is now maintained in [PARTNER-READINESS-MATRIX.md](PARTNER-READINESS-MATRIX.md). It distinguishes relationship, website approval, placement permission, country eligibility, customer offer, tracking and publication gates. No partner currently has all evidence required for a public customer offer; the public catalogue must remain empty. SlayGo remains the first outreach priority, followed by Elah Ring, Trip.com and Viator.
+
+
+## 9. Public trust and UX audit — 29 December 2026
+
+Updated source-level review is recorded in [PUBLIC-LAUNCH-READINESS-AUDIT.md](PUBLIC-LAUNCH-READINESS-AUDIT.md). Homepage empty state, country filtering, affiliate disclosure, privacy notice, inactive newsletter, draft terms, responsive navigation and keyboard focus styles were inspected. The analytics measurement ID remains blank; newsletter does not collect email addresses. Automated validation now guards these safety boundaries.
+
+**Decision:** informational preview may be shared; commercial launch remains on HOLD until a monitored public contact and operator details are supplied, terms/privacy review is completed, affiliate website/placement/market permissions and tracking are evidenced, a genuine customer offer is verified, and manual deployed mobile/desktop QA is completed. This is not a legal compliance certification.
