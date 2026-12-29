@@ -79,3 +79,8 @@ No Awin offer is approved by this audit. The public catalogue stays empty until 
 ## Founder evidence capture
 
 Use [AWIN-OFFER-REVIEW-TEMPLATE.md](AWIN-OFFER-REVIEW-TEMPLATE.md) to record a specific offer from My Offers. It distinguishes customer benefit from publisher commission, requires market and coupon-site placement checks, and records destination and click attribution separately. Keep full tracking URLs and private publisher IDs out of public Git.
+
+
+## If no suitable SlayGo offer appears
+
+Use [SLAYGO-PROMOTION-REQUEST.md](SLAYGO-PROMOTION-REQUEST.md) to request an authorised current customer promotion and explicit CICAN website/coupon placement permission from the advertiser. The email is a draft and has not been sent. Record any reply privately and keep publication on HOLD until all required evidence is confirmed.
