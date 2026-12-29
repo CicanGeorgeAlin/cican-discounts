@@ -52,3 +52,33 @@ Before public promotion, test the deployed site on a phone and desktop: navigati
 ## Honest status
 
 The technical foundation and automated checks are in good shape. The remaining work is primarily commercial permission, real tracking evidence, operator transparency and legal/manual launch checks. These are not cosmetic tasks and should not be hidden by a high completion percentage.
+
+
+## 29 December 2026 — public trust and UX follow-up audit
+
+### Pages and controls inspected in source
+
+- **Homepage:** clear empty-state messaging, market selector defaults to Ireland, offers are filtered by explicit ISO market, affiliate disclosure is visible, and the footer links to privacy, terms, disclosure, standards and newsletter information.
+- **Affiliate disclosure:** distinguishes publisher commission from customer savings; explains that a programme relationship or working link does not approve every placement, product, code or market.
+- **Privacy notice:** describes static GitHub Pages hosting, browser-side offer search, currently disabled analytics, inactive newsletter and third-party affiliate destinations. It explicitly identifies missing monitored contact email and operator details.
+- **Newsletter page:** states that sign-up is not open and no email address is collected.
+- **Terms:** explicitly described as draft; operator contact and governing-law provisions are incomplete. This is a commercial launch blocker.
+- **Responsive and keyboard styling:** stylesheet contains responsive navigation rules at 900px and 420px and a visible focus outline. These are source-level checks, not hands-on screen-reader, keyboard or device testing.
+- **Analytics:** analytics-config.js has an empty measurement ID. Google Analytics is therefore not configured by default. Keep it empty until the actual configuration, consent behaviour, privacy notice and withdrawal process have been reviewed.
+
+### New high-priority findings
+
+1. **No monitored public contact method:** add an appropriate monitored business contact only when the owner supplies the exact public details and confirms monitoring.
+2. **Terms remain draft:** add accurate operator identity, contact, complaint route and appropriate jurisdiction wording after review.
+3. **Newsletter is safely inactive:** do not collect addresses until provider, lawful basis, consent capture, retention, privacy notice and unsubscribe handling are configured and tested.
+4. **No live offer means no checkout claim:** retain the honest empty state.
+5. **Manual deployed QA remains outstanding:** test on actual phone and desktop browsers, including keyboard navigation, screen-reader labels, zoom/reflow, text contrast, link targets, search and country selection. Automated validation is not a substitute.
+
+### Ireland/EU reference point
+
+The Irish Data Protection Commission states that electronic direct marketing generally requires affirmative consent and that marketing content can trigger unsubscribe requirements; informational correspondence without marketing content is treated differently. See https://www.dataprotection.ie/en/dpc-guidance/case-studies/electronic-direct-marketing/direct-marketing. The DPC cookie guidance says a consent banner must provide a way to reject non-essential cookies or obtain further information; a banner with only an accept option is not sufficient. See https://www.dataprotection.ie/sites/default/files/uploads/2020-04/Guidance%20note%20on%20cookies%20and%20other%20tracking%20technologies.pdf. These are reference points for review, not a legal determination that this site complies.
+
+### Release decision
+
+**Informational preview: suitable to share with its current empty catalogue and clear limitations.**
+**Commercial affiliate/discount launch: HOLD.** Operator contact/identity, completed terms and privacy review, partner site/placement/market permissions, real tracking evidence, a verified customer offer and manual deployed QA remain open.
