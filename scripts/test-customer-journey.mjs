@@ -35,7 +35,7 @@ const context={window:{CICAN_OFFERS:offers},document,Intl,Date,URL,console};
 vm.runInNewContext(fs.readFileSync('app.js','utf8'),context);
 assert.equal(els['#market-select'].value,'IE','Ireland is the default market');
 assert.match(els['#offer-grid'].innerHTML,/CICAN Demo Ireland/,'eligible Irish verified offer is displayed');
-assert.match(els['#offer-count'].textContent,/1 verified offer/,'initial count describes offers in selected market');
+assert.match(els['#offer-count'].textContent,/2 verified offers for IE/,'initial count describes verified offers in selected market');
 assert.doesNotMatch(els['#offer-grid'].innerHTML,/Unapproved|CICAN Demo US/,'draft and other-country offers are hidden');
 assert.match(els['#offer-grid'].innerHTML,/href="#"/,'unsafe URL is not used as a destination');
 els['#market-select'].value='US';els['#market-select'].listeners.change();
