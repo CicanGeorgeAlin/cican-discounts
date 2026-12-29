@@ -23,6 +23,10 @@ This checklist is an operational gate, not legal advice. It does not certify com
 - [ ] Ensure every offer states the material conditions, market eligibility, expiry where known, and whether it is a genuine customer discount or simply a booking/referral link.
 - [ ] Check accessibility, security, external-link behaviour and mobile presentation.
 
+## Operator identity and contact blocker
+
+See [OPERATOR-IDENTITY-AND-CONTACT-SETUP.md](OPERATOR-IDENTITY-AND-CONTACT-SETUP.md) for the owner decisions and safe implementation sequence. The monitored contact method, operator details and completed terms review remain outstanding. Do not invent or publish private details to close these items.
+
 ## Current implementation boundaries
 
 - No newsletter email collection is enabled.
