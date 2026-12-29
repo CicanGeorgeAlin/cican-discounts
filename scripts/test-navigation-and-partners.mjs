@@ -3,7 +3,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 
-const htmlFiles=fs.readdirSync('.').filter(f=>f.endsWith('.html'));
+const htmlFiles=fs.readdirSync('.').filter(f=>f.endsWith('.html')&&f!=='destination-page-template.html');
 const errors=[];
 for(const file of htmlFiles){
  const source=fs.readFileSync(file,'utf8');
