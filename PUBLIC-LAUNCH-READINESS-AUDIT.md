@@ -87,3 +87,8 @@ The Irish Data Protection Commission states that electronic direct marketing gen
 ## 29 December 2026 — keyboard and mobile navigation improvement
 
 The homepage now includes a keyboard-visible **Skip to main content** link targeting the main landmark. The navigation disclosure control and mobile navigation links have minimum 44px touch targets. Automated validation checks the skip-link target, labelled navigation landmark, search label/live result region and touch-target CSS. This improves source-level accessibility but does not replace testing with keyboard-only navigation, screen readers, browser zoom or physical devices.
+
+
+## 29 December 2026 — multi-page source smoke test
+
+A source-level smoke test covered 19 public HTML pages: 404, About, nine destination guides, destination directory, partner directory, travel hub, travel partners, privacy, terms, disclosure and newsletter. Each inspected page had one main landmark and a document title; the inspected pages had no images missing alt attributes and no new-tab links missing rel protection. This was source inspection, not a live-browser or assistive-technology test. The automated validator now repeats these checks on every run.
