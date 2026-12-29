@@ -37,11 +37,10 @@ assert.match(grid.innerHTML,/Elah Ring/);
 assert.match(grid.innerHTML,/SlayGo Hair/);
 assert.doesNotMatch(grid.innerHTML,/Viator|Omio|Trip.com|World Businesses/);
 assert.equal(pending.innerHTML,'');
-assert.equal(empty.hidden,false===true?true:false); // Empty state is hidden while confirmed US entries exist.
 assert.equal(empty.hidden,true);
 select.value='UNKNOWN';select.listeners.change();
 assert.equal(grid.innerHTML,'');
 for(const name of ['Viator','Omio','Trip.com','World Businesses for Sale'])assert.ok(pending.innerHTML.includes(name),name+' appears in unconfirmed-market view');
-assert.equal(empty.hidden,true);
+assert.equal(empty.hidden,false);
 assert.match(note.textContent,/No additional country/);
 console.log('Public navigation and partner-directory tests passed: '+htmlFiles.length+' HTML pages scanned; local links and fragments resolve; confirmed and unconfirmed partner views behave as expected.');
