@@ -130,5 +130,12 @@ if(!privacyPage.includes('monitored contact email')||!privacyPage.includes('does
 if(!termsPage.includes('draft terms')||!termsPage.includes('governing-law provisions'))errors.push('Terms must remain visibly identified as draft until operator details and legal review are complete.');
 if(!disclosurePage.includes('Affiliate commission is not a customer discount')||!disclosurePage.includes('Joining an affiliate programme'))errors.push('Affiliate disclosure must distinguish publisher commission from customer savings and placement approval.');
 
+
+// Homepage keyboard and mobile-navigation safeguards.
+if(!html.includes('class="skip-link" href="#main-content"')||!html.includes('<main id="main-content" tabindex="-1">'))errors.push('Homepage must provide a keyboard skip link to the main content.');
+if(!html.includes('<details class="menu">')||!html.includes('<summary aria-label="Open navigation">')||!html.includes('<nav aria-label="Main navigation">'))errors.push('Homepage mobile navigation must use an accessible disclosure control and labelled navigation landmark.');
+if(!html.includes('aria-live="polite"')||!html.includes('for="search-input"'))errors.push('Homepage search and dynamic offer results must retain accessible labels and announcements.');
+if(!read('styles.css').includes('.skip-link:focus')||!read('styles.css').includes('min-height:44px'))errors.push('Keyboard skip link and mobile navigation touch targets must remain visible and usable.');
+
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log('CICAN Discounts validation passed: '+required.length+' required files, '+offers.length+' offer records, verification rules, analytics configuration, privacy notice and sitemap checked.');
