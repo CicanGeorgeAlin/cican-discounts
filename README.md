@@ -19,6 +19,7 @@ https://cicangeorgealin.github.io/cican-discounts/
 Never invent codes, prices, expiry dates, partnerships or savings claims. A joined affiliate programme is not itself a verified consumer offer.
 
 ## Affiliate partnerships
+- [Consolidated partner readiness matrix](PARTNER-READINESS-MATRIX.md)
 - [Affiliate partner register](AFFILIATE-PARTNER-REGISTER.md)
 - [Viator partner review](VIATOR-PARTNER-REVIEW.md)
 - [Trip.com integration readiness](TRIPCOM-INTEGRATION-READINESS.md)
