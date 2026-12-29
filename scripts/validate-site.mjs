@@ -115,5 +115,20 @@ for(const file of ['destinations.html',...destinationPages]){
 const directory=read('destinations.html');
 for(const page of destinationPages)if(!directory.includes('href="'+page+'"'))errors.push('Destination directory missing '+page+'.');
 for(const page of destinationPages)if(!sitemap.includes('/'+page+'</loc>'))errors.push('Sitemap missing destination '+page+'.');
+
+
+// Trust safeguards: prevent accidental data collection or premature launch claims.
+const analyticsConfig=read('analytics-config.js');
+const newsletterPage=read('newsletter.html');
+const privacyPage=read('privacy.html');
+const termsPage=read('terms.html');
+const disclosurePage=read('disclosure.html');
+if(!analyticsConfig.includes("measurementId: ''"))errors.push('Analytics must remain disabled until configuration and privacy review are complete.');
+if(/<form\b|type=["']email["']|<input\b/i.test(newsletterPage))errors.push('Newsletter page must not collect email addresses before provider, consent and unsubscribe setup is approved.');
+if(!newsletterPage.includes('Subscription is not open yet')||!newsletterPage.includes('No email address is collected'))errors.push('Newsletter page must clearly disclose its inactive, non-collecting status.');
+if(!privacyPage.includes('monitored contact email')||!privacyPage.includes('does not collect email addresses'))errors.push('Privacy notice must disclose missing monitored contact and inactive newsletter status.');
+if(!termsPage.includes('draft terms')||!termsPage.includes('governing-law provisions'))errors.push('Terms must remain visibly identified as draft until operator details and legal review are complete.');
+if(!disclosurePage.includes('Affiliate commission is not a customer discount')||!disclosurePage.includes('Joining an affiliate programme'))errors.push('Affiliate disclosure must distinguish publisher commission from customer savings and placement approval.');
+
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log('CICAN Discounts validation passed: '+required.length+' required files, '+offers.length+' offer records, verification rules, analytics configuration, privacy notice and sitemap checked.');
