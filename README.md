@@ -30,6 +30,7 @@ Never invent codes, prices, expiry dates, partnerships or savings claims. A join
 - [Trip.com campaign review worksheet](TRIPCOM-CAMPAIGN-REVIEW-TEMPLATE.md)
 - [Launch handover and owner action register](LAUNCH-HANDOVER.md)
 - [Public launch-readiness audit](PUBLIC-LAUNCH-READINESS-AUDIT.md)
+- [Operator identity and contact setup](OPERATOR-IDENTITY-AND-CONTACT-SETUP.md)
 - [Travel partner readiness page](travel-partners.html)
 - [Travel partner link controls](travel-partners.js)
 - [Private browser-only partner link checker](partner-link-check.html)
