@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: 20
       - name: Check JavaScript syntax
-        run: node --check scripts/test-all-pages-accessibility.mjs && node --check scripts/test-accessibility-basics.mjs && node --check scripts/test-customer-journey.mjs && node --check scripts/test-navigation-and-partners.mjs && node --check scripts/offer-publication-gate.mjs && node --check scripts/test-offer-publication-gate.mjs && node --check partner-link-check.js && node --check partner-workspace.js && node --check partners.js && node --check app.js && node --check analytics.js && node --check analytics-config.js && node --check scripts/validate-site.mjs && node --check scripts/prepare-offer-import.mjs && node --check scripts/test-offer-import.mjs && node --check scripts/test-partner-readiness.mjs
+        run: node --check scripts/test-all-pages-accessibility.mjs && node --check scripts/test-accessibility-basics.mjs && node --check scripts/test-customer-journey.mjs && node --check scripts/test-navigation-and-partners.mjs && node --check scripts/offer-publication-gate.mjs && node --check scripts/test-offer-publication-gate.mjs && node --check travel-partners.js && node --check partner-link-check.js && node --check partner-workspace.js && node --check partners.js && node --check app.js && node --check analytics.js && node --check analytics-config.js && node --check scripts/validate-site.mjs && node --check scripts/prepare-offer-import.mjs && node --check scripts/test-offer-import.mjs && node --check scripts/test-partner-readiness.mjs
       - name: Test accessibility across published pages
         run: node scripts/test-all-pages-accessibility.mjs
       - name: Test homepage accessibility baseline
@@ -39,3 +39,5 @@ jobs:
         run: node scripts/test-partner-readiness.mjs
       - name: Validate website and offer data
         run: node scripts/validate-site.mjs
+      - name: Audit verified offer freshness
+        run: node scripts/audit-expiry.mjs
