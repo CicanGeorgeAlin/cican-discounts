@@ -84,3 +84,30 @@ Use [AWIN-OFFER-REVIEW-TEMPLATE.md](AWIN-OFFER-REVIEW-TEMPLATE.md) to record a s
 ## If no suitable SlayGo offer appears
 
 Use [SLAYGO-PROMOTION-REQUEST.md](SLAYGO-PROMOTION-REQUEST.md) to request an authorised current customer promotion and explicit CICAN website/coupon placement permission from the advertiser. The email is a draft and has not been sent. Record any reply privately and keep publication on HOLD until all required evidence is confirmed.
+
+
+## 2026-12-29 public SlayGo offer and programme review
+
+A fresh review of SlayGo's own website found visible customer-facing merchandising and a dedicated affiliate page. These are useful leads to discuss with the advertiser, but they are **not automatically Awin-authorised CICAN offers**.
+
+### Affiliate programme facts now visible on SlayGo's official page
+
+The public affiliate page identifies SlayGo Hair Awin advertiser ID **132466** and currently describes an 8% starting commission tier, rising to 10%, 12%, 15% and 20% based on 0–9, 10–24, 25–49, 50–99 and 100+ approved orders in the prior month. It describes a one-time $100 bonus after 50 approved orders and says the actual rate/terms should be checked in Awin. The page recommends promotion through wig reviews, tutorials or blog posts. This supports a more accurate public explanation than simply saying “up to 20%”: **the published starting tier is 8%, with conditional higher tiers**. The account's actual rate must still be confirmed in Awin.
+
+Official affiliate page: https://slaygohair.com/pages/slaygo-affiliate
+
+### Customer promotions visible on SlayGo's public website
+
+- Homepage currently labels a rotating product selection as “Today's Flash Sale”, showing individual markdowns in USD including 20%, 30% and 50% on selected wig styles. The display says it resets daily at 4:00 a.m. Los Angeles time.
+- A separate “Bad Wig Tax Refund” landing page describes a customer offer of **$30 off plus two free gifts**, unlocked by subscribing. It explicitly says the full gift details, eligibility, minimum spend, expiry and stackability are in the signup form/offer email.
+- The website also advertises free shipping on all orders in its navigation, but the shipping terms and destination exclusions need checking.
+
+Official public pages:
+- https://slaygohair.com/
+- https://slaygohair.com/pages/bad-wig-tax-refund
+
+### Why none is approved for CICAN yet
+
+The visible homepage sale is dynamic and product-specific; no fixed end date or country eligibility for CICAN's affiliate campaign has been established. The $30 + gifts offer is gated by email subscription and its material redemption terms are not public on the landing page. Public website availability does not confirm Awin tracking, affiliate commission eligibility, coupon-site placement permission or that the exact promotion can be advertised by CICAN.
+
+**Decision remains HOLD.** Ask SlayGo through the Awin programme contact route whether the dynamic sale and/or the $30 + gifts campaign can be promoted by CICAN, which countries are eligible, and whether a native Awin tracking link or code can be issued for the exact campaign.
