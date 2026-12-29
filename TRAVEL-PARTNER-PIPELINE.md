@@ -90,3 +90,14 @@ No new account-specific approval evidence was obtained in this review. Keep Slay
 ### Next action
 
 Use [PARTNER-APPROVAL-REQUESTS.md](PARTNER-APPROVAL-REQUESTS.md) to request written, account-specific answers. Save actual replies privately; only non-sensitive status and evidence references belong in this public repository.
+
+
+## 29 December 2026 — Trip.com tool prioritisation
+
+Official Trip.com documentation explicitly describes Promo Campaign as time-limited deals and promotions, including a Share action to create campaign links. It also says platform-generated affiliate links must not be modified. This makes Promo Campaign the recommended first dashboard tool to inspect; it does not prove that a particular campaign is available to CICAN or that coupon-site placement is approved.
+
+The public programme page advertises up to 7% maximum basic commission, a 30-day website cookie and 7-day app cookie. These are general public programme terms only; do not record them as CICAN's actual account rate or tested attribution. Public payout information also requires confirmation against the live account terms.
+
+Sources: https://www.trip.com/partners/index ; https://www.trip.com/partners/help/faq/tools ; https://www.trip.com/partners/help/commissionPlan/
+
+**Next owner action:** inspect Promo Campaign in the authenticated dashboard and complete the campaign worksheet from actual campaign details. No dashboard was accessed in this review, no campaign or tracking link was generated, and no public offer is approved.
