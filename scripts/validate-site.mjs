@@ -144,9 +144,9 @@ const auditedHtmlPages=['404.html','about.html','dublin.html','london.html','par
 for(const page of auditedHtmlPages){
  const source=read(page);
  if(!/<title>\s*[^<]+<\/title>/i.test(source))errors.push(page+' must have a non-empty document title.');
- if((source.match(/<main\\b/gi)||[]).length!==1)errors.push(page+' must contain exactly one main landmark.');
- if(/<img\\b[^>]*>/gi.test(source)){for(const tag of source.match(/<img\\b[^>]*>/gi)||[])if(!/\\balt\\s*=/.test(tag))errors.push(page+' contains an image without an alt attribute.');}
- for(const tag of source.match(/<a\\b[^>]*target=["']_blank["'][^>]*>/gi)||[])if(!/\\brel=["'][^"']*noopener/i.test(tag))errors.push(page+' opens a new tab without rel=noopener.');
+ if((source.match(/<main\b/gi)||[]).length!==1)errors.push(page+' must contain exactly one main landmark.');
+ if(/<img\b[^>]*>/gi.test(source)){for(const tag of source.match(/<img\b[^>]*>/gi)||[])if(!/\balt\s*=/.test(tag))errors.push(page+' contains an image without an alt attribute.');}
+ for(const tag of source.match(/<a\b[^>]*target=["']_blank["'][^>]*>/gi)||[])if(!/\brel=["'][^"']*noopener/i.test(tag))errors.push(page+' opens a new tab without rel=noopener.');
 }
 
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
