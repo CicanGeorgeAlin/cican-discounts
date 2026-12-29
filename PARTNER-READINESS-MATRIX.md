@@ -35,12 +35,6 @@ A partner moves through these gates independently; joining a programme does not 
 
 ## Prioritised next actions
 
-### Priority 1 — SlayGo Hair
-Send the prepared request through Awin **Advertisers → Join Program → SlayGo → Account Users → Send Email**. Ask for one active promotion that is explicitly approved for CICAN's coupon/deals placement and its eligible countries. If unanswered after five working days, follow up once in the same thread. No message has been sent by ChatGPT.
-
-### Priority 2 — Elah Ring
-Inspect Awin My Offers for a live offer in the US market and request written confirmation that the website and specific placement are approved. Do not convert a 10% publisher commission into a customer discount.
-
 ### Priority 1 — Trip.com (first practical dashboard review)
 Inspect **Promo Campaign** before Promotion Center. This is the official tool described for time-limited campaigns and deals and has a native Share action. Capture one campaign only if it displays a genuine customer benefit, eligible countries, currency, dates and restrictions. Confirm CICAN's registered website and coupon/deals placement permission before generating a native link; then test click reporting. Use `TRIPCOM-CAMPAIGN-REVIEW-TEMPLATE.md`. This is the first owner action because it can establish a concrete customer offer, not because account approval is already confirmed.
 
@@ -78,44 +72,6 @@ Wait for marketplace review and complete finance onboarding privately. Marketpla
 | Inspect Trip.com Promo Campaign and complete worksheet | Awaiting authenticated dashboard inspection |
 | Send SlayGo request through Awin | Draft ready; not sent |
 | Inspect Elah Ring My Offers | Awaiting dashboard inspection |
-| Confirm Viator site/channel approval and click attribution | Awaiting partner/dashboard evidence |
-| Follow up with Omio about Impact Partner ID | Earlier enquiry sent; reply not recorded |
-| Clarify World Businesses for Sale code and conversion | Awaiting advertiser/Awin evidence |
-| Complete impact.com review/finance setup | In review / incomplete |
-
-## Release rule
-
-The public catalogue remains intentionally empty. Do not publish an offer because a brand has a public sale, a publisher has joined an affiliate programme, a dashboard can generate a link, or a commission rate is advertised. Publish only after all seven readiness gates relevant to that offer are evidenced.
-
-
-### Priority 4 — Viator
-Request direct confirmation of website/deals placement and market approval; test click reporting for the already generated Dublin product link. Do not describe it as a discount.
-
-### Priority 5 — World Businesses for Sale
-Clarify the AWN10 code and qualifying conversion. Keep separate from consumer coupon inventory unless a genuine customer saving is confirmed.
-
-### Priority 6 — Omio
-Await support clarification on the missing Impact Partner ID. Do not guess the ID, use an untracked URL or create a duplicate account.
-
-### Priority 7 — impact.com
-Wait for marketplace review and complete finance onboarding privately. Marketplace approval alone will not mean any advertiser is joined.
-
-## Evidence still missing across the portfolio
-
-- Written confirmation that CICAN Discounts itself is approved by each relevant programme.
-- Explicit coupon/deals placement permission where relevant.
-- Exact customer countries and publisher territory conditions.
-- Current, advertiser-issued customer promotions and full terms.
-- Tested native tracking links and click attribution.
-- Account-specific commission, attribution and payout terms.
-
-## Owner action queue
-
-| Owner action | Status |
-|---|---|
-| Send SlayGo request through Awin | Draft ready; not sent |
-| Inspect Elah Ring My Offers | Awaiting dashboard inspection |
-| Inspect Trip.com Promo Campaign | Awaiting dashboard inspection |
 | Confirm Viator site/channel approval and click attribution | Awaiting partner/dashboard evidence |
 | Follow up with Omio about Impact Partner ID | Earlier enquiry sent; reply not recorded |
 | Clarify World Businesses for Sale code and conversion | Awaiting advertiser/Awin evidence |
