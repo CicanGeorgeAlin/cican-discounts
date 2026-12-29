@@ -75,3 +75,8 @@ Continue with a private founder checklist and partner evidence collection. The n
 ### SlayGo update — 29 December 2026
 
 SlayGo's official affiliate page now confirms advertiser ID 132466, an 8% starting tier and conditional tiers up to 20% based on approved monthly orders, plus a one-time $100 bonus after 50 approved orders. Its public page suggests blog/review/tutorial promotion, but does not expressly approve coupon/deals sites. The brand's public website also displays a dynamic 20%–50% product flash sale and a separate email-gated $30-off-plus-two-gifts offer. Neither is confirmed as an Awin campaign or authorised for CICAN. Ask the advertiser via Awin to approve the exact campaign, country eligibility, tracking and coupon/deals placement. See AWIN-FIRST-OFFER-AUDIT.md.
+
+
+### Awin SlayGo contact execution
+
+Awin's official publisher instructions specify **Advertisers → Join Program → SlayGo → Account Users → Send Email**. For advertiser-specific programme terms and promotional rules, contact the advertiser/account manager directly. If no answer arrives after five working days, send a follow-up in the same thread. See https://success.awin.com/articles/en_US/Knowledge/How-can-I-contact-an-advertiser. The SlayGo request is still a draft and has not been sent; keep offers on HOLD.
