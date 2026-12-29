@@ -7,7 +7,10 @@ function element(){
     value:'',textContent:'',innerHTML:'',hidden:false,dataset:{},listeners:{},children:[],
     classList:{toggle(){}},
     addEventListener(type,fn){this.listeners[type]=fn;},
-    append(child){this.children.push(child);},\n    focus(){this.focused=true;},\n    setAttribute(name,value){this[name]=value;},\n    scrollIntoView(){this.scrolled=true},
+    append(child){this.children.push(child);},
+    focus(){this.focused=true;},
+    setAttribute(name,value){this[name]=value;},
+    scrollIntoView(){this.scrolled=true},
     querySelector(selector){return this.childrenBySelector?.[selector]??null;}
   };
 }
@@ -31,17 +34,24 @@ const offers=[
 const context={window:{CICAN_OFFERS:offers},document,Intl,Date,URL,console};
 vm.runInNewContext(fs.readFileSync('app.js','utf8'),context);
 assert.equal(els['#market-select'].value,'IE','Ireland is the default market');
-assert.match(els['#offer-grid'].innerHTML,/CICAN Demo Ireland/,'eligible Irish verified offer is displayed');\nassert.match(els['#offer-count'].textContent,/1 verified offer/,'initial count describes offers in selected market');
+assert.match(els['#offer-grid'].innerHTML,/CICAN Demo Ireland/,'eligible Irish verified offer is displayed');
+assert.match(els['#offer-count'].textContent,/1 verified offer/,'initial count describes offers in selected market');
 assert.doesNotMatch(els['#offer-grid'].innerHTML,/Unapproved|CICAN Demo US/,'draft and other-country offers are hidden');
 assert.match(els['#offer-grid'].innerHTML,/href="#"/,'unsafe URL is not used as a destination');
 els['#market-select'].value='US';els['#market-select'].listeners.change();
 assert.match(els['#offer-grid'].innerHTML,/CICAN Demo US/,'changing market displays only US offer');
 assert.doesNotMatch(els['#offer-grid'].innerHTML,/CICAN Demo Ireland/,'Irish offer hidden in US market');
-els['#search-input'].value='CICAN20';els['#search-input'].listeners.input();\nassert.match(els['#offer-grid'].innerHTML,/CICAN Demo Ireland/,'search matches voucher code');\nassert.match(els['#offer-count'].textContent,/1 matching verified offer/,'count updates to matching result count');\nels['#search-input'].value='not-a-match';els['#search-input'].listeners.input();
+els['#market-select'].value='IE';els['#market-select'].listeners.change();\nels['#search-input'].value='CICAN20';els['#search-input'].listeners.input();
+assert.match(els['#offer-grid'].innerHTML,/CICAN Demo Ireland/,'search matches voucher code');
+assert.match(els['#offer-count'].textContent,/1 matching verified offer/,'count updates to matching result count');
+els['#search-input'].value='not-a-match';els['#search-input'].listeners.input();
 assert.equal(els['#empty-note'].hidden,false,'no-result state is shown');
-assert.match(heading.textContent,/No matches for/,'search empty state explains no match');\nassert.match(copy.textContent,/Try a merchant name/,'no-match state gives useful search guidance');
+assert.match(heading.textContent,/No matches for/,'search empty state explains no match');
+assert.match(copy.textContent,/Try a merchant name/,'no-match state gives useful search guidance');
 els['#search-input'].value='';els['#market-select'].value='IE';els['#market-select'].listeners.change();
 buttons.find(b=>b.dataset.category==='travel').listeners.click();
 assert.match(els['#offer-grid'].innerHTML,/CICAN Demo Ireland/,'category filter returns eligible travel offer');
-assert.doesNotMatch(els['#offer-grid'].innerHTML,/CICAN Demo US/,'category filter still respects market');\nels['#market-select'].value='CA';els['#market-select'].listeners.change();\nassert.match(heading.textContent,/No verified offers for Canada yet/,'empty market is distinguished from a no-match search');
+assert.doesNotMatch(els['#offer-grid'].innerHTML,/CICAN Demo US/,'category filter still respects market');
+els['#market-select'].value='CA';els['#market-select'].listeners.change();
+assert.match(heading.textContent,/No verified offers for Canada yet/,'empty market is distinguished from a no-match search');
 console.log('Customer journey tests passed: Ireland default, verified status, country isolation, unsafe URL rejection, search empty state and category filtering.');
